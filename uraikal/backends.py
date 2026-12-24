@@ -48,17 +48,32 @@ class HFBackend(Backend):
         self.max_side = max_side
         token = os.environ.get("HF_TOKEN")
         self.processor = AutoProcessor.from_pretrained(model_id, trust_remote_code=True, token=token)
-        kwargs = dict(trust_remote_code=True, token=token)
+        self.dtype = self._compute_dtype(torch)
+        kwargs = dict(trust_remote_code=True, token=token, torch_dtype=self.dtype)
         if quant in ("4bit", "8bit"):
             from transformers import BitsAndBytesConfig
+            # Quantise only the language decoder: the vision encoder (which does the
+            # actual reading) stays in 16-bit. bitsandbytes stores weights as uint8,
+            # so model.dtype is not a usable compute dtype - we track self.dtype.
             kwargs["quantization_config"] = BitsAndBytesConfig(
                 load_in_4bit=quant == "4bit", load_in_8bit=quant == "8bit",
-                bnb_4bit_compute_dtype=torch.float16, bnb_4bit_quant_type="nf4")
+                bnb_4bit_compute_dtype=self.dtype, bnb_4bit_quant_type="nf4",
+                llm_int8_skip_modules=["vision_tower", "lm_head"])
             kwargs["device_map"] = "auto"
         else:
-            kwargs["torch_dtype"] = torch.bfloat16 if torch.cuda.is_available() else torch.float32
             kwargs["device_map"] = "cuda:0" if torch.cuda.is_available() else "cpu"
         self.model = AutoModelForImageTextToText.from_pretrained(model_id, **kwargs).eval()
+        self.device = next(p.device for p in self.model.parameters())
+
+    @staticmethod
+    def _compute_dtype(torch):
+        forced = os.environ.get("URAIKAL_DTYPE")  # e.g. bfloat16 / float16 / float32
+        if forced:
+            return getattr(torch, forced)
+        if not torch.cuda.is_available():
+            return torch.float32
+        major, _ = torch.cuda.get_device_capability(0)
+        return torch.bfloat16 if major >= 8 else torch.float16  # T4 (sm75) has no fast bf16
 
     def _load(self, image_path):
         from PIL import Image
@@ -80,10 +95,11 @@ class HFBackend(Backend):
             # processors whose chat template does not load images themselves
             text = self.processor.apply_chat_template(messages, add_generation_prompt=True, tokenize=False)
             inputs = self.processor(text=[text], images=[img], return_tensors="pt")
-        try:  # move to GPU and cast image tensors to the model's dtype (ids stay integer)
-            inputs = inputs.to(self.model.device, dtype=self.model.dtype)
-        except TypeError:
-            inputs = inputs.to(self.model.device)
+        # move to GPU; only floating tensors (pixels) take the compute dtype,
+        # integer tensors (token ids, masks, image grid indices) keep theirs
+        inputs = {k: (v.to(self.device, dtype=self.dtype) if v.is_floating_point() else v.to(self.device))
+                  if isinstance(v, self.torch.Tensor) else v
+                  for k, v in dict(inputs).items()}
         with self.torch.inference_mode():
             out = self.model.generate(**inputs, max_new_tokens=self.max_new_tokens, do_sample=False)
         new = out[0][inputs["input_ids"].shape[1]:]
