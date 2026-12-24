@@ -129,6 +129,8 @@ def main(argv=None):
     ap.add_argument("--url", default="http://localhost:8000", help="OpenAI-compatible server")
     ap.add_argument("--served-name", default="patram")
     ap.add_argument("--sim-noise", type=float, default=0.06)
+    ap.add_argument("--skip-missing", action="store_true",
+                    help="replay: skip (and list) cases the recorded run does not cover instead of stopping")
     a = ap.parse_args(argv)
 
     modes = [m.strip() for m in a.modes.split(",") if m.strip()]
@@ -149,12 +151,18 @@ def main(argv=None):
     print(f"{len(cases)} cases from {a.data}; backend {backend.name}; modes {modes}")
     rows = defaultdict(list)
     preds = []
+    skipped = []
     t0 = time.time()
     for i, case in enumerate(cases, 1):
         try:
             res = analyse_all_modes(backend, case["images"], modes)
         except CacheMiss as e:
-            sys.exit(f"replay failed: {e}\nThe recorded run does not cover these cases/modes.")
+            if a.skip_missing:
+                skipped.append(case["case_id"])
+                print(f"[{i:3d}/{len(cases)}] {case['case_id']} SKIPPED - not in the recorded run", flush=True)
+                continue
+            sys.exit(f"replay failed: {e}\nThe recorded run does not cover these cases/modes."
+                     "\n(use --skip-missing to score only the recorded cases)")
         line = {"case_id": case["case_id"], "fault": case["fault"], "difficulty": case["difficulty"],
                 "expected": case["expected_verdict"], "expected_failing": case["expected_failing"]}
         for m, r in res.items():
@@ -193,11 +201,14 @@ def main(argv=None):
         print(f"\nmodel calls: {backend.stats['calls']} ({backend.stats['live']} live), "
               f"mean model latency {lat:.2f} s/call (recorded)")
     print(f"wall time {elapsed:.1f} s")
+    if skipped:
+        print(f"\nNOTE: {len(skipped)} case(s) not in the recorded run and NOT scored: {', '.join(skipped)}")
 
     report = {"backend": backend.name, "data": str(a.data), "modes": modes, "summaries": summaries,
               "by_difficulty": {d: {m: summarise([r for r in rows[m] if r["difficulty"] == d]) for m in modes}
                                 for d in ("clean", "moderate", "hard")},
-              "mean_latency_s_per_call": lat, "simulated": a.backend == "sim"}
+              "mean_latency_s_per_call": lat, "simulated": a.backend == "sim",
+              "cases_scored": len(cases) - len(skipped), "cases_skipped": skipped}
     (a.run / "report.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
     with (a.run / "predictions.jsonl").open("w", encoding="utf-8") as f:
         for p in preds:
