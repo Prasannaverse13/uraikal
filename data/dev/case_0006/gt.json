@@ -1,0 +1,98 @@
+{
+  "case_id": "case_0006",
+  "fault": "gstin_mismatch",
+  "difficulty": "clean",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_BUYER_GSTIN"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "2885",
+      "invoice_date": "20/12/2026",
+      "supplier_name": "Konark Cement Agencies Private Limited",
+      "supplier_gstin": "19QYDFK5824U1ZO",
+      "supplier_address": "1, GIDC Phase II, Howrah - 711101",
+      "supplier_state": "West Bengal",
+      "buyer_name": "Kaveri Tyre House LLP",
+      "buyer_gstin": "23IMMFK1007A1Z8",
+      "buyer_address": "92, Market Yard, Bhopal - 462001",
+      "buyer_state": "Madhya Pradesh",
+      "place_of_supply": "23",
+      "items": [
+        {
+          "description": "TMT Steel Bar Fe-500 12mm",
+          "hsn": "72142090",
+          "qty": 1740,
+          "unit": "KGS",
+          "rate": 68,
+          "gst_rate": 18,
+          "amount": 118320
+        },
+        {
+          "description": "Basmati Rice 25kg Bag",
+          "hsn": "10063020",
+          "qty": 220,
+          "unit": "BAG",
+          "rate": 2273,
+          "gst_rate": 5,
+          "amount": 500060
+        },
+        {
+          "description": "PVC Pipe 110mm 6kgf",
+          "hsn": "39172390",
+          "qty": 94,
+          "unit": "NOS",
+          "rate": 413,
+          "gst_rate": 18,
+          "amount": 38822
+        }
+      ],
+      "taxable_total": 657202,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 53288.56,
+      "round_off": 0.44,
+      "grand_total": 710491.0,
+      "amount_in_words": "Rupees Seven Lakh Ten Thousand Four Hundred Ninety One Only"
+    },
+    "ewaybill": {
+      "ewb_no": "483256748275",
+      "ewb_date": "21/12/2026",
+      "ewb_time": "11:19 PM",
+      "valid_until": "25/12/2026",
+      "distance_km": 645,
+      "from_gstin": "19QYDFK5824U1ZO",
+      "to_gstin": "23CVLCK2502J2ZH",
+      "from_place": "Howrah, West Bengal - 711101",
+      "to_place": "Bhopal, Madhya Pradesh - 462001",
+      "doc_no": "2885",
+      "doc_date": "20/12/2026",
+      "hsn": "10063020",
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "taxable_value": 657202,
+      "total_value": 710491.0,
+      "vehicle_no": "WB15IW7162",
+      "transporter_name": "Mahalaxmi Freight Carriers"
+    },
+    "lr": {
+      "lr_no": "34233",
+      "lr_date": "22/12/2026",
+      "transporter_name": "Mahalaxmi Freight Carriers",
+      "consignor_name": "Konark Cement Agencies Private Limited",
+      "consignor_gstin": "19QYDFK5824U1ZO",
+      "consignee_name": "Kaveri Tyre House LLP",
+      "consignee_gstin": "23IMMFK1007A1Z8",
+      "from_city": "Howrah",
+      "to_city": "Bhopal",
+      "vehicle_no": "WB15IW7162",
+      "packages": 66,
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "weight_kg": 8256,
+      "invoice_no": "2885",
+      "invoice_date": "20/12/2026",
+      "ewb_no": "483256748275",
+      "freight": "Paid"
+    }
+  }
+}

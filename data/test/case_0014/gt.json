@@ -1,0 +1,96 @@
+{
+  "case_id": "case_0014",
+  "fault": "none",
+  "difficulty": "moderate",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "CT/26-27/3001",
+      "invoice_date": "29/10/2026",
+      "supplier_name": "Chandan Textiles",
+      "supplier_gstin": "08VPDFC1495O1ZL",
+      "supplier_address": "176, Ring Road, Jaipur - 302001",
+      "supplier_state": "Rajasthan",
+      "buyer_name": "Himgiri Traders",
+      "buyer_gstin": "03WVJPH2379L2ZQ",
+      "buyer_address": "80, Industrial Estate, Ludhiana - 141001",
+      "buyer_state": "Punjab",
+      "place_of_supply": "03",
+      "items": [
+        {
+          "description": "Copper Winding Wire 1.2mm",
+          "hsn": "74081110",
+          "qty": 1802,
+          "unit": "KGS",
+          "rate": 827,
+          "gst_rate": 18,
+          "amount": 1490254
+        },
+        {
+          "description": "Stainless Steel Utensil Set",
+          "hsn": "73239310",
+          "qty": 69,
+          "unit": "SET",
+          "rate": 859,
+          "gst_rate": 18,
+          "amount": 59271
+        },
+        {
+          "description": "Engine Oil 15W-40 5L",
+          "hsn": "27101980",
+          "qty": 236,
+          "unit": "NOS",
+          "rate": 1230,
+          "gst_rate": 18,
+          "amount": 290280
+        }
+      ],
+      "taxable_total": 1839805,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 331164.9,
+      "round_off": 0.1,
+      "grand_total": 2170970.0,
+      "amount_in_words": "Rupees Twenty One Lakh Seventy Thousand Nine Hundred Seventy Only"
+    },
+    "ewaybill": {
+      "ewb_no": "402932583851",
+      "ewb_date": "30/10/2026",
+      "ewb_time": "12:35 PM",
+      "valid_until": "02/11/2026",
+      "distance_km": 528,
+      "from_gstin": "08VPDFC1495O1ZL",
+      "to_gstin": "03WVJPH2379L2ZQ",
+      "from_place": "Jaipur, Rajasthan - 302001",
+      "to_place": "Ludhiana, Punjab - 141001",
+      "doc_no": "CT/26-27/3001",
+      "doc_date": "29/10/2026",
+      "hsn": "74081110",
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "taxable_value": 1839805,
+      "total_value": 2170970.0,
+      "vehicle_no": "RJ21GI9749",
+      "transporter_name": "Shivam Roadways"
+    },
+    "lr": {
+      "lr_no": "JAI/8492",
+      "lr_date": "31/10/2026",
+      "transporter_name": "Shivam Roadways",
+      "consignor_name": "Chandan Textiles",
+      "consignor_gstin": "08VPDFC1495O1ZL",
+      "consignee_name": "Himgiri Traders",
+      "consignee_gstin": "03WVJPH2379L2ZQ",
+      "from_city": "Jaipur",
+      "to_city": "Ludhiana",
+      "vehicle_no": "RJ21GI9749",
+      "packages": 39,
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "weight_kg": 3406,
+      "invoice_no": "CT/26-27/3001",
+      "invoice_date": "29/10/2026",
+      "ewb_no": "402932583851",
+      "freight": "To Be Billed"
+    }
+  }
+}

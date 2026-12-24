@@ -1,0 +1,96 @@
+{
+  "case_id": "case_0030",
+  "fault": "none",
+  "difficulty": "moderate",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-02484",
+      "invoice_date": "13/11/2026",
+      "supplier_name": "Lakshmi Wires Trading Company",
+      "supplier_gstin": "23EIXFL1147Q1Z2",
+      "supplier_address": "183, Bazaar Peth, Indore - 452001",
+      "supplier_state": "Madhya Pradesh",
+      "buyer_name": "Sai Enterprises & Co.",
+      "buyer_gstin": "23NJZCS1820I1Z8",
+      "buyer_address": "58, GIDC Phase II, Indore - 452001",
+      "buyer_state": "Madhya Pradesh",
+      "place_of_supply": "23",
+      "items": [
+        {
+          "description": "Jaggery Powder 1kg",
+          "hsn": "17011310",
+          "qty": 131,
+          "unit": "KGS",
+          "rate": 69,
+          "gst_rate": 5,
+          "amount": 9039
+        },
+        {
+          "description": "Handloom Cotton Saree",
+          "hsn": "52084290",
+          "qty": 354,
+          "unit": "NOS",
+          "rate": 957,
+          "gst_rate": 5,
+          "amount": 338778
+        },
+        {
+          "description": "LED Bulb 9W B22",
+          "hsn": "85395000",
+          "qty": 271,
+          "unit": "NOS",
+          "rate": 73.5,
+          "gst_rate": 18,
+          "amount": 19918.5
+        }
+      ],
+      "taxable_total": 367735.5,
+      "cgst": 10488.09,
+      "sgst": 10488.09,
+      "igst": 0.0,
+      "round_off": 0.32,
+      "grand_total": 388712.0,
+      "amount_in_words": "Rupees Three Lakh Eighty Eight Thousand Seven Hundred Twelve Only"
+    },
+    "ewaybill": {
+      "ewb_no": "241874649391",
+      "ewb_date": "13/11/2026",
+      "ewb_time": "12:09 AM",
+      "valid_until": "15/11/2026",
+      "distance_km": 202,
+      "from_gstin": "23EIXFL1147Q1Z2",
+      "to_gstin": "23NJZCS1820I1Z8",
+      "from_place": "Indore, Madhya Pradesh - 452001",
+      "to_place": "Indore, Madhya Pradesh - 452001",
+      "doc_no": "INV-2627-02484",
+      "doc_date": "13/11/2026",
+      "hsn": "52084290",
+      "goods_desc": "Handloom Cotton Saree",
+      "taxable_value": 367735.5,
+      "total_value": 388712.0,
+      "vehicle_no": "MP40AZ6512",
+      "transporter_name": "Navbharat Roadlines"
+    },
+    "lr": {
+      "lr_no": "IND/8016",
+      "lr_date": "14/11/2026",
+      "transporter_name": "Navbharat Roadlines",
+      "consignor_name": "Lakshmi Wires Trading Company",
+      "consignor_gstin": "23EIXFL1147Q1Z2",
+      "consignee_name": "Sai Enterprises & Co.",
+      "consignee_gstin": "23NJZCS1820I1Z8",
+      "from_city": "Indore",
+      "to_city": "Indore",
+      "vehicle_no": "MP40AZ6512",
+      "packages": 56,
+      "goods_desc": "Handloom Cotton Saree",
+      "weight_kg": 8553,
+      "invoice_no": "INV-2627-02484",
+      "invoice_date": "13/11/2026",
+      "ewb_no": "241874649391",
+      "freight": "To Be Billed"
+    }
+  }
+}

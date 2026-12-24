@@ -1,0 +1,96 @@
+{
+  "case_id": "case_0021",
+  "fault": "none",
+  "difficulty": "hard",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-04659",
+      "invoice_date": "20/10/2026",
+      "supplier_name": "Chandan Steel & Co.",
+      "supplier_gstin": "32JPQFC9871J1ZR",
+      "supplier_address": "188, Old Mandi, Kochi - 682001",
+      "supplier_state": "Kerala",
+      "buyer_name": "Lakshmi Textiles Trading Company",
+      "buyer_gstin": "29RYICL0007O3ZF",
+      "buyer_address": "216, Market Yard, Hubballi - 580020",
+      "buyer_state": "Karnataka",
+      "place_of_supply": "29",
+      "items": [
+        {
+          "description": "Copper Winding Wire 1.2mm",
+          "hsn": "74081110",
+          "qty": 1740,
+          "unit": "KGS",
+          "rate": 811,
+          "gst_rate": 18,
+          "amount": 1411140
+        },
+        {
+          "description": "Engine Oil 15W-40 5L",
+          "hsn": "27101980",
+          "qty": 474,
+          "unit": "NOS",
+          "rate": 1235.5,
+          "gst_rate": 18,
+          "amount": 585627.0
+        },
+        {
+          "description": "Cotton Yarn 40s Combed",
+          "hsn": "52051210",
+          "qty": 1513,
+          "unit": "KGS",
+          "rate": 249,
+          "gst_rate": 5,
+          "amount": 376737
+        }
+      ],
+      "taxable_total": 2373504.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 378254.91,
+      "round_off": 0.09,
+      "grand_total": 2751759.0,
+      "amount_in_words": "Rupees Twenty Seven Lakh Fifty One Thousand Seven Hundred Fifty Nine Only"
+    },
+    "ewaybill": {
+      "ewb_no": "226589955884",
+      "ewb_date": "21/10/2026",
+      "ewb_time": "05:08 PM",
+      "valid_until": "25/10/2026",
+      "distance_km": 769,
+      "from_gstin": "32JPQFC9871J1ZR",
+      "to_gstin": "29RYICL0007O3ZF",
+      "from_place": "Kochi, Kerala - 682001",
+      "to_place": "Hubballi, Karnataka - 580020",
+      "doc_no": "INV-2627-04659",
+      "doc_date": "20/10/2026",
+      "hsn": "74081110",
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "taxable_value": 2373504.0,
+      "total_value": 2751759.0,
+      "vehicle_no": "KL20KP3489",
+      "transporter_name": "Jai Hind Freight Carriers"
+    },
+    "lr": {
+      "lr_no": "KOC/4108",
+      "lr_date": "21/10/2026",
+      "transporter_name": "Jai Hind Freight Carriers",
+      "consignor_name": "Chandan Steel & Co.",
+      "consignor_gstin": "32JPQFC9871J1ZR",
+      "consignee_name": "Lakshmi Textiles Trading Company",
+      "consignee_gstin": "29RYICL0007O3ZF",
+      "from_city": "Kochi",
+      "to_city": "Hubballi",
+      "vehicle_no": "KL20KP3489",
+      "packages": 61,
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "weight_kg": 5453,
+      "invoice_no": "INV-2627-04659",
+      "invoice_date": "20/10/2026",
+      "ewb_no": "226589955884",
+      "freight": "To Be Billed"
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "case_id": "case_0011",
+  "fault": "invoice_no_mismatch",
+  "difficulty": "hard",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_INVOICE_NO"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "KEL/26-27/2038",
+      "invoice_date": "30/10/2026",
+      "supplier_name": "Kaveri Enterprises LLP",
+      "supplier_gstin": "03FLXCK7663K3ZX",
+      "supplier_address": "181, Transport Nagar, Amritsar - 143001",
+      "supplier_state": "Punjab",
+      "buyer_name": "Amrit Electricals Pvt Ltd",
+      "buyer_gstin": "09MLKFA0098K3Z4",
+      "buyer_address": "172, Transport Nagar, Noida - 201301",
+      "buyer_state": "Uttar Pradesh",
+      "place_of_supply": "09",
+      "items": [
+        {
+          "description": "Handloom Cotton Saree",
+          "hsn": "52084290",
+          "qty": 382,
+          "unit": "NOS",
+          "rate": 1387,
+          "gst_rate": 5,
+          "amount": 529834
+        },
+        {
+          "description": "Cotton Yarn 40s Combed",
+          "hsn": "52051210",
+          "qty": 1216,
+          "unit": "KGS",
+          "rate": 289,
+          "gst_rate": 5,
+          "amount": 351424
+        },
+        {
+          "description": "Engine Oil 15W-40 5L",
+          "hsn": "27101980",
+          "qty": 42,
+          "unit": "NOS",
+          "rate": 1356,
+          "gst_rate": 18,
+          "amount": 56952
+        },
+        {
+          "description": "Vitrified Floor Tiles 600x600",
+          "hsn": "69072100",
+          "qty": 202,
+          "unit": "BOX",
+          "rate": 591.5,
+          "gst_rate": 18,
+          "amount": 119483.0
+        }
+      ],
+      "taxable_total": 1057693.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 75821.2,
+      "round_off": -0.2,
+      "grand_total": 1133514.0,
+      "amount_in_words": "Rupees Eleven Lakh Thirty Three Thousand Five Hundred Fourteen Only"
+    },
+    "ewaybill": {
+      "ewb_no": "136915432145",
+      "ewb_date": "30/10/2026",
+      "ewb_time": "08:32 PM",
+      "valid_until": "06/11/2026",
+      "distance_km": 1398,
+      "from_gstin": "03FLXCK7663K3ZX",
+      "to_gstin": "09MLKFA0098K3Z4",
+      "from_place": "Amritsar, Punjab - 143001",
+      "to_place": "Noida, Uttar Pradesh - 201301",
+      "doc_no": "KEL/26-27/2038",
+      "doc_date": "30/10/2026",
+      "hsn": "52084290",
+      "goods_desc": "Handloom Cotton Saree",
+      "taxable_value": 1057693.0,
+      "total_value": 1133514.0,
+      "vehicle_no": "PB33UH6741",
+      "transporter_name": "Royal Star Logistics"
+    },
+    "lr": {
+      "lr_no": "AMR/6751",
+      "lr_date": "31/10/2026",
+      "transporter_name": "Royal Star Logistics",
+      "consignor_name": "Kaveri Enterprises LLP",
+      "consignor_gstin": "03FLXCK7663K3ZX",
+      "consignee_name": "Amrit Electricals Pvt Ltd",
+      "consignee_gstin": "09MLKFA0098K3Z4",
+      "from_city": "Amritsar",
+      "to_city": "Noida",
+      "vehicle_no": "PB33UH6741",
+      "packages": 12,
+      "goods_desc": "Handloom Cotton Saree",
+      "weight_kg": 4388,
+      "invoice_no": "KEL/26-37/2038",
+      "invoice_date": "30/10/2026",
+      "ewb_no": "136915432145",
+      "freight": "To Pay"
+    }
+  }
+}

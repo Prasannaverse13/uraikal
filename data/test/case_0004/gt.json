@@ -1,0 +1,98 @@
+{
+  "case_id": "case_0004",
+  "fault": "hsn_mismatch",
+  "difficulty": "hard",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_HSN"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "1601",
+      "invoice_date": "05/10/2026",
+      "supplier_name": "Lakshmi Traders Private Limited",
+      "supplier_gstin": "36GTRFL4962R3ZW",
+      "supplier_address": "144, Old Mandi, Warangal - 506002",
+      "supplier_state": "Telangana",
+      "buyer_name": "Om Electricals & Co.",
+      "buyer_gstin": "36WILFO7408H1ZX",
+      "buyer_address": "97, Transport Nagar, Hyderabad - 500001",
+      "buyer_state": "Telangana",
+      "place_of_supply": "36",
+      "items": [
+        {
+          "description": "Vitrified Floor Tiles 600x600",
+          "hsn": "69072100",
+          "qty": 84,
+          "unit": "BOX",
+          "rate": 747,
+          "gst_rate": 18,
+          "amount": 62748
+        },
+        {
+          "description": "Portland Cement OPC 53",
+          "hsn": "25232930",
+          "qty": 345,
+          "unit": "BAG",
+          "rate": 393.5,
+          "gst_rate": 18,
+          "amount": 135757.5
+        },
+        {
+          "description": "Engine Oil 15W-40 5L",
+          "hsn": "27101980",
+          "qty": 40,
+          "unit": "NOS",
+          "rate": 1413,
+          "gst_rate": 18,
+          "amount": 56520
+        }
+      ],
+      "taxable_total": 255025.5,
+      "cgst": 22952.29,
+      "sgst": 22952.29,
+      "igst": 0.0,
+      "round_off": -0.08,
+      "grand_total": 300930.0,
+      "amount_in_words": "Rupees Three Lakh Nine Hundred Thirty Only"
+    },
+    "ewaybill": {
+      "ewb_no": "384638849855",
+      "ewb_date": "06/10/2026",
+      "ewb_time": "12:55 AM",
+      "valid_until": "07/10/2026",
+      "distance_km": 48,
+      "from_gstin": "36GTRFL4962R3ZW",
+      "to_gstin": "36WILFO7408H1ZX",
+      "from_place": "Warangal, Telangana - 506002",
+      "to_place": "Hyderabad, Telangana - 500001",
+      "doc_no": "1601",
+      "doc_date": "05/10/2026",
+      "hsn": "39172390",
+      "goods_desc": "Portland Cement OPC 53",
+      "taxable_value": 255025.5,
+      "total_value": 300930.0,
+      "vehicle_no": "TG34HA7902",
+      "transporter_name": "Sangam Logistics"
+    },
+    "lr": {
+      "lr_no": "WAR/6447",
+      "lr_date": "07/10/2026",
+      "transporter_name": "Sangam Logistics",
+      "consignor_name": "Lakshmi Traders Private Limited",
+      "consignor_gstin": "36GTRFL4962R3ZW",
+      "consignee_name": "Om Electricals & Co.",
+      "consignee_gstin": "36WILFO7408H1ZX",
+      "from_city": "Warangal",
+      "to_city": "Hyderabad",
+      "vehicle_no": "TG34HA7902",
+      "packages": 36,
+      "goods_desc": "Portland Cement OPC 53",
+      "weight_kg": 2152,
+      "invoice_no": "1601",
+      "invoice_date": "05/10/2026",
+      "ewb_no": "384638849855",
+      "freight": "To Pay"
+    }
+  }
+}

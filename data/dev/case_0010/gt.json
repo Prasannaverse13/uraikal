@@ -1,0 +1,105 @@
+{
+  "case_id": "case_0010",
+  "fault": "none",
+  "difficulty": "clean",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "2531",
+      "invoice_date": "15/10/2026",
+      "supplier_name": "Vaigai Agro",
+      "supplier_gstin": "03YMGFV1875W2ZV",
+      "supplier_address": "7, Ring Road, Ludhiana - 141001",
+      "supplier_state": "Punjab",
+      "buyer_name": "Indrayani Agro Trading Company",
+      "buyer_gstin": "03LPGCI0711B2ZB",
+      "buyer_address": "215, Industrial Estate, Amritsar - 143001",
+      "buyer_state": "Punjab",
+      "place_of_supply": "03",
+      "items": [
+        {
+          "description": "TMT Steel Bar Fe-500 12mm",
+          "hsn": "72142090",
+          "qty": 2019,
+          "unit": "KGS",
+          "rate": 63,
+          "gst_rate": 18,
+          "amount": 127197
+        },
+        {
+          "description": "Vitrified Floor Tiles 600x600",
+          "hsn": "69072100",
+          "qty": 106,
+          "unit": "BOX",
+          "rate": 556,
+          "gst_rate": 18,
+          "amount": 58936
+        },
+        {
+          "description": "Copper Winding Wire 1.2mm",
+          "hsn": "74081110",
+          "qty": 144,
+          "unit": "KGS",
+          "rate": 899,
+          "gst_rate": 18,
+          "amount": 129456
+        },
+        {
+          "description": "CTC Tea Packaged",
+          "hsn": "09024020",
+          "qty": 443,
+          "unit": "KGS",
+          "rate": 355.5,
+          "gst_rate": 5,
+          "amount": 157486.5
+        }
+      ],
+      "taxable_total": 473075.5,
+      "cgst": 32340.17,
+      "sgst": 32340.17,
+      "igst": 0.0,
+      "round_off": 0.16,
+      "grand_total": 537756.0,
+      "amount_in_words": "Rupees Five Lakh Thirty Seven Thousand Seven Hundred Fifty Six Only"
+    },
+    "ewaybill": {
+      "ewb_no": "317673850514",
+      "ewb_date": "15/10/2026",
+      "ewb_time": "05:23 AM",
+      "valid_until": "18/10/2026",
+      "distance_km": 408,
+      "from_gstin": "03YMGFV1875W2ZV",
+      "to_gstin": "03LPGCI0711B2ZB",
+      "from_place": "Ludhiana, Punjab - 141001",
+      "to_place": "Amritsar, Punjab - 143001",
+      "doc_no": "2531",
+      "doc_date": "15/10/2026",
+      "hsn": "09024020",
+      "goods_desc": "CTC Tea Packaged",
+      "taxable_value": 473075.5,
+      "total_value": 537756.0,
+      "vehicle_no": "PB47UW5119",
+      "transporter_name": "Shivam Transport Co."
+    },
+    "lr": {
+      "lr_no": "33242",
+      "lr_date": "16/10/2026",
+      "transporter_name": "Shivam Transport Co.",
+      "consignor_name": "Vaigai Agro",
+      "consignor_gstin": "03YMGFV1875W2ZV",
+      "consignee_name": "Indrayani Agro Trading Company",
+      "consignee_gstin": "03LPGCI0711B2ZB",
+      "from_city": "Ludhiana",
+      "to_city": "Amritsar",
+      "vehicle_no": "PB47UW5119",
+      "packages": 8,
+      "goods_desc": "CTC Tea Packaged",
+      "weight_kg": 3160,
+      "invoice_no": "2531",
+      "invoice_date": "15/10/2026",
+      "ewb_no": "317673850514",
+      "freight": "To Pay"
+    }
+  }
+}

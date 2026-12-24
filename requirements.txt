@@ -1,0 +1,16 @@
+# core (pipeline, generator, evaluation)
+pillow>=10.1
+matplotlib>=3.7      # only for its bundled DejaVu fonts, so generated images match on every OS
+requests>=2.31
+pytest>=8
+
+# running Patram 1.5 locally (GPU) - versions tested on the model card
+# torch==2.10.0
+# transformers==4.57.6
+# accelerate
+# einops
+# huggingface_hub
+# bitsandbytes        # only for --quant 4bit / 8bit
+
+# web demo
+# gradio>=4

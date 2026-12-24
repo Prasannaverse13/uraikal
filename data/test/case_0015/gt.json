@@ -1,0 +1,89 @@
+{
+  "case_id": "case_0015",
+  "fault": "invoice_no_mismatch",
+  "difficulty": "moderate",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_INVOICE_NO"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "CIP/26-27/1015",
+      "invoice_date": "09/11/2026",
+      "supplier_name": "Chandan Industries Pvt Ltd",
+      "supplier_gstin": "24LAQCC5001P1Z5",
+      "supplier_address": "134, Bazaar Peth, Rajkot - 360001",
+      "supplier_state": "Gujarat",
+      "buyer_name": "Indrayani Cement Agencies Trading Company",
+      "buyer_gstin": "24QOHCI3103W2ZW",
+      "buyer_address": "133, Bazaar Peth, Surat - 395003",
+      "buyer_state": "Gujarat",
+      "place_of_supply": "24",
+      "items": [
+        {
+          "description": "Two Wheeler Tyre 90/90-17",
+          "hsn": "40114010",
+          "qty": 192,
+          "unit": "NOS",
+          "rate": 1569.5,
+          "gst_rate": 18,
+          "amount": 301344.0
+        },
+        {
+          "description": "Jaggery Powder 1kg",
+          "hsn": "17011310",
+          "qty": 288,
+          "unit": "KGS",
+          "rate": 60,
+          "gst_rate": 5,
+          "amount": 17280
+        }
+      ],
+      "taxable_total": 318624.0,
+      "cgst": 27552.96,
+      "sgst": 27552.96,
+      "igst": 0.0,
+      "round_off": 0.08,
+      "grand_total": 373730.0,
+      "amount_in_words": "Rupees Three Lakh Seventy Three Thousand Seven Hundred Thirty Only"
+    },
+    "ewaybill": {
+      "ewb_no": "477976565547",
+      "ewb_date": "09/11/2026",
+      "ewb_time": "01:04 AM",
+      "valid_until": "11/11/2026",
+      "distance_km": 322,
+      "from_gstin": "24LAQCC5001P1Z5",
+      "to_gstin": "24QOHCI3103W2ZW",
+      "from_place": "Rajkot, Gujarat - 360001",
+      "to_place": "Surat, Gujarat - 395003",
+      "doc_no": "CIP/26-23/1015",
+      "doc_date": "09/11/2026",
+      "hsn": "40114010",
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "taxable_value": 318624.0,
+      "total_value": 373730.0,
+      "vehicle_no": "GJ11VY6799",
+      "transporter_name": "Kesari Transport Co."
+    },
+    "lr": {
+      "lr_no": "94593",
+      "lr_date": "09/11/2026",
+      "transporter_name": "Kesari Transport Co.",
+      "consignor_name": "Chandan Industries Pvt Ltd",
+      "consignor_gstin": "24LAQCC5001P1Z5",
+      "consignee_name": "Indrayani Cement Agencies Trading Company",
+      "consignee_gstin": "24QOHCI3103W2ZW",
+      "from_city": "Rajkot",
+      "to_city": "Surat",
+      "vehicle_no": "GJ11VY6799",
+      "packages": 15,
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "weight_kg": 6487,
+      "invoice_no": "CIP/26-27/1015",
+      "invoice_date": "09/11/2026",
+      "ewb_no": "477976565547",
+      "freight": "To Pay"
+    }
+  }
+}

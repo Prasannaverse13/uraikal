@@ -1,0 +1,87 @@
+{
+  "case_id": "case_0008",
+  "fault": "none",
+  "difficulty": "moderate",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-00770",
+      "invoice_date": "14/10/2026",
+      "supplier_name": "Narmada Electricals LLP",
+      "supplier_gstin": "08RAAFN1580W3Z0",
+      "supplier_address": "249, MG Road, Jaipur - 302001",
+      "supplier_state": "Rajasthan",
+      "buyer_name": "Annapurna Steel & Co.",
+      "buyer_gstin": "08IATCA9445O3ZD",
+      "buyer_address": "199, Transport Nagar, Jaipur - 302001",
+      "buyer_state": "Rajasthan",
+      "place_of_supply": "08",
+      "items": [
+        {
+          "description": "Cotton Yarn 40s Combed",
+          "hsn": "52051210",
+          "qty": 604,
+          "unit": "KGS",
+          "rate": 299,
+          "gst_rate": 5,
+          "amount": 180596
+        },
+        {
+          "description": "PVC Pipe 110mm 6kgf",
+          "hsn": "39172390",
+          "qty": 309,
+          "unit": "NOS",
+          "rate": 508,
+          "gst_rate": 18,
+          "amount": 156972
+        }
+      ],
+      "taxable_total": 337568,
+      "cgst": 18642.38,
+      "sgst": 18642.38,
+      "igst": 0.0,
+      "round_off": 0.24,
+      "grand_total": 374853.0,
+      "amount_in_words": "Rupees Three Lakh Seventy Four Thousand Eight Hundred Fifty Three Only"
+    },
+    "ewaybill": {
+      "ewb_no": "162893329762",
+      "ewb_date": "14/10/2026",
+      "ewb_time": "06:25 AM",
+      "valid_until": "15/10/2026",
+      "distance_km": 92,
+      "from_gstin": "08RAAFN1580W3Z0",
+      "to_gstin": "08IATCA9445O3ZD",
+      "from_place": "Jaipur, Rajasthan - 302001",
+      "to_place": "Jaipur, Rajasthan - 302001",
+      "doc_no": "INV-2627-00770",
+      "doc_date": "14/10/2026",
+      "hsn": "52051210",
+      "goods_desc": "Cotton Yarn 40s Combed",
+      "taxable_value": 337568,
+      "total_value": 374853.0,
+      "vehicle_no": "RJ02UM7889",
+      "transporter_name": "Jai Hind Freight Carriers"
+    },
+    "lr": {
+      "lr_no": "80008",
+      "lr_date": "15/10/2026",
+      "transporter_name": "Jai Hind Freight Carriers",
+      "consignor_name": "Narmada Electricals LLP",
+      "consignor_gstin": "08RAAFN1580W3Z0",
+      "consignee_name": "Annapurna Steel & Co.",
+      "consignee_gstin": "08IATCA9445O3ZD",
+      "from_city": "Jaipur",
+      "to_city": "Jaipur",
+      "vehicle_no": "RJ02UM7889",
+      "packages": 55,
+      "goods_desc": "Cotton Yarn 40s Combed",
+      "weight_kg": 5889,
+      "invoice_no": "INV-2627-00770",
+      "invoice_date": "14/10/2026",
+      "ewb_no": "162893329762",
+      "freight": "To Be Billed"
+    }
+  }
+}

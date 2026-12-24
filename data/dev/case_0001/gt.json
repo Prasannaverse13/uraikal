@@ -1,0 +1,107 @@
+{
+  "case_id": "case_0001",
+  "fault": "arithmetic_error",
+  "difficulty": "moderate",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "INV_ARITHMETIC"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "1688",
+      "invoice_date": "08/10/2026",
+      "supplier_name": "Trimurti Lubricants LLP",
+      "supplier_gstin": "36SJRCT2961D3Z0",
+      "supplier_address": "149, Bazaar Peth, Hyderabad - 500001",
+      "supplier_state": "Telangana",
+      "buyer_name": "Vindhya Polymers LLP",
+      "buyer_gstin": "36UGLPV1596R3ZK",
+      "buyer_address": "18, Station Road, Hyderabad - 500001",
+      "buyer_state": "Telangana",
+      "place_of_supply": "36",
+      "items": [
+        {
+          "description": "Engine Oil 15W-40 5L",
+          "hsn": "27101980",
+          "qty": 248,
+          "unit": "NOS",
+          "rate": 1399,
+          "gst_rate": 18,
+          "amount": 346952
+        },
+        {
+          "description": "LED Bulb 9W B22",
+          "hsn": "85395000",
+          "qty": 195,
+          "unit": "NOS",
+          "rate": 67,
+          "gst_rate": 18,
+          "amount": 13065
+        },
+        {
+          "description": "Portland Cement OPC 53",
+          "hsn": "25232930",
+          "qty": 112,
+          "unit": "BAG",
+          "rate": 419,
+          "gst_rate": 18,
+          "amount": 56928
+        },
+        {
+          "description": "Copper Winding Wire 1.2mm",
+          "hsn": "74081110",
+          "qty": 435,
+          "unit": "KGS",
+          "rate": 856.5,
+          "gst_rate": 18,
+          "amount": 372577.5
+        }
+      ],
+      "taxable_total": 779522.5,
+      "cgst": 70157.02,
+      "sgst": 70157.02,
+      "igst": 0.0,
+      "round_off": 0.46,
+      "grand_total": 919837.0,
+      "amount_in_words": "Rupees Nine Lakh Nineteen Thousand Eight Hundred Thirty Seven Only"
+    },
+    "ewaybill": {
+      "ewb_no": "449118625276",
+      "ewb_date": "08/10/2026",
+      "ewb_time": "05:30 AM",
+      "valid_until": "10/10/2026",
+      "distance_km": 205,
+      "from_gstin": "36SJRCT2961D3Z0",
+      "to_gstin": "36UGLPV1596R3ZK",
+      "from_place": "Hyderabad, Telangana - 500001",
+      "to_place": "Hyderabad, Telangana - 500001",
+      "doc_no": "1688",
+      "doc_date": "08/10/2026",
+      "hsn": "74081110",
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "taxable_value": 779522.5,
+      "total_value": 919837.0,
+      "vehicle_no": "26BH2271YR",
+      "transporter_name": "Navbharat Roadways"
+    },
+    "lr": {
+      "lr_no": "HYD/5672",
+      "lr_date": "09/10/2026",
+      "transporter_name": "Navbharat Roadways",
+      "consignor_name": "Trimurti Lubricants LLP",
+      "consignor_gstin": "36SJRCT2961D3Z0",
+      "consignee_name": "Vindhya Polymers LLP",
+      "consignee_gstin": "36UGLPV1596R3ZK",
+      "from_city": "Hyderabad",
+      "to_city": "Hyderabad",
+      "vehicle_no": "26BH2271YR",
+      "packages": 68,
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "weight_kg": 1394,
+      "invoice_no": "1688",
+      "invoice_date": "08/10/2026",
+      "ewb_no": "449118625276",
+      "freight": "To Be Billed"
+    }
+  }
+}

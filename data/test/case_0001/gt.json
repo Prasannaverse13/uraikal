@@ -1,0 +1,107 @@
+{
+  "case_id": "case_0001",
+  "fault": "ewb_ref_mismatch",
+  "difficulty": "hard",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_EWB_NO"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "3743",
+      "invoice_date": "16/10/2026",
+      "supplier_name": "Suryodaya Enterprises Private Limited",
+      "supplier_gstin": "36SHYCS2113B3ZJ",
+      "supplier_address": "67, Bazaar Peth, Warangal - 506002",
+      "supplier_state": "Telangana",
+      "buyer_name": "Amrit Ceramics Trading Company",
+      "buyer_gstin": "32VDWPA7035P1ZJ",
+      "buyer_address": "237, Industrial Estate, Kochi - 682001",
+      "buyer_state": "Kerala",
+      "place_of_supply": "32",
+      "items": [
+        {
+          "description": "Two Wheeler Tyre 90/90-17",
+          "hsn": "40114010",
+          "qty": 215,
+          "unit": "NOS",
+          "rate": 1742,
+          "gst_rate": 18,
+          "amount": 374530
+        },
+        {
+          "description": "LED Bulb 9W B22",
+          "hsn": "85395000",
+          "qty": 290,
+          "unit": "NOS",
+          "rate": 80.5,
+          "gst_rate": 18,
+          "amount": 23345.0
+        },
+        {
+          "description": "PVC Pipe 110mm 6kgf",
+          "hsn": "39172390",
+          "qty": 255,
+          "unit": "NOS",
+          "rate": 482,
+          "gst_rate": 18,
+          "amount": 122910
+        },
+        {
+          "description": "Jaggery Powder 1kg",
+          "hsn": "17011310",
+          "qty": 929,
+          "unit": "KGS",
+          "rate": 64,
+          "gst_rate": 5,
+          "amount": 59456
+        }
+      ],
+      "taxable_total": 580241.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 96714.1,
+      "round_off": -0.1,
+      "grand_total": 676955.0,
+      "amount_in_words": "Rupees Six Lakh Seventy Six Thousand Nine Hundred Fifty Five Only"
+    },
+    "ewaybill": {
+      "ewb_no": "297875347787",
+      "ewb_date": "16/10/2026",
+      "ewb_time": "07:53 PM",
+      "valid_until": "18/10/2026",
+      "distance_km": 317,
+      "from_gstin": "36SHYCS2113B3ZJ",
+      "to_gstin": "32VDWPA7035P1ZJ",
+      "from_place": "Warangal, Telangana - 506002",
+      "to_place": "Kochi, Kerala - 682001",
+      "doc_no": "3743",
+      "doc_date": "16/10/2026",
+      "hsn": "40114010",
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "taxable_value": 580241.0,
+      "total_value": 676955.0,
+      "vehicle_no": "TG36VB5752",
+      "transporter_name": "Royal Star Transport Co."
+    },
+    "lr": {
+      "lr_no": "WAR/1711",
+      "lr_date": "16/10/2026",
+      "transporter_name": "Royal Star Transport Co.",
+      "consignor_name": "Suryodaya Enterprises Private Limited",
+      "consignor_gstin": "36SHYCS2113B3ZJ",
+      "consignee_name": "Amrit Ceramics Trading Company",
+      "consignee_gstin": "32VDWPA7035P1ZJ",
+      "from_city": "Warangal",
+      "to_city": "Kochi",
+      "vehicle_no": "TG36VB5752",
+      "packages": 70,
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "weight_kg": 1453,
+      "invoice_no": "3743",
+      "invoice_date": "16/10/2026",
+      "ewb_no": "297885347787",
+      "freight": "To Be Billed"
+    }
+  }
+}

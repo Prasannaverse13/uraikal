@@ -1,0 +1,89 @@
+{
+  "case_id": "case_0027",
+  "fault": "value_mismatch",
+  "difficulty": "clean",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_VALUE"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "AFP/26-27/3876",
+      "invoice_date": "19/10/2026",
+      "supplier_name": "Annapurna Foods Private Limited",
+      "supplier_gstin": "24HZLFA3245M2ZQ",
+      "supplier_address": "208, Market Yard, Ahmedabad - 380001",
+      "supplier_state": "Gujarat",
+      "buyer_name": "Konark Cement Agencies",
+      "buyer_gstin": "32HVXCK2070E2Z5",
+      "buyer_address": "161, Old Mandi, Kochi - 682001",
+      "buyer_state": "Kerala",
+      "place_of_supply": "32",
+      "items": [
+        {
+          "description": "Jaggery Powder 1kg",
+          "hsn": "17011310",
+          "qty": 758,
+          "unit": "KGS",
+          "rate": 72.5,
+          "gst_rate": 5,
+          "amount": 54955.0
+        },
+        {
+          "description": "Basmati Rice 25kg Bag",
+          "hsn": "10063020",
+          "qty": 336,
+          "unit": "BAG",
+          "rate": 2491,
+          "gst_rate": 5,
+          "amount": 836976
+        }
+      ],
+      "taxable_total": 891931.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 44596.55,
+      "round_off": 0.45,
+      "grand_total": 936528.0,
+      "amount_in_words": "Rupees Nine Lakh Thirty Six Thousand Five Hundred Twenty Eight Only"
+    },
+    "ewaybill": {
+      "ewb_no": "445106476012",
+      "ewb_date": "20/10/2026",
+      "ewb_time": "07:31 AM",
+      "valid_until": "31/10/2026",
+      "distance_km": 2050,
+      "from_gstin": "24HZLFA3245M2ZQ",
+      "to_gstin": "32HVXCK2070E2Z5",
+      "from_place": "Ahmedabad, Gujarat - 380001",
+      "to_place": "Kochi, Kerala - 682001",
+      "doc_no": "AFP/26-27/3876",
+      "doc_date": "19/10/2026",
+      "hsn": "10063020",
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "taxable_value": 891931.0,
+      "total_value": 640406.0,
+      "vehicle_no": "GJ13YU3815",
+      "transporter_name": "Shivam Roadlines"
+    },
+    "lr": {
+      "lr_no": "30375",
+      "lr_date": "21/10/2026",
+      "transporter_name": "Shivam Roadlines",
+      "consignor_name": "Annapurna Foods Private Limited",
+      "consignor_gstin": "24HZLFA3245M2ZQ",
+      "consignee_name": "Konark Cement Agencies",
+      "consignee_gstin": "32HVXCK2070E2Z5",
+      "from_city": "Ahmedabad",
+      "to_city": "Kochi",
+      "vehicle_no": "GJ13YU3815",
+      "packages": 63,
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "weight_kg": 3508,
+      "invoice_no": "AFP/26-27/3876",
+      "invoice_date": "19/10/2026",
+      "ewb_no": "445106476012",
+      "freight": "To Be Billed"
+    }
+  }
+}

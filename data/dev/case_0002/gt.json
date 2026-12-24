@@ -1,0 +1,105 @@
+{
+  "case_id": "case_0002",
+  "fault": "none",
+  "difficulty": "hard",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "772",
+      "invoice_date": "29/10/2026",
+      "supplier_name": "Himgiri Ceramics & Co.",
+      "supplier_gstin": "24CGVFH4960Z1ZK",
+      "supplier_address": "210, Ring Road, Surat - 395003",
+      "supplier_state": "Gujarat",
+      "buyer_name": "Ganesh Tyre House LLP",
+      "buyer_gstin": "33WUVCG5999E2Z4",
+      "buyer_address": "218, GIDC Phase II, Chennai - 600001",
+      "buyer_state": "Tamil Nadu",
+      "place_of_supply": "33",
+      "items": [
+        {
+          "description": "CTC Tea Packaged",
+          "hsn": "09024020",
+          "qty": 761,
+          "unit": "KGS",
+          "rate": 350,
+          "gst_rate": 5,
+          "amount": 266350
+        },
+        {
+          "description": "Vitrified Floor Tiles 600x600",
+          "hsn": "69072100",
+          "qty": 283,
+          "unit": "BOX",
+          "rate": 726,
+          "gst_rate": 18,
+          "amount": 205458
+        },
+        {
+          "description": "Engine Oil 15W-40 5L",
+          "hsn": "27101980",
+          "qty": 225,
+          "unit": "NOS",
+          "rate": 1200,
+          "gst_rate": 18,
+          "amount": 270000
+        },
+        {
+          "description": "Basmati Rice 25kg Bag",
+          "hsn": "10063020",
+          "qty": 183,
+          "unit": "BAG",
+          "rate": 1894.5,
+          "gst_rate": 5,
+          "amount": 346693.5
+        }
+      ],
+      "taxable_total": 1088501.5,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 116234.62,
+      "round_off": -0.12,
+      "grand_total": 1204736.0,
+      "amount_in_words": "Rupees Twelve Lakh Four Thousand Seven Hundred Thirty Six Only"
+    },
+    "ewaybill": {
+      "ewb_no": "387706589481",
+      "ewb_date": "29/10/2026",
+      "ewb_time": "07:09 PM",
+      "valid_until": "31/10/2026",
+      "distance_km": 289,
+      "from_gstin": "24CGVFH4960Z1ZK",
+      "to_gstin": "33WUVCG5999E2Z4",
+      "from_place": "Surat, Gujarat - 395003",
+      "to_place": "Chennai, Tamil Nadu - 600001",
+      "doc_no": "772",
+      "doc_date": "29/10/2026",
+      "hsn": "10063020",
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "taxable_value": 1088501.5,
+      "total_value": 1204736.0,
+      "vehicle_no": "GJ15DC5351",
+      "transporter_name": "Ashirwad Freight Carriers"
+    },
+    "lr": {
+      "lr_no": "SUR/3074",
+      "lr_date": "29/10/2026",
+      "transporter_name": "Ashirwad Freight Carriers",
+      "consignor_name": "Himgiri Ceramics & Co.",
+      "consignor_gstin": "24CGVFH4960Z1ZK",
+      "consignee_name": "Ganesh Tyre House LLP",
+      "consignee_gstin": "33WUVCG5999E2Z4",
+      "from_city": "Surat",
+      "to_city": "Chennai",
+      "vehicle_no": "GJ15DC5351",
+      "packages": 21,
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "weight_kg": 5758,
+      "invoice_no": "772",
+      "invoice_date": "29/10/2026",
+      "ewb_no": "387706589481",
+      "freight": "To Pay"
+    }
+  }
+}

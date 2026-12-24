@@ -1,0 +1,98 @@
+{
+  "case_id": "case_0057",
+  "fault": "validity_tamper",
+  "difficulty": "clean",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "EWB_VALIDITY_RULE"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-02769",
+      "invoice_date": "09/12/2026",
+      "supplier_name": "Shree Ceramics Pvt Ltd",
+      "supplier_gstin": "32YTRFS6125I1Z8",
+      "supplier_address": "199, GIDC Phase II, Kochi - 682001",
+      "supplier_state": "Kerala",
+      "buyer_name": "Kaveri Textiles & Co.",
+      "buyer_gstin": "29LXNCK3262Y3ZK",
+      "buyer_address": "79, Bazaar Peth, Bengaluru - 560001",
+      "buyer_state": "Karnataka",
+      "place_of_supply": "29",
+      "items": [
+        {
+          "description": "Engine Oil 15W-40 5L",
+          "hsn": "27101980",
+          "qty": 328,
+          "unit": "NOS",
+          "rate": 1290.5,
+          "gst_rate": 18,
+          "amount": 423284.0
+        },
+        {
+          "description": "Stainless Steel Utensil Set",
+          "hsn": "73239310",
+          "qty": 52,
+          "unit": "SET",
+          "rate": 1058,
+          "gst_rate": 18,
+          "amount": 55016
+        },
+        {
+          "description": "Jaggery Powder 1kg",
+          "hsn": "17011310",
+          "qty": 879,
+          "unit": "KGS",
+          "rate": 77,
+          "gst_rate": 5,
+          "amount": 67683
+        }
+      ],
+      "taxable_total": 545983.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 89478.15,
+      "round_off": -0.15,
+      "grand_total": 635461.0,
+      "amount_in_words": "Rupees Six Lakh Thirty Five Thousand Four Hundred Sixty One Only"
+    },
+    "ewaybill": {
+      "ewb_no": "357172729974",
+      "ewb_date": "10/12/2026",
+      "ewb_time": "03:52 AM",
+      "valid_until": "15/12/2026",
+      "distance_km": 337,
+      "from_gstin": "32YTRFS6125I1Z8",
+      "to_gstin": "29LXNCK3262Y3ZK",
+      "from_place": "Kochi, Kerala - 682001",
+      "to_place": "Bengaluru, Karnataka - 560001",
+      "doc_no": "INV-2627-02769",
+      "doc_date": "09/12/2026",
+      "hsn": "27101980",
+      "goods_desc": "Engine Oil 15W-40 5L",
+      "taxable_value": 545983.0,
+      "total_value": 635461.0,
+      "vehicle_no": "KL10ZM3732",
+      "transporter_name": "Pavan Putra Logistics"
+    },
+    "lr": {
+      "lr_no": "72859",
+      "lr_date": "10/12/2026",
+      "transporter_name": "Pavan Putra Logistics",
+      "consignor_name": "Shree Ceramics Pvt Ltd",
+      "consignor_gstin": "32YTRFS6125I1Z8",
+      "consignee_name": "Kaveri Textiles & Co.",
+      "consignee_gstin": "29LXNCK3262Y3ZK",
+      "from_city": "Kochi",
+      "to_city": "Bengaluru",
+      "vehicle_no": "KL10ZM3732",
+      "packages": 78,
+      "goods_desc": "Engine Oil 15W-40 5L",
+      "weight_kg": 6648,
+      "invoice_no": "INV-2627-02769",
+      "invoice_date": "09/12/2026",
+      "ewb_no": "357172729974",
+      "freight": "Paid"
+    }
+  }
+}

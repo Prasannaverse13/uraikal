@@ -1,0 +1,87 @@
+{
+  "case_id": "case_0029",
+  "fault": "none",
+  "difficulty": "moderate",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "KEL/26-27/0907",
+      "invoice_date": "31/10/2026",
+      "supplier_name": "Konark Electricals LLP",
+      "supplier_gstin": "07EFGFK2437B2ZC",
+      "supplier_address": "16, MG Road, New Delhi - 110001",
+      "supplier_state": "Delhi",
+      "buyer_name": "Sai Wires & Co.",
+      "buyer_gstin": "08YFCPS8047K3Z7",
+      "buyer_address": "203, Bazaar Peth, Jaipur - 302001",
+      "buyer_state": "Rajasthan",
+      "place_of_supply": "08",
+      "items": [
+        {
+          "description": "PVC Pipe 110mm 6kgf",
+          "hsn": "39172390",
+          "qty": 263,
+          "unit": "NOS",
+          "rate": 468,
+          "gst_rate": 18,
+          "amount": 123084
+        },
+        {
+          "description": "CTC Tea Packaged",
+          "hsn": "09024020",
+          "qty": 346,
+          "unit": "KGS",
+          "rate": 264.5,
+          "gst_rate": 5,
+          "amount": 91517.0
+        }
+      ],
+      "taxable_total": 214601.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 26730.97,
+      "round_off": 0.03,
+      "grand_total": 241332.0,
+      "amount_in_words": "Rupees Two Lakh Forty One Thousand Three Hundred Thirty Two Only"
+    },
+    "ewaybill": {
+      "ewb_no": "368650702701",
+      "ewb_date": "31/10/2026",
+      "ewb_time": "08:11 AM",
+      "valid_until": "08/11/2026",
+      "distance_km": 1524,
+      "from_gstin": "07EFGFK2437B2ZC",
+      "to_gstin": "08YFCPS8047K3Z7",
+      "from_place": "New Delhi, Delhi - 110001",
+      "to_place": "Jaipur, Rajasthan - 302001",
+      "doc_no": "KEL/26-27/0907",
+      "doc_date": "31/10/2026",
+      "hsn": "39172390",
+      "goods_desc": "PVC Pipe 110mm 6kgf",
+      "taxable_value": 214601.0,
+      "total_value": 241332.0,
+      "vehicle_no": "DL14GP8000",
+      "transporter_name": "Jai Hind Logistics"
+    },
+    "lr": {
+      "lr_no": "NEW/9974",
+      "lr_date": "01/11/2026",
+      "transporter_name": "Jai Hind Logistics",
+      "consignor_name": "Konark Electricals LLP",
+      "consignor_gstin": "07EFGFK2437B2ZC",
+      "consignee_name": "Sai Wires & Co.",
+      "consignee_gstin": "08YFCPS8047K3Z7",
+      "from_city": "New Delhi",
+      "to_city": "Jaipur",
+      "vehicle_no": "DL14GP8000",
+      "packages": 40,
+      "goods_desc": "PVC Pipe 110mm 6kgf",
+      "weight_kg": 1501,
+      "invoice_no": "KEL/26-27/0907",
+      "invoice_date": "31/10/2026",
+      "ewb_no": "368650702701",
+      "freight": "To Be Billed"
+    }
+  }
+}

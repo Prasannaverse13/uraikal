@@ -1,0 +1,89 @@
+{
+  "case_id": "case_0026",
+  "fault": "expired_ewb",
+  "difficulty": "moderate",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_IN_TRANSIT_VALIDITY"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "MIP/26-27/3466",
+      "invoice_date": "05/11/2026",
+      "supplier_name": "Meenakshi Industries Pvt Ltd",
+      "supplier_gstin": "23OIKCM6311D1Z1",
+      "supplier_address": "37, GIDC Phase II, Bhopal - 462001",
+      "supplier_state": "Madhya Pradesh",
+      "buyer_name": "Indrayani Lubricants Private Limited",
+      "buyer_gstin": "08BSVCI9776W1ZL",
+      "buyer_address": "238, Market Yard, Jaipur - 302001",
+      "buyer_state": "Rajasthan",
+      "place_of_supply": "08",
+      "items": [
+        {
+          "description": "PVC Pipe 110mm 6kgf",
+          "hsn": "39172390",
+          "qty": 202,
+          "unit": "NOS",
+          "rate": 491,
+          "gst_rate": 18,
+          "amount": 99182
+        },
+        {
+          "description": "Jaggery Powder 1kg",
+          "hsn": "17011310",
+          "qty": 943,
+          "unit": "KGS",
+          "rate": 59,
+          "gst_rate": 5,
+          "amount": 55637
+        }
+      ],
+      "taxable_total": 154819,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 20634.61,
+      "round_off": 0.39,
+      "grand_total": 175454.0,
+      "amount_in_words": "Rupees One Lakh Seventy Five Thousand Four Hundred Fifty Four Only"
+    },
+    "ewaybill": {
+      "ewb_no": "254051860298",
+      "ewb_date": "05/11/2026",
+      "ewb_time": "05:14 AM",
+      "valid_until": "12/11/2026",
+      "distance_km": 1227,
+      "from_gstin": "23OIKCM6311D1Z1",
+      "to_gstin": "08BSVCI9776W1ZL",
+      "from_place": "Bhopal, Madhya Pradesh - 462001",
+      "to_place": "Jaipur, Rajasthan - 302001",
+      "doc_no": "MIP/26-27/3466",
+      "doc_date": "05/11/2026",
+      "hsn": "39172390",
+      "goods_desc": "PVC Pipe 110mm 6kgf",
+      "taxable_value": 154819,
+      "total_value": 175454.0,
+      "vehicle_no": "MP42DL2408",
+      "transporter_name": "Shivam Transport Co."
+    },
+    "lr": {
+      "lr_no": "6618",
+      "lr_date": "14/11/2026",
+      "transporter_name": "Shivam Transport Co.",
+      "consignor_name": "Meenakshi Industries Pvt Ltd",
+      "consignor_gstin": "23OIKCM6311D1Z1",
+      "consignee_name": "Indrayani Lubricants Private Limited",
+      "consignee_gstin": "08BSVCI9776W1ZL",
+      "from_city": "Bhopal",
+      "to_city": "Jaipur",
+      "vehicle_no": "MP42DL2408",
+      "packages": 46,
+      "goods_desc": "PVC Pipe 110mm 6kgf",
+      "weight_kg": 3309,
+      "invoice_no": "MIP/26-27/3466",
+      "invoice_date": "05/11/2026",
+      "ewb_no": "254051860298",
+      "freight": "To Be Billed"
+    }
+  }
+}

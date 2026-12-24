@@ -1,0 +1,96 @@
+{
+  "case_id": "case_0031",
+  "fault": "none",
+  "difficulty": "hard",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-01325",
+      "invoice_date": "22/11/2026",
+      "supplier_name": "Konark Cement Agencies",
+      "supplier_gstin": "07GUXFK8904R1ZU",
+      "supplier_address": "86, MG Road, New Delhi - 110001",
+      "supplier_state": "Delhi",
+      "buyer_name": "Kaveri Foods Private Limited",
+      "buyer_gstin": "19IGRCK2461G1ZN",
+      "buyer_address": "55, Industrial Estate, Howrah - 711101",
+      "buyer_state": "West Bengal",
+      "place_of_supply": "19",
+      "items": [
+        {
+          "description": "Portland Cement OPC 53",
+          "hsn": "25232930",
+          "qty": 73,
+          "unit": "BAG",
+          "rate": 366,
+          "gst_rate": 18,
+          "amount": 26718
+        },
+        {
+          "description": "Vitrified Floor Tiles 600x600",
+          "hsn": "69072100",
+          "qty": 26,
+          "unit": "BOX",
+          "rate": 563.5,
+          "gst_rate": 18,
+          "amount": 14651.0
+        },
+        {
+          "description": "Jaggery Powder 1kg",
+          "hsn": "17011310",
+          "qty": 1581,
+          "unit": "KGS",
+          "rate": 77.5,
+          "gst_rate": 5,
+          "amount": 122527.5
+        }
+      ],
+      "taxable_total": 163896.5,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 13572.8,
+      "round_off": -0.3,
+      "grand_total": 177469.0,
+      "amount_in_words": "Rupees One Lakh Seventy Seven Thousand Four Hundred Sixty Nine Only"
+    },
+    "ewaybill": {
+      "ewb_no": "126066120683",
+      "ewb_date": "23/11/2026",
+      "ewb_time": "01:42 AM",
+      "valid_until": "27/11/2026",
+      "distance_km": 638,
+      "from_gstin": "07GUXFK8904R1ZU",
+      "to_gstin": "19IGRCK2461G1ZN",
+      "from_place": "New Delhi, Delhi - 110001",
+      "to_place": "Howrah, West Bengal - 711101",
+      "doc_no": "INV-2627-01325",
+      "doc_date": "22/11/2026",
+      "hsn": "17011310",
+      "goods_desc": "Jaggery Powder 1kg",
+      "taxable_value": 163896.5,
+      "total_value": 177469.0,
+      "vehicle_no": "DL45MR1387",
+      "transporter_name": "Jai Hind Freight Carriers"
+    },
+    "lr": {
+      "lr_no": "NEW/1033",
+      "lr_date": "24/11/2026",
+      "transporter_name": "Jai Hind Freight Carriers",
+      "consignor_name": "Konark Cement Agencies",
+      "consignor_gstin": "07GUXFK8904R1ZU",
+      "consignee_name": "Kaveri Foods Private Limited",
+      "consignee_gstin": "19IGRCK2461G1ZN",
+      "from_city": "New Delhi",
+      "to_city": "Howrah",
+      "vehicle_no": "DL45MR1387",
+      "packages": 49,
+      "goods_desc": "Jaggery Powder 1kg",
+      "weight_kg": 5610,
+      "invoice_no": "INV-2627-01325",
+      "invoice_date": "22/11/2026",
+      "ewb_no": "126066120683",
+      "freight": "To Pay"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "case_id": "case_0017",
+  "fault": "none",
+  "difficulty": "moderate",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-03285",
+      "invoice_date": "14/12/2026",
+      "supplier_name": "Vindhya Wires Private Limited",
+      "supplier_gstin": "32GFHFV2496O3Z2",
+      "supplier_address": "207, Station Road, Kochi - 682001",
+      "supplier_state": "Kerala",
+      "buyer_name": "Indrayani Cement Agencies Pvt Ltd",
+      "buyer_gstin": "32PIJFI5245P3Z2",
+      "buyer_address": "209, Industrial Estate, Kochi - 682001",
+      "buyer_state": "Kerala",
+      "place_of_supply": "32",
+      "items": [
+        {
+          "description": "Handloom Cotton Saree",
+          "hsn": "52084290",
+          "qty": 248,
+          "unit": "NOS",
+          "rate": 863,
+          "gst_rate": 5,
+          "amount": 214024
+        },
+        {
+          "description": "Two Wheeler Tyre 90/90-17",
+          "hsn": "40114010",
+          "qty": 275,
+          "unit": "NOS",
+          "rate": 1849.5,
+          "gst_rate": 18,
+          "amount": 508612.5
+        }
+      ],
+      "taxable_total": 722636.5,
+      "cgst": 51125.72,
+      "sgst": 51125.72,
+      "igst": 0.0,
+      "round_off": 0.06,
+      "grand_total": 824888.0,
+      "amount_in_words": "Rupees Eight Lakh Twenty Four Thousand Eight Hundred Eighty Eight Only"
+    },
+    "ewaybill": {
+      "ewb_no": "415086172149",
+      "ewb_date": "14/12/2026",
+      "ewb_time": "12:22 AM",
+      "valid_until": "15/12/2026",
+      "distance_km": 141,
+      "from_gstin": "32GFHFV2496O3Z2",
+      "to_gstin": "32PIJFI5245P3Z2",
+      "from_place": "Kochi, Kerala - 682001",
+      "to_place": "Kochi, Kerala - 682001",
+      "doc_no": "INV-2627-03285",
+      "doc_date": "14/12/2026",
+      "hsn": "40114010",
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "taxable_value": 722636.5,
+      "total_value": 824888.0,
+      "vehicle_no": "KL48LJ1883",
+      "transporter_name": "Mahalaxmi Roadlines"
+    },
+    "lr": {
+      "lr_no": "85778",
+      "lr_date": "14/12/2026",
+      "transporter_name": "Mahalaxmi Roadlines",
+      "consignor_name": "Vindhya Wires Private Limited",
+      "consignor_gstin": "32GFHFV2496O3Z2",
+      "consignee_name": "Indrayani Cement Agencies Pvt Ltd",
+      "consignee_gstin": "32PIJFI5245P3Z2",
+      "from_city": "Kochi",
+      "to_city": "Kochi",
+      "vehicle_no": "KL48LJ1883",
+      "packages": 17,
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "weight_kg": 4230,
+      "invoice_no": "INV-2627-03285",
+      "invoice_date": "14/12/2026",
+      "ewb_no": "415086172149",
+      "freight": "To Be Billed"
+    }
+  }
+}

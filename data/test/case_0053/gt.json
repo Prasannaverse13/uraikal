@@ -1,0 +1,107 @@
+{
+  "case_id": "case_0053",
+  "fault": "value_mismatch",
+  "difficulty": "moderate",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_VALUE"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "AF/26-27/0268",
+      "invoice_date": "09/10/2026",
+      "supplier_name": "Amrit Foods",
+      "supplier_gstin": "32QKLCA5054H1ZT",
+      "supplier_address": "101, Industrial Estate, Kochi - 682001",
+      "supplier_state": "Kerala",
+      "buyer_name": "Ganesh Steel Pvt Ltd",
+      "buyer_gstin": "29DUJFG6150M2ZO",
+      "buyer_address": "249, Market Yard, Hubballi - 580020",
+      "buyer_state": "Karnataka",
+      "place_of_supply": "29",
+      "items": [
+        {
+          "description": "Jaggery Powder 1kg",
+          "hsn": "17011310",
+          "qty": 2377,
+          "unit": "KGS",
+          "rate": 75.5,
+          "gst_rate": 5,
+          "amount": 179463.5
+        },
+        {
+          "description": "Copper Winding Wire 1.2mm",
+          "hsn": "74081110",
+          "qty": 1212,
+          "unit": "KGS",
+          "rate": 852.5,
+          "gst_rate": 18,
+          "amount": 1033230.0
+        },
+        {
+          "description": "Handloom Cotton Saree",
+          "hsn": "52084290",
+          "qty": 25,
+          "unit": "NOS",
+          "rate": 1160,
+          "gst_rate": 5,
+          "amount": 29000
+        },
+        {
+          "description": "Two Wheeler Tyre 90/90-17",
+          "hsn": "40114010",
+          "qty": 162,
+          "unit": "NOS",
+          "rate": 1532.5,
+          "gst_rate": 18,
+          "amount": 248265.0
+        }
+      ],
+      "taxable_total": 1489958.5,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 241092.27,
+      "round_off": 0.23,
+      "grand_total": 1731051.0,
+      "amount_in_words": "Rupees Seventeen Lakh Thirty One Thousand Fifty One Only"
+    },
+    "ewaybill": {
+      "ewb_no": "289863948532",
+      "ewb_date": "09/10/2026",
+      "ewb_time": "05:06 AM",
+      "valid_until": "16/10/2026",
+      "distance_km": 1215,
+      "from_gstin": "32QKLCA5054H1ZT",
+      "to_gstin": "29DUJFG6150M2ZO",
+      "from_place": "Kochi, Kerala - 682001",
+      "to_place": "Hubballi, Karnataka - 580020",
+      "doc_no": "AF/26-27/0268",
+      "doc_date": "09/10/2026",
+      "hsn": "74081110",
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "taxable_value": 1489958.5,
+      "total_value": 1127527.0,
+      "vehicle_no": "KL46MB9153",
+      "transporter_name": "Shivam Logistics"
+    },
+    "lr": {
+      "lr_no": "7017",
+      "lr_date": "09/10/2026",
+      "transporter_name": "Shivam Logistics",
+      "consignor_name": "Amrit Foods",
+      "consignor_gstin": "32QKLCA5054H1ZT",
+      "consignee_name": "Ganesh Steel Pvt Ltd",
+      "consignee_gstin": "29DUJFG6150M2ZO",
+      "from_city": "Kochi",
+      "to_city": "Hubballi",
+      "vehicle_no": "KL46MB9153",
+      "packages": 29,
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "weight_kg": 5293,
+      "invoice_no": "AF/26-27/0268",
+      "invoice_date": "09/10/2026",
+      "ewb_no": "289863948532",
+      "freight": "Paid"
+    }
+  }
+}

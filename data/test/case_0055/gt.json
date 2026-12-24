@@ -1,0 +1,87 @@
+{
+  "case_id": "case_0055",
+  "fault": "none",
+  "difficulty": "moderate",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "GTH/26-27/0150",
+      "invoice_date": "09/10/2026",
+      "supplier_name": "Ganga Tyre House Pvt Ltd",
+      "supplier_gstin": "24UMICG1818Z2ZH",
+      "supplier_address": "141, Transport Nagar, Rajkot - 360001",
+      "supplier_state": "Gujarat",
+      "buyer_name": "Shree Agro Pvt Ltd",
+      "buyer_gstin": "03UKIFS8933G2ZW",
+      "buyer_address": "134, MG Road, Ludhiana - 141001",
+      "buyer_state": "Punjab",
+      "place_of_supply": "03",
+      "items": [
+        {
+          "description": "Basmati Rice 25kg Bag",
+          "hsn": "10063020",
+          "qty": 205,
+          "unit": "BAG",
+          "rate": 2132.5,
+          "gst_rate": 5,
+          "amount": 437162.5
+        },
+        {
+          "description": "Vitrified Floor Tiles 600x600",
+          "hsn": "69072100",
+          "qty": 208,
+          "unit": "BOX",
+          "rate": 591,
+          "gst_rate": 18,
+          "amount": 122928
+        }
+      ],
+      "taxable_total": 560090.5,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 43985.17,
+      "round_off": 0.33,
+      "grand_total": 604076.0,
+      "amount_in_words": "Rupees Six Lakh Four Thousand Seventy Six Only"
+    },
+    "ewaybill": {
+      "ewb_no": "436076600729",
+      "ewb_date": "10/10/2026",
+      "ewb_time": "11:27 AM",
+      "valid_until": "20/10/2026",
+      "distance_km": 1949,
+      "from_gstin": "24UMICG1818Z2ZH",
+      "to_gstin": "03UKIFS8933G2ZW",
+      "from_place": "Rajkot, Gujarat - 360001",
+      "to_place": "Ludhiana, Punjab - 141001",
+      "doc_no": "GTH/26-27/0150",
+      "doc_date": "09/10/2026",
+      "hsn": "10063020",
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "taxable_value": 560090.5,
+      "total_value": 604076.0,
+      "vehicle_no": "GJ27XI7188",
+      "transporter_name": "Sri Balaji Roadways"
+    },
+    "lr": {
+      "lr_no": "14766",
+      "lr_date": "10/10/2026",
+      "transporter_name": "Sri Balaji Roadways",
+      "consignor_name": "Ganga Tyre House Pvt Ltd",
+      "consignor_gstin": "24UMICG1818Z2ZH",
+      "consignee_name": "Shree Agro Pvt Ltd",
+      "consignee_gstin": "03UKIFS8933G2ZW",
+      "from_city": "Rajkot",
+      "to_city": "Ludhiana",
+      "vehicle_no": "GJ27XI7188",
+      "packages": 49,
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "weight_kg": 2366,
+      "invoice_no": "GTH/26-27/0150",
+      "invoice_date": "09/10/2026",
+      "ewb_no": "436076600729",
+      "freight": "To Pay"
+    }
+  }
+}

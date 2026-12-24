@@ -1,0 +1,89 @@
+{
+  "case_id": "case_0016",
+  "fault": "ewb_ref_mismatch",
+  "difficulty": "hard",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_EWB_NO"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "4782",
+      "invoice_date": "12/10/2026",
+      "supplier_name": "Indrayani Industries & Co.",
+      "supplier_gstin": "24CFZCI9617J3ZD",
+      "supplier_address": "68, MG Road, Ahmedabad - 380001",
+      "supplier_state": "Gujarat",
+      "buyer_name": "Chandan Textiles LLP",
+      "buyer_gstin": "24FBEFC7887D1Z6",
+      "buyer_address": "13, Station Road, Surat - 395003",
+      "buyer_state": "Gujarat",
+      "place_of_supply": "24",
+      "items": [
+        {
+          "description": "Cotton Yarn 40s Combed",
+          "hsn": "52051210",
+          "qty": 1311,
+          "unit": "KGS",
+          "rate": 241,
+          "gst_rate": 5,
+          "amount": 315951
+        },
+        {
+          "description": "TMT Steel Bar Fe-500 12mm",
+          "hsn": "72142090",
+          "qty": 632,
+          "unit": "KGS",
+          "rate": 63,
+          "gst_rate": 18,
+          "amount": 39816
+        }
+      ],
+      "taxable_total": 355767,
+      "cgst": 11482.22,
+      "sgst": 11482.22,
+      "igst": 0.0,
+      "round_off": -0.44,
+      "grand_total": 378731.0,
+      "amount_in_words": "Rupees Three Lakh Seventy Eight Thousand Seven Hundred Thirty One Only"
+    },
+    "ewaybill": {
+      "ewb_no": "225455281324",
+      "ewb_date": "13/10/2026",
+      "ewb_time": "11:24 PM",
+      "valid_until": "15/10/2026",
+      "distance_km": 399,
+      "from_gstin": "24CFZCI9617J3ZD",
+      "to_gstin": "24FBEFC7887D1Z6",
+      "from_place": "Ahmedabad, Gujarat - 380001",
+      "to_place": "Surat, Gujarat - 395003",
+      "doc_no": "4782",
+      "doc_date": "12/10/2026",
+      "hsn": "52051210",
+      "goods_desc": "Cotton Yarn 40s Combed",
+      "taxable_value": 355767,
+      "total_value": 378731.0,
+      "vehicle_no": "GJ49AH4177",
+      "transporter_name": "Mahalaxmi Logistics"
+    },
+    "lr": {
+      "lr_no": "51355",
+      "lr_date": "13/10/2026",
+      "transporter_name": "Mahalaxmi Logistics",
+      "consignor_name": "Indrayani Industries & Co.",
+      "consignor_gstin": "24CFZCI9617J3ZD",
+      "consignee_name": "Chandan Textiles LLP",
+      "consignee_gstin": "24FBEFC7887D1Z6",
+      "from_city": "Ahmedabad",
+      "to_city": "Surat",
+      "vehicle_no": "GJ49AH4177",
+      "packages": 65,
+      "goods_desc": "Cotton Yarn 40s Combed",
+      "weight_kg": 4247,
+      "invoice_no": "4782",
+      "invoice_date": "12/10/2026",
+      "ewb_no": "825455281324",
+      "freight": "Paid"
+    }
+  }
+}

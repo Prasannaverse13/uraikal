@@ -1,0 +1,80 @@
+{
+  "case_id": "case_0046",
+  "fault": "validity_tamper",
+  "difficulty": "clean",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "EWB_VALIDITY_RULE"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-03474",
+      "invoice_date": "03/11/2026",
+      "supplier_name": "Meenakshi Enterprises LLP",
+      "supplier_gstin": "27EABFM3151H3ZD",
+      "supplier_address": "124, Station Road, Mumbai - 400001",
+      "supplier_state": "Maharashtra",
+      "buyer_name": "Chandan Industries & Co.",
+      "buyer_gstin": "08AHICC8136O2ZN",
+      "buyer_address": "243, Industrial Estate, Jaipur - 302001",
+      "buyer_state": "Rajasthan",
+      "place_of_supply": "08",
+      "items": [
+        {
+          "description": "Stainless Steel Utensil Set",
+          "hsn": "73239310",
+          "qty": 95,
+          "unit": "SET",
+          "rate": 1003.5,
+          "gst_rate": 18,
+          "amount": 95332.5
+        }
+      ],
+      "taxable_total": 95332.5,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 17159.85,
+      "round_off": -0.35,
+      "grand_total": 112492.0,
+      "amount_in_words": "Rupees One Lakh Twelve Thousand Four Hundred Ninety Two Only"
+    },
+    "ewaybill": {
+      "ewb_no": "219363903791",
+      "ewb_date": "03/11/2026",
+      "ewb_time": "06:08 PM",
+      "valid_until": "15/11/2026",
+      "distance_km": 1677,
+      "from_gstin": "27EABFM3151H3ZD",
+      "to_gstin": "08AHICC8136O2ZN",
+      "from_place": "Mumbai, Maharashtra - 400001",
+      "to_place": "Jaipur, Rajasthan - 302001",
+      "doc_no": "INV-2627-03474",
+      "doc_date": "03/11/2026",
+      "hsn": "73239310",
+      "goods_desc": "Stainless Steel Utensil Set",
+      "taxable_value": 95332.5,
+      "total_value": 112492.0,
+      "vehicle_no": "MH42KM5006",
+      "transporter_name": "Sangam Transport Co."
+    },
+    "lr": {
+      "lr_no": "MUM/1183",
+      "lr_date": "04/11/2026",
+      "transporter_name": "Sangam Transport Co.",
+      "consignor_name": "Meenakshi Enterprises LLP",
+      "consignor_gstin": "27EABFM3151H3ZD",
+      "consignee_name": "Chandan Industries & Co.",
+      "consignee_gstin": "08AHICC8136O2ZN",
+      "from_city": "Mumbai",
+      "to_city": "Jaipur",
+      "vehicle_no": "MH42KM5006",
+      "packages": 55,
+      "goods_desc": "Stainless Steel Utensil Set",
+      "weight_kg": 3376,
+      "invoice_no": "INV-2627-03474",
+      "invoice_date": "03/11/2026",
+      "ewb_no": "219363903791",
+      "freight": "Paid"
+    }
+  }
+}

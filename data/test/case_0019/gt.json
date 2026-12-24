@@ -1,0 +1,87 @@
+{
+  "case_id": "case_0019",
+  "fault": "none",
+  "difficulty": "hard",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-03489",
+      "invoice_date": "28/10/2026",
+      "supplier_name": "Narmada Lubricants LLP",
+      "supplier_gstin": "24GZNFN1391H2ZK",
+      "supplier_address": "16, GIDC Phase II, Surat - 395003",
+      "supplier_state": "Gujarat",
+      "buyer_name": "Navkar Textiles Trading Company",
+      "buyer_gstin": "33XFWPN8412U3ZN",
+      "buyer_address": "247, MG Road, Chennai - 600001",
+      "buyer_state": "Tamil Nadu",
+      "place_of_supply": "33",
+      "items": [
+        {
+          "description": "Copper Winding Wire 1.2mm",
+          "hsn": "74081110",
+          "qty": 278,
+          "unit": "KGS",
+          "rate": 793.5,
+          "gst_rate": 18,
+          "amount": 220593.0
+        },
+        {
+          "description": "Vitrified Floor Tiles 600x600",
+          "hsn": "69072100",
+          "qty": 126,
+          "unit": "BOX",
+          "rate": 761,
+          "gst_rate": 18,
+          "amount": 95886
+        }
+      ],
+      "taxable_total": 316479.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 56966.22,
+      "round_off": -0.22,
+      "grand_total": 373445.0,
+      "amount_in_words": "Rupees Three Lakh Seventy Three Thousand Four Hundred Forty Five Only"
+    },
+    "ewaybill": {
+      "ewb_no": "131083249575",
+      "ewb_date": "28/10/2026",
+      "ewb_time": "01:33 PM",
+      "valid_until": "02/11/2026",
+      "distance_km": 816,
+      "from_gstin": "24GZNFN1391H2ZK",
+      "to_gstin": "33XFWPN8412U3ZN",
+      "from_place": "Surat, Gujarat - 395003",
+      "to_place": "Chennai, Tamil Nadu - 600001",
+      "doc_no": "INV-2627-03489",
+      "doc_date": "28/10/2026",
+      "hsn": "74081110",
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "taxable_value": 316479.0,
+      "total_value": 373445.0,
+      "vehicle_no": "GJ28LT9410",
+      "transporter_name": "Navbharat Freight Carriers"
+    },
+    "lr": {
+      "lr_no": "SUR/139",
+      "lr_date": "28/10/2026",
+      "transporter_name": "Navbharat Freight Carriers",
+      "consignor_name": "Narmada Lubricants LLP",
+      "consignor_gstin": "24GZNFN1391H2ZK",
+      "consignee_name": "Navkar Textiles Trading Company",
+      "consignee_gstin": "33XFWPN8412U3ZN",
+      "from_city": "Surat",
+      "to_city": "Chennai",
+      "vehicle_no": "GJ28LT9410",
+      "packages": 56,
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "weight_kg": 4135,
+      "invoice_no": "INV-2627-03489",
+      "invoice_date": "28/10/2026",
+      "ewb_no": "131083249575",
+      "freight": "To Pay"
+    }
+  }
+}

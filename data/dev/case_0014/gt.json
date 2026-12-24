@@ -1,0 +1,80 @@
+{
+  "case_id": "case_0014",
+  "fault": "invoice_no_mismatch",
+  "difficulty": "clean",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_INVOICE_NO"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-04319",
+      "invoice_date": "21/10/2026",
+      "supplier_name": "Kaveri Tyre House",
+      "supplier_gstin": "19IKEFK5937F1ZC",
+      "supplier_address": "127, Transport Nagar, Kolkata - 700001",
+      "supplier_state": "West Bengal",
+      "buyer_name": "Sai Polymers LLP",
+      "buyer_gstin": "19TMJFS8186K3Z0",
+      "buyer_address": "178, MG Road, Kolkata - 700001",
+      "buyer_state": "West Bengal",
+      "place_of_supply": "19",
+      "items": [
+        {
+          "description": "Cotton Yarn 40s Combed",
+          "hsn": "52051210",
+          "qty": 818,
+          "unit": "KGS",
+          "rate": 253,
+          "gst_rate": 5,
+          "amount": 206954
+        }
+      ],
+      "taxable_total": 206954,
+      "cgst": 5173.85,
+      "sgst": 5173.85,
+      "igst": 0.0,
+      "round_off": 0.3,
+      "grand_total": 217302.0,
+      "amount_in_words": "Rupees Two Lakh Seventeen Thousand Three Hundred Two Only"
+    },
+    "ewaybill": {
+      "ewb_no": "351886246189",
+      "ewb_date": "21/10/2026",
+      "ewb_time": "01:56 AM",
+      "valid_until": "23/10/2026",
+      "distance_km": 319,
+      "from_gstin": "19IKEFK5937F1ZC",
+      "to_gstin": "19TMJFS8186K3Z0",
+      "from_place": "Kolkata, West Bengal - 700001",
+      "to_place": "Kolkata, West Bengal - 700001",
+      "doc_no": "INV-2627-04319",
+      "doc_date": "21/10/2026",
+      "hsn": "52051210",
+      "goods_desc": "Cotton Yarn 40s Combed",
+      "taxable_value": 206954,
+      "total_value": 217302.0,
+      "vehicle_no": "WB18JL6002",
+      "transporter_name": "Pavan Putra Transport Co."
+    },
+    "lr": {
+      "lr_no": "93967",
+      "lr_date": "22/10/2026",
+      "transporter_name": "Pavan Putra Transport Co.",
+      "consignor_name": "Kaveri Tyre House",
+      "consignor_gstin": "19IKEFK5937F1ZC",
+      "consignee_name": "Sai Polymers LLP",
+      "consignee_gstin": "19TMJFS8186K3Z0",
+      "from_city": "Kolkata",
+      "to_city": "Kolkata",
+      "vehicle_no": "WB18JL6002",
+      "packages": 68,
+      "goods_desc": "Cotton Yarn 40s Combed",
+      "weight_kg": 6579,
+      "invoice_no": "INV-2627-04312",
+      "invoice_date": "21/10/2026",
+      "ewb_no": "351886246189",
+      "freight": "Paid"
+    }
+  }
+}

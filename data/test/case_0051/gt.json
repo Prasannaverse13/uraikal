@@ -1,0 +1,81 @@
+{
+  "case_id": "case_0051",
+  "fault": "invalid_gstin",
+  "difficulty": "moderate",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "EWB_FROM_GSTIN_VALID",
+    "INV_SUPPLIER_GSTIN_VALID"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "LSL/26-27/0528",
+      "invoice_date": "23/10/2026",
+      "supplier_name": "Lakshmi Steel LLP",
+      "supplier_gstin": "08GHIFL5219U2ZY",
+      "supplier_address": "8, Transport Nagar, Jodhpur - 342001",
+      "supplier_state": "Rajasthan",
+      "buyer_name": "Meenakshi Foods LLP",
+      "buyer_gstin": "08ONOFM5928F3ZQ",
+      "buyer_address": "204, Bazaar Peth, Jodhpur - 342001",
+      "buyer_state": "Rajasthan",
+      "place_of_supply": "08",
+      "items": [
+        {
+          "description": "Basmati Rice 25kg Bag",
+          "hsn": "10063020",
+          "qty": 82,
+          "unit": "BAG",
+          "rate": 2567,
+          "gst_rate": 5,
+          "amount": 210494
+        }
+      ],
+      "taxable_total": 210494,
+      "cgst": 5262.35,
+      "sgst": 5262.35,
+      "igst": 0.0,
+      "round_off": 0.3,
+      "grand_total": 221019.0,
+      "amount_in_words": "Rupees Two Lakh Twenty One Thousand Nineteen Only"
+    },
+    "ewaybill": {
+      "ewb_no": "164884665362",
+      "ewb_date": "24/10/2026",
+      "ewb_time": "02:11 PM",
+      "valid_until": "25/10/2026",
+      "distance_km": 195,
+      "from_gstin": "08GHIFL5219U2ZY",
+      "to_gstin": "08ONOFM5928F3ZQ",
+      "from_place": "Jodhpur, Rajasthan - 342001",
+      "to_place": "Jodhpur, Rajasthan - 342001",
+      "doc_no": "LSL/26-27/0528",
+      "doc_date": "23/10/2026",
+      "hsn": "10063020",
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "taxable_value": 210494,
+      "total_value": 221019.0,
+      "vehicle_no": "RJ28SU8513",
+      "transporter_name": "Jai Hind Roadways"
+    },
+    "lr": {
+      "lr_no": "JOD/8515",
+      "lr_date": "24/10/2026",
+      "transporter_name": "Jai Hind Roadways",
+      "consignor_name": "Lakshmi Steel LLP",
+      "consignor_gstin": "08GHIFL5219U2ZY",
+      "consignee_name": "Meenakshi Foods LLP",
+      "consignee_gstin": "08ONOFM5928F3ZQ",
+      "from_city": "Jodhpur",
+      "to_city": "Jodhpur",
+      "vehicle_no": "RJ28SU8513",
+      "packages": 15,
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "weight_kg": 3215,
+      "invoice_no": "LSL/26-27/0528",
+      "invoice_date": "23/10/2026",
+      "ewb_no": "164884665362",
+      "freight": "To Be Billed"
+    }
+  }
+}

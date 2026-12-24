@@ -1,0 +1,89 @@
+{
+  "case_id": "case_0004",
+  "fault": "date_mismatch",
+  "difficulty": "moderate",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_INVOICE_DATE"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "2865",
+      "invoice_date": "16/12/2026",
+      "supplier_name": "Meenakshi Industries Pvt Ltd",
+      "supplier_gstin": "27GTSCM3181C2Z2",
+      "supplier_address": "102, GIDC Phase II, Nashik - 422001",
+      "supplier_state": "Maharashtra",
+      "buyer_name": "Vindhya Traders Pvt Ltd",
+      "buyer_gstin": "27FOTPV4258Y3ZY",
+      "buyer_address": "105, GIDC Phase II, Pune - 411001",
+      "buyer_state": "Maharashtra",
+      "place_of_supply": "27",
+      "items": [
+        {
+          "description": "Cotton Yarn 40s Combed",
+          "hsn": "52051210",
+          "qty": 1492,
+          "unit": "KGS",
+          "rate": 258,
+          "gst_rate": 5,
+          "amount": 384936
+        },
+        {
+          "description": "Copper Winding Wire 1.2mm",
+          "hsn": "74081110",
+          "qty": 935,
+          "unit": "KGS",
+          "rate": 845,
+          "gst_rate": 18,
+          "amount": 790075
+        }
+      ],
+      "taxable_total": 1175011,
+      "cgst": 80730.15,
+      "sgst": 80730.15,
+      "igst": 0.0,
+      "round_off": -0.3,
+      "grand_total": 1336471.0,
+      "amount_in_words": "Rupees Thirteen Lakh Thirty Six Thousand Four Hundred Seventy One Only"
+    },
+    "ewaybill": {
+      "ewb_no": "205652941307",
+      "ewb_date": "17/12/2026",
+      "ewb_time": "11:19 PM",
+      "valid_until": "20/12/2026",
+      "distance_km": 404,
+      "from_gstin": "27GTSCM3181C2Z2",
+      "to_gstin": "27FOTPV4258Y3ZY",
+      "from_place": "Nashik, Maharashtra - 422001",
+      "to_place": "Pune, Maharashtra - 411001",
+      "doc_no": "2865",
+      "doc_date": "26/11/2026",
+      "hsn": "74081110",
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "taxable_value": 1175011,
+      "total_value": 1336471.0,
+      "vehicle_no": "MH05ND7476",
+      "transporter_name": "Sri Balaji Roadlines"
+    },
+    "lr": {
+      "lr_no": "73107",
+      "lr_date": "18/12/2026",
+      "transporter_name": "Sri Balaji Roadlines",
+      "consignor_name": "Meenakshi Industries Pvt Ltd",
+      "consignor_gstin": "27GTSCM3181C2Z2",
+      "consignee_name": "Vindhya Traders Pvt Ltd",
+      "consignee_gstin": "27FOTPV4258Y3ZY",
+      "from_city": "Nashik",
+      "to_city": "Pune",
+      "vehicle_no": "MH05ND7476",
+      "packages": 25,
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "weight_kg": 1241,
+      "invoice_no": "2865",
+      "invoice_date": "16/12/2026",
+      "ewb_no": "205652941307",
+      "freight": "Paid"
+    }
+  }
+}

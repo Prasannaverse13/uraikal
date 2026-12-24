@@ -1,0 +1,87 @@
+{
+  "case_id": "case_0059",
+  "fault": "none",
+  "difficulty": "moderate",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-01075",
+      "invoice_date": "18/10/2026",
+      "supplier_name": "Indrayani Enterprises Trading Company",
+      "supplier_gstin": "23XNLFI7085Q2Z6",
+      "supplier_address": "151, GIDC Phase II, Indore - 452001",
+      "supplier_state": "Madhya Pradesh",
+      "buyer_name": "Indrayani Tyre House",
+      "buyer_gstin": "23HMRFI4904F3ZI",
+      "buyer_address": "73, Ring Road, Indore - 452001",
+      "buyer_state": "Madhya Pradesh",
+      "place_of_supply": "23",
+      "items": [
+        {
+          "description": "PVC Pipe 110mm 6kgf",
+          "hsn": "39172390",
+          "qty": 207,
+          "unit": "NOS",
+          "rate": 462.5,
+          "gst_rate": 18,
+          "amount": 95737.5
+        },
+        {
+          "description": "Stainless Steel Utensil Set",
+          "hsn": "73239310",
+          "qty": 54,
+          "unit": "SET",
+          "rate": 657,
+          "gst_rate": 18,
+          "amount": 35478
+        }
+      ],
+      "taxable_total": 131215.5,
+      "cgst": 11809.4,
+      "sgst": 11809.4,
+      "igst": 0.0,
+      "round_off": -0.3,
+      "grand_total": 154834.0,
+      "amount_in_words": "Rupees One Lakh Fifty Four Thousand Eight Hundred Thirty Four Only"
+    },
+    "ewaybill": {
+      "ewb_no": "466059252914",
+      "ewb_date": "18/10/2026",
+      "ewb_time": "06:37 PM",
+      "valid_until": "19/10/2026",
+      "distance_km": 44,
+      "from_gstin": "23XNLFI7085Q2Z6",
+      "to_gstin": "23HMRFI4904F3ZI",
+      "from_place": "Indore, Madhya Pradesh - 452001",
+      "to_place": "Indore, Madhya Pradesh - 452001",
+      "doc_no": "INV-2627-01075",
+      "doc_date": "18/10/2026",
+      "hsn": "39172390",
+      "goods_desc": "PVC Pipe 110mm 6kgf",
+      "taxable_value": 131215.5,
+      "total_value": 154834.0,
+      "vehicle_no": "MP26TX3860",
+      "transporter_name": "Pavan Putra Roadlines"
+    },
+    "lr": {
+      "lr_no": "63796",
+      "lr_date": "18/10/2026",
+      "transporter_name": "Pavan Putra Roadlines",
+      "consignor_name": "Indrayani Enterprises Trading Company",
+      "consignor_gstin": "23XNLFI7085Q2Z6",
+      "consignee_name": "Indrayani Tyre House",
+      "consignee_gstin": "23HMRFI4904F3ZI",
+      "from_city": "Indore",
+      "to_city": "Indore",
+      "vehicle_no": "MP26TX3860",
+      "packages": 58,
+      "goods_desc": "PVC Pipe 110mm 6kgf",
+      "weight_kg": 7752,
+      "invoice_no": "INV-2627-01075",
+      "invoice_date": "18/10/2026",
+      "ewb_no": "466059252914",
+      "freight": "To Pay"
+    }
+  }
+}

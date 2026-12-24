@@ -1,0 +1,98 @@
+{
+  "case_id": "case_0058",
+  "fault": "tax_type_error",
+  "difficulty": "clean",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "INV_TAX_TYPE"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-04414",
+      "invoice_date": "21/11/2026",
+      "supplier_name": "Himgiri Steel LLP",
+      "supplier_gstin": "08DPUFH9913G1ZV",
+      "supplier_address": "161, Industrial Estate, Jodhpur - 342001",
+      "supplier_state": "Rajasthan",
+      "buyer_name": "Om Traders",
+      "buyer_gstin": "32YTBFO7585S1ZQ",
+      "buyer_address": "67, MG Road, Kochi - 682001",
+      "buyer_state": "Kerala",
+      "place_of_supply": "32",
+      "items": [
+        {
+          "description": "LED Bulb 9W B22",
+          "hsn": "85395000",
+          "qty": 467,
+          "unit": "NOS",
+          "rate": 72,
+          "gst_rate": 18,
+          "amount": 33624
+        },
+        {
+          "description": "Portland Cement OPC 53",
+          "hsn": "25232930",
+          "qty": 83,
+          "unit": "BAG",
+          "rate": 355.5,
+          "gst_rate": 18,
+          "amount": 29506.5
+        },
+        {
+          "description": "Copper Winding Wire 1.2mm",
+          "hsn": "74081110",
+          "qty": 201,
+          "unit": "KGS",
+          "rate": 849,
+          "gst_rate": 18,
+          "amount": 170649
+        }
+      ],
+      "taxable_total": 233779.5,
+      "cgst": 21040.15,
+      "sgst": 21040.15,
+      "igst": 0.0,
+      "round_off": 0.19,
+      "grand_total": 275860.0,
+      "amount_in_words": "Rupees Two Lakh Seventy Five Thousand Eight Hundred Sixty Only"
+    },
+    "ewaybill": {
+      "ewb_no": "393475692034",
+      "ewb_date": "21/11/2026",
+      "ewb_time": "10:33 AM",
+      "valid_until": "01/12/2026",
+      "distance_km": 1810,
+      "from_gstin": "08DPUFH9913G1ZV",
+      "to_gstin": "32YTBFO7585S1ZQ",
+      "from_place": "Jodhpur, Rajasthan - 342001",
+      "to_place": "Kochi, Kerala - 682001",
+      "doc_no": "INV-2627-04414",
+      "doc_date": "21/11/2026",
+      "hsn": "74081110",
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "taxable_value": 233779.5,
+      "total_value": 275860.0,
+      "vehicle_no": "RJ49UJ1741",
+      "transporter_name": "Royal Star Roadways"
+    },
+    "lr": {
+      "lr_no": "68452",
+      "lr_date": "22/11/2026",
+      "transporter_name": "Royal Star Roadways",
+      "consignor_name": "Himgiri Steel LLP",
+      "consignor_gstin": "08DPUFH9913G1ZV",
+      "consignee_name": "Om Traders",
+      "consignee_gstin": "32YTBFO7585S1ZQ",
+      "from_city": "Jodhpur",
+      "to_city": "Kochi",
+      "vehicle_no": "RJ49UJ1741",
+      "packages": 14,
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "weight_kg": 2797,
+      "invoice_no": "INV-2627-04414",
+      "invoice_date": "21/11/2026",
+      "ewb_no": "393475692034",
+      "freight": "To Be Billed"
+    }
+  }
+}

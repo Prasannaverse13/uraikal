@@ -1,0 +1,89 @@
+{
+  "case_id": "case_0009",
+  "fault": "words_mismatch",
+  "difficulty": "moderate",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "INV_WORDS"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "LIL/26-27/4255",
+      "invoice_date": "13/12/2026",
+      "supplier_name": "Lakshmi Industries LLP",
+      "supplier_gstin": "07PMOFL5877V1ZR",
+      "supplier_address": "149, Station Road, New Delhi - 110001",
+      "supplier_state": "Delhi",
+      "buyer_name": "Ganesh Polymers",
+      "buyer_gstin": "33ALRFG1438Q3Z6",
+      "buyer_address": "120, Bazaar Peth, Coimbatore - 641001",
+      "buyer_state": "Tamil Nadu",
+      "place_of_supply": "33",
+      "items": [
+        {
+          "description": "Stainless Steel Utensil Set",
+          "hsn": "73239310",
+          "qty": 85,
+          "unit": "SET",
+          "rate": 679,
+          "gst_rate": 18,
+          "amount": 57715
+        },
+        {
+          "description": "Vitrified Floor Tiles 600x600",
+          "hsn": "69072100",
+          "qty": 263,
+          "unit": "BOX",
+          "rate": 539.5,
+          "gst_rate": 18,
+          "amount": 141888.5
+        }
+      ],
+      "taxable_total": 199603.5,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 35928.63,
+      "round_off": -0.13,
+      "grand_total": 235532.0,
+      "amount_in_words": "Rupees Two Lakh Forty Four Thousand Five Hundred Thirty Two Only"
+    },
+    "ewaybill": {
+      "ewb_no": "175706016967",
+      "ewb_date": "13/12/2026",
+      "ewb_time": "12:27 AM",
+      "valid_until": "17/12/2026",
+      "distance_km": 708,
+      "from_gstin": "07PMOFL5877V1ZR",
+      "to_gstin": "33ALRFG1438Q3Z6",
+      "from_place": "New Delhi, Delhi - 110001",
+      "to_place": "Coimbatore, Tamil Nadu - 641001",
+      "doc_no": "LIL/26-27/4255",
+      "doc_date": "13/12/2026",
+      "hsn": "69072100",
+      "goods_desc": "Vitrified Floor Tiles 600x600",
+      "taxable_value": 199603.5,
+      "total_value": 235532.0,
+      "vehicle_no": "DL20IO8423",
+      "transporter_name": "Kesari Roadways"
+    },
+    "lr": {
+      "lr_no": "NEW/8279",
+      "lr_date": "14/12/2026",
+      "transporter_name": "Kesari Roadways",
+      "consignor_name": "Lakshmi Industries LLP",
+      "consignor_gstin": "07PMOFL5877V1ZR",
+      "consignee_name": "Ganesh Polymers",
+      "consignee_gstin": "33ALRFG1438Q3Z6",
+      "from_city": "New Delhi",
+      "to_city": "Coimbatore",
+      "vehicle_no": "DL20IO8423",
+      "packages": 69,
+      "goods_desc": "Vitrified Floor Tiles 600x600",
+      "weight_kg": 3499,
+      "invoice_no": "LIL/26-27/4255",
+      "invoice_date": "13/12/2026",
+      "ewb_no": "175706016967",
+      "freight": "Paid"
+    }
+  }
+}

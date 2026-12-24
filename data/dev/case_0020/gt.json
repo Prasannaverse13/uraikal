@@ -1,0 +1,107 @@
+{
+  "case_id": "case_0020",
+  "fault": "vehicle_mismatch",
+  "difficulty": "moderate",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_VEHICLE"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "DTP/26-27/1626",
+      "invoice_date": "20/11/2026",
+      "supplier_name": "Deccan Textiles Pvt Ltd",
+      "supplier_gstin": "33QMFCD3750V1ZY",
+      "supplier_address": "37, Station Road, Coimbatore - 641001",
+      "supplier_state": "Tamil Nadu",
+      "buyer_name": "Suryodaya Cement Agencies",
+      "buyer_gstin": "27IVOFS1498H2Z6",
+      "buyer_address": "124, Ring Road, Mumbai - 400001",
+      "buyer_state": "Maharashtra",
+      "place_of_supply": "27",
+      "items": [
+        {
+          "description": "TMT Steel Bar Fe-500 12mm",
+          "hsn": "72142090",
+          "qty": 1592,
+          "unit": "KGS",
+          "rate": 62,
+          "gst_rate": 18,
+          "amount": 98704
+        },
+        {
+          "description": "LED Bulb 9W B22",
+          "hsn": "85395000",
+          "qty": 146,
+          "unit": "NOS",
+          "rate": 69,
+          "gst_rate": 18,
+          "amount": 10074
+        },
+        {
+          "description": "Engine Oil 15W-40 5L",
+          "hsn": "27101980",
+          "qty": 29,
+          "unit": "NOS",
+          "rate": 1305,
+          "gst_rate": 18,
+          "amount": 37845
+        },
+        {
+          "description": "PVC Pipe 110mm 6kgf",
+          "hsn": "39172390",
+          "qty": 362,
+          "unit": "NOS",
+          "rate": 490,
+          "gst_rate": 18,
+          "amount": 177380
+        }
+      ],
+      "taxable_total": 324003,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 58320.54,
+      "round_off": 0.46,
+      "grand_total": 382324.0,
+      "amount_in_words": "Rupees Three Lakh Eighty Two Thousand Three Hundred Twenty Four Only"
+    },
+    "ewaybill": {
+      "ewb_no": "108341687431",
+      "ewb_date": "20/11/2026",
+      "ewb_time": "03:42 AM",
+      "valid_until": "23/11/2026",
+      "distance_km": 423,
+      "from_gstin": "33QMFCD3750V1ZY",
+      "to_gstin": "27IVOFS1498H2Z6",
+      "from_place": "Coimbatore, Tamil Nadu - 641001",
+      "to_place": "Mumbai, Maharashtra - 400001",
+      "doc_no": "DTP/26-27/1626",
+      "doc_date": "20/11/2026",
+      "hsn": "39172390",
+      "goods_desc": "PVC Pipe 110mm 6kgf",
+      "taxable_value": 324003,
+      "total_value": 382324.0,
+      "vehicle_no": "TN32SZ8338",
+      "transporter_name": "Sri Balaji Transport Co."
+    },
+    "lr": {
+      "lr_no": "COI/9755",
+      "lr_date": "20/11/2026",
+      "transporter_name": "Sri Balaji Transport Co.",
+      "consignor_name": "Deccan Textiles Pvt Ltd",
+      "consignor_gstin": "33QMFCD3750V1ZY",
+      "consignee_name": "Suryodaya Cement Agencies",
+      "consignee_gstin": "27IVOFS1498H2Z6",
+      "from_city": "Coimbatore",
+      "to_city": "Mumbai",
+      "vehicle_no": "TN32SZ1338",
+      "packages": 21,
+      "goods_desc": "PVC Pipe 110mm 6kgf",
+      "weight_kg": 3428,
+      "invoice_no": "DTP/26-27/1626",
+      "invoice_date": "20/11/2026",
+      "ewb_no": "108341687431",
+      "freight": "To Be Billed"
+    }
+  }
+}

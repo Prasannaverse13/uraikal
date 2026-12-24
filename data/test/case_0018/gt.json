@@ -1,0 +1,89 @@
+{
+  "case_id": "case_0018",
+  "fault": "validity_tamper",
+  "difficulty": "hard",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "EWB_VALIDITY_RULE"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "4013",
+      "invoice_date": "12/10/2026",
+      "supplier_name": "Vaigai Lubricants",
+      "supplier_gstin": "19JTUCV7265J2ZX",
+      "supplier_address": "174, Market Yard, Howrah - 711101",
+      "supplier_state": "West Bengal",
+      "buyer_name": "Meenakshi Textiles",
+      "buyer_gstin": "19KBMPM1057B3ZH",
+      "buyer_address": "241, MG Road, Kolkata - 700001",
+      "buyer_state": "West Bengal",
+      "place_of_supply": "19",
+      "items": [
+        {
+          "description": "Jaggery Powder 1kg",
+          "hsn": "17011310",
+          "qty": 687,
+          "unit": "KGS",
+          "rate": 67,
+          "gst_rate": 5,
+          "amount": 46029
+        },
+        {
+          "description": "Vitrified Floor Tiles 600x600",
+          "hsn": "69072100",
+          "qty": 176,
+          "unit": "BOX",
+          "rate": 620.5,
+          "gst_rate": 18,
+          "amount": 109208.0
+        }
+      ],
+      "taxable_total": 155237.0,
+      "cgst": 10979.44,
+      "sgst": 10979.44,
+      "igst": 0.0,
+      "round_off": 0.12,
+      "grand_total": 177196.0,
+      "amount_in_words": "Rupees One Lakh Seventy Seven Thousand One Hundred Ninety Six Only"
+    },
+    "ewaybill": {
+      "ewb_no": "139365569436",
+      "ewb_date": "12/10/2026",
+      "ewb_time": "10:54 PM",
+      "valid_until": "17/10/2026",
+      "distance_km": 357,
+      "from_gstin": "19JTUCV7265J2ZX",
+      "to_gstin": "19KBMPM1057B3ZH",
+      "from_place": "Howrah, West Bengal - 711101",
+      "to_place": "Kolkata, West Bengal - 700001",
+      "doc_no": "4013",
+      "doc_date": "12/10/2026",
+      "hsn": "69072100",
+      "goods_desc": "Vitrified Floor Tiles 600x600",
+      "taxable_value": 155237.0,
+      "total_value": 177196.0,
+      "vehicle_no": "WB40TX3029",
+      "transporter_name": "Navbharat Roadways"
+    },
+    "lr": {
+      "lr_no": "HOW/4787",
+      "lr_date": "12/10/2026",
+      "transporter_name": "Navbharat Roadways",
+      "consignor_name": "Vaigai Lubricants",
+      "consignor_gstin": "19JTUCV7265J2ZX",
+      "consignee_name": "Meenakshi Textiles",
+      "consignee_gstin": "19KBMPM1057B3ZH",
+      "from_city": "Howrah",
+      "to_city": "Kolkata",
+      "vehicle_no": "WB40TX3029",
+      "packages": 18,
+      "goods_desc": "Vitrified Floor Tiles 600x600",
+      "weight_kg": 3637,
+      "invoice_no": "4013",
+      "invoice_date": "12/10/2026",
+      "ewb_no": "139365569436",
+      "freight": "Paid"
+    }
+  }
+}

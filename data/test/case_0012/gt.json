@@ -1,0 +1,107 @@
+{
+  "case_id": "case_0012",
+  "fault": "gstin_mismatch",
+  "difficulty": "clean",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_BUYER_GSTIN"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-00922",
+      "invoice_date": "21/11/2026",
+      "supplier_name": "Ganesh Cement Agencies Pvt Ltd",
+      "supplier_gstin": "27PRTFG7590U3ZH",
+      "supplier_address": "89, Bazaar Peth, Nashik - 422001",
+      "supplier_state": "Maharashtra",
+      "buyer_name": "Om Industries Pvt Ltd",
+      "buyer_gstin": "27VIQPO6156Y2Z4",
+      "buyer_address": "51, GIDC Phase II, Mumbai - 400001",
+      "buyer_state": "Maharashtra",
+      "place_of_supply": "27",
+      "items": [
+        {
+          "description": "LED Bulb 9W B22",
+          "hsn": "85395000",
+          "qty": 227,
+          "unit": "NOS",
+          "rate": 81,
+          "gst_rate": 18,
+          "amount": 18387
+        },
+        {
+          "description": "PVC Pipe 110mm 6kgf",
+          "hsn": "39172390",
+          "qty": 320,
+          "unit": "NOS",
+          "rate": 489.5,
+          "gst_rate": 18,
+          "amount": 156640.0
+        },
+        {
+          "description": "TMT Steel Bar Fe-500 12mm",
+          "hsn": "72142090",
+          "qty": 208,
+          "unit": "KGS",
+          "rate": 59,
+          "gst_rate": 18,
+          "amount": 12272
+        },
+        {
+          "description": "Engine Oil 15W-40 5L",
+          "hsn": "27101980",
+          "qty": 498,
+          "unit": "NOS",
+          "rate": 1338,
+          "gst_rate": 18,
+          "amount": 666324
+        }
+      ],
+      "taxable_total": 853623.0,
+      "cgst": 76826.07,
+      "sgst": 76826.07,
+      "igst": 0.0,
+      "round_off": -0.14,
+      "grand_total": 1007275.0,
+      "amount_in_words": "Rupees Ten Lakh Seven Thousand Two Hundred Seventy Five Only"
+    },
+    "ewaybill": {
+      "ewb_no": "197951005465",
+      "ewb_date": "22/11/2026",
+      "ewb_time": "09:06 AM",
+      "valid_until": "24/11/2026",
+      "distance_km": 349,
+      "from_gstin": "27PRTFG7590U3ZH",
+      "to_gstin": "27RDFCS6647H2ZC",
+      "from_place": "Nashik, Maharashtra - 422001",
+      "to_place": "Mumbai, Maharashtra - 400001",
+      "doc_no": "INV-2627-00922",
+      "doc_date": "21/11/2026",
+      "hsn": "27101980",
+      "goods_desc": "Engine Oil 15W-40 5L",
+      "taxable_value": 853623.0,
+      "total_value": 1007275.0,
+      "vehicle_no": "MH36ZM6478",
+      "transporter_name": "Sri Balaji Transport Co."
+    },
+    "lr": {
+      "lr_no": "41168",
+      "lr_date": "23/11/2026",
+      "transporter_name": "Sri Balaji Transport Co.",
+      "consignor_name": "Ganesh Cement Agencies Pvt Ltd",
+      "consignor_gstin": "27PRTFG7590U3ZH",
+      "consignee_name": "Om Industries Pvt Ltd",
+      "consignee_gstin": "27VIQPO6156Y2Z4",
+      "from_city": "Nashik",
+      "to_city": "Mumbai",
+      "vehicle_no": "MH36ZM6478",
+      "packages": 77,
+      "goods_desc": "Engine Oil 15W-40 5L",
+      "weight_kg": 2718,
+      "invoice_no": "INV-2627-00922",
+      "invoice_date": "21/11/2026",
+      "ewb_no": "197951005465",
+      "freight": "Paid"
+    }
+  }
+}

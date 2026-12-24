@@ -1,0 +1,96 @@
+{
+  "case_id": "case_0013",
+  "fault": "none",
+  "difficulty": "hard",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "VT/26-27/4161",
+      "invoice_date": "14/12/2026",
+      "supplier_name": "Vaigai Traders & Co.",
+      "supplier_gstin": "09KVIFV7232S1ZR",
+      "supplier_address": "36, Ring Road, Noida - 201301",
+      "supplier_state": "Uttar Pradesh",
+      "buyer_name": "Amrit Textiles Trading Company",
+      "buyer_gstin": "09JLIPA4015G3Z8",
+      "buyer_address": "129, Station Road, Lucknow - 226001",
+      "buyer_state": "Uttar Pradesh",
+      "place_of_supply": "09",
+      "items": [
+        {
+          "description": "TMT Steel Bar Fe-500 12mm",
+          "hsn": "72142090",
+          "qty": 1370,
+          "unit": "KGS",
+          "rate": 54.5,
+          "gst_rate": 18,
+          "amount": 74665.0
+        },
+        {
+          "description": "Portland Cement OPC 53",
+          "hsn": "25232930",
+          "qty": 129,
+          "unit": "BAG",
+          "rate": 352,
+          "gst_rate": 18,
+          "amount": 45408
+        },
+        {
+          "description": "PVC Pipe 110mm 6kgf",
+          "hsn": "39172390",
+          "qty": 237,
+          "unit": "NOS",
+          "rate": 489,
+          "gst_rate": 18,
+          "amount": 115893
+        }
+      ],
+      "taxable_total": 235966.0,
+      "cgst": 21236.94,
+      "sgst": 21236.94,
+      "igst": 0.0,
+      "round_off": 0.12,
+      "grand_total": 278440.0,
+      "amount_in_words": "Rupees Two Lakh Seventy Eight Thousand Four Hundred Forty Only"
+    },
+    "ewaybill": {
+      "ewb_no": "446048896178",
+      "ewb_date": "15/12/2026",
+      "ewb_time": "12:31 AM",
+      "valid_until": "16/12/2026",
+      "distance_km": 156,
+      "from_gstin": "09KVIFV7232S1ZR",
+      "to_gstin": "09JLIPA4015G3Z8",
+      "from_place": "Noida, Uttar Pradesh - 201301",
+      "to_place": "Lucknow, Uttar Pradesh - 226001",
+      "doc_no": "VT/26-27/4161",
+      "doc_date": "14/12/2026",
+      "hsn": "39172390",
+      "goods_desc": "PVC Pipe 110mm 6kgf",
+      "taxable_value": 235966.0,
+      "total_value": 278440.0,
+      "vehicle_no": "UP18CT5643",
+      "transporter_name": "Jai Hind Roadways"
+    },
+    "lr": {
+      "lr_no": "NOI/6869",
+      "lr_date": "15/12/2026",
+      "transporter_name": "Jai Hind Roadways",
+      "consignor_name": "Vaigai Traders & Co.",
+      "consignor_gstin": "09KVIFV7232S1ZR",
+      "consignee_name": "Amrit Textiles Trading Company",
+      "consignee_gstin": "09JLIPA4015G3Z8",
+      "from_city": "Noida",
+      "to_city": "Lucknow",
+      "vehicle_no": "UP18CT5643",
+      "packages": 40,
+      "goods_desc": "PVC Pipe 110mm 6kgf",
+      "weight_kg": 6096,
+      "invoice_no": "VT/26-27/4161",
+      "invoice_date": "14/12/2026",
+      "ewb_no": "446048896178",
+      "freight": "To Pay"
+    }
+  }
+}

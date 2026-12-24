@@ -1,0 +1,80 @@
+{
+  "case_id": "case_0017",
+  "fault": "validity_tamper",
+  "difficulty": "hard",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "EWB_VALIDITY_RULE"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "GW/26-27/2040",
+      "invoice_date": "23/10/2026",
+      "supplier_name": "Ganga Wires & Co.",
+      "supplier_gstin": "32TOVCG9646B1Z0",
+      "supplier_address": "42, GIDC Phase II, Kochi - 682001",
+      "supplier_state": "Kerala",
+      "buyer_name": "Gomti Enterprises LLP",
+      "buyer_gstin": "32TRNCG9185I1ZL",
+      "buyer_address": "24, Station Road, Kochi - 682001",
+      "buyer_state": "Kerala",
+      "place_of_supply": "32",
+      "items": [
+        {
+          "description": "Vitrified Floor Tiles 600x600",
+          "hsn": "69072100",
+          "qty": 137,
+          "unit": "BOX",
+          "rate": 609,
+          "gst_rate": 18,
+          "amount": 83433
+        }
+      ],
+      "taxable_total": 83433,
+      "cgst": 7508.97,
+      "sgst": 7508.97,
+      "igst": 0.0,
+      "round_off": 0.06,
+      "grand_total": 98451.0,
+      "amount_in_words": "Rupees Ninety Eight Thousand Four Hundred Fifty One Only"
+    },
+    "ewaybill": {
+      "ewb_no": "200111327518",
+      "ewb_date": "24/10/2026",
+      "ewb_time": "10:03 PM",
+      "valid_until": "31/10/2026",
+      "distance_km": 432,
+      "from_gstin": "32TOVCG9646B1Z0",
+      "to_gstin": "32TRNCG9185I1ZL",
+      "from_place": "Kochi, Kerala - 682001",
+      "to_place": "Kochi, Kerala - 682001",
+      "doc_no": "GW/26-27/2040",
+      "doc_date": "23/10/2026",
+      "hsn": "69072100",
+      "goods_desc": "Vitrified Floor Tiles 600x600",
+      "taxable_value": 83433,
+      "total_value": 98451.0,
+      "vehicle_no": "KL19NX8845",
+      "transporter_name": "Navbharat Roadlines"
+    },
+    "lr": {
+      "lr_no": "44648",
+      "lr_date": "24/10/2026",
+      "transporter_name": "Navbharat Roadlines",
+      "consignor_name": "Ganga Wires & Co.",
+      "consignor_gstin": "32TOVCG9646B1Z0",
+      "consignee_name": "Gomti Enterprises LLP",
+      "consignee_gstin": "32TRNCG9185I1ZL",
+      "from_city": "Kochi",
+      "to_city": "Kochi",
+      "vehicle_no": "KL19NX8845",
+      "packages": 38,
+      "goods_desc": "Vitrified Floor Tiles 600x600",
+      "weight_kg": 2558,
+      "invoice_no": "GW/26-27/2040",
+      "invoice_date": "23/10/2026",
+      "ewb_no": "200111327518",
+      "freight": "To Be Billed"
+    }
+  }
+}

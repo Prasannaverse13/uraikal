@@ -1,0 +1,87 @@
+{
+  "case_id": "case_0043",
+  "fault": "none",
+  "difficulty": "clean",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "VTP/26-27/2621",
+      "invoice_date": "12/11/2026",
+      "supplier_name": "Vaigai Textiles Private Limited",
+      "supplier_gstin": "36VHHCV1811N1Z4",
+      "supplier_address": "151, Ring Road, Hyderabad - 500001",
+      "supplier_state": "Telangana",
+      "buyer_name": "Meenakshi Lubricants",
+      "buyer_gstin": "36BVTCM1965F1ZU",
+      "buyer_address": "172, Station Road, Warangal - 506002",
+      "buyer_state": "Telangana",
+      "place_of_supply": "36",
+      "items": [
+        {
+          "description": "Jaggery Powder 1kg",
+          "hsn": "17011310",
+          "qty": 2233,
+          "unit": "KGS",
+          "rate": 63,
+          "gst_rate": 5,
+          "amount": 140679
+        },
+        {
+          "description": "CTC Tea Packaged",
+          "hsn": "09024020",
+          "qty": 1931,
+          "unit": "KGS",
+          "rate": 345.5,
+          "gst_rate": 5,
+          "amount": 667160.5
+        }
+      ],
+      "taxable_total": 807839.5,
+      "cgst": 20195.99,
+      "sgst": 20195.99,
+      "igst": 0.0,
+      "round_off": -0.48,
+      "grand_total": 848231.0,
+      "amount_in_words": "Rupees Eight Lakh Forty Eight Thousand Two Hundred Thirty One Only"
+    },
+    "ewaybill": {
+      "ewb_no": "188081521579",
+      "ewb_date": "12/11/2026",
+      "ewb_time": "11:02 PM",
+      "valid_until": "14/11/2026",
+      "distance_km": 265,
+      "from_gstin": "36VHHCV1811N1Z4",
+      "to_gstin": "36BVTCM1965F1ZU",
+      "from_place": "Hyderabad, Telangana - 500001",
+      "to_place": "Warangal, Telangana - 506002",
+      "doc_no": "VTP/26-27/2621",
+      "doc_date": "12/11/2026",
+      "hsn": "09024020",
+      "goods_desc": "CTC Tea Packaged",
+      "taxable_value": 807839.5,
+      "total_value": 848231.0,
+      "vehicle_no": "22BH8428NZ",
+      "transporter_name": "Navbharat Roadlines"
+    },
+    "lr": {
+      "lr_no": "HYD/5813",
+      "lr_date": "13/11/2026",
+      "transporter_name": "Navbharat Roadlines",
+      "consignor_name": "Vaigai Textiles Private Limited",
+      "consignor_gstin": "36VHHCV1811N1Z4",
+      "consignee_name": "Meenakshi Lubricants",
+      "consignee_gstin": "36BVTCM1965F1ZU",
+      "from_city": "Hyderabad",
+      "to_city": "Warangal",
+      "vehicle_no": "22BH8428NZ",
+      "packages": 55,
+      "goods_desc": "CTC Tea Packaged",
+      "weight_kg": 4914,
+      "invoice_no": "VTP/26-27/2621",
+      "invoice_date": "12/11/2026",
+      "ewb_no": "188081521579",
+      "freight": "Paid"
+    }
+  }
+}

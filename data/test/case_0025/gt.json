@@ -1,0 +1,105 @@
+{
+  "case_id": "case_0025",
+  "fault": "none",
+  "difficulty": "clean",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "2963",
+      "invoice_date": "06/10/2026",
+      "supplier_name": "Shree Industries Private Limited",
+      "supplier_gstin": "33VXFCS4121A2Z7",
+      "supplier_address": "201, MG Road, Coimbatore - 641001",
+      "supplier_state": "Tamil Nadu",
+      "buyer_name": "Navkar Lubricants Trading Company",
+      "buyer_gstin": "29ZXPPN5415E2ZH",
+      "buyer_address": "247, GIDC Phase II, Bengaluru - 560001",
+      "buyer_state": "Karnataka",
+      "place_of_supply": "29",
+      "items": [
+        {
+          "description": "Portland Cement OPC 53",
+          "hsn": "25232930",
+          "qty": 222,
+          "unit": "BAG",
+          "rate": 414.5,
+          "gst_rate": 18,
+          "amount": 92019.0
+        },
+        {
+          "description": "Stainless Steel Utensil Set",
+          "hsn": "73239310",
+          "qty": 97,
+          "unit": "SET",
+          "rate": 1114,
+          "gst_rate": 18,
+          "amount": 108058
+        },
+        {
+          "description": "Handloom Cotton Saree",
+          "hsn": "52084290",
+          "qty": 128,
+          "unit": "NOS",
+          "rate": 949,
+          "gst_rate": 5,
+          "amount": 121472
+        },
+        {
+          "description": "PVC Pipe 110mm 6kgf",
+          "hsn": "39172390",
+          "qty": 172,
+          "unit": "NOS",
+          "rate": 501,
+          "gst_rate": 18,
+          "amount": 86172
+        }
+      ],
+      "taxable_total": 407721.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 57598.42,
+      "round_off": -0.42,
+      "grand_total": 465319.0,
+      "amount_in_words": "Rupees Four Lakh Sixty Five Thousand Three Hundred Nineteen Only"
+    },
+    "ewaybill": {
+      "ewb_no": "259277028140",
+      "ewb_date": "07/10/2026",
+      "ewb_time": "02:52 AM",
+      "valid_until": "11/10/2026",
+      "distance_km": 683,
+      "from_gstin": "33VXFCS4121A2Z7",
+      "to_gstin": "29ZXPPN5415E2ZH",
+      "from_place": "Coimbatore, Tamil Nadu - 641001",
+      "to_place": "Bengaluru, Karnataka - 560001",
+      "doc_no": "2963",
+      "doc_date": "06/10/2026",
+      "hsn": "52084290",
+      "goods_desc": "Handloom Cotton Saree",
+      "taxable_value": 407721.0,
+      "total_value": 465319.0,
+      "vehicle_no": "TN50TM9354",
+      "transporter_name": "Royal Star Freight Carriers"
+    },
+    "lr": {
+      "lr_no": "COI/3295",
+      "lr_date": "08/10/2026",
+      "transporter_name": "Royal Star Freight Carriers",
+      "consignor_name": "Shree Industries Private Limited",
+      "consignor_gstin": "33VXFCS4121A2Z7",
+      "consignee_name": "Navkar Lubricants Trading Company",
+      "consignee_gstin": "29ZXPPN5415E2ZH",
+      "from_city": "Coimbatore",
+      "to_city": "Bengaluru",
+      "vehicle_no": "TN50TM9354",
+      "packages": 27,
+      "goods_desc": "Handloom Cotton Saree",
+      "weight_kg": 2344,
+      "invoice_no": "2963",
+      "invoice_date": "06/10/2026",
+      "ewb_no": "259277028140",
+      "freight": "To Be Billed"
+    }
+  }
+}

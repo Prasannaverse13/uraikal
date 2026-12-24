@@ -1,0 +1,107 @@
+{
+  "case_id": "case_0033",
+  "fault": "tax_type_error",
+  "difficulty": "clean",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "INV_TAX_TYPE"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "CAL/26-27/2428",
+      "invoice_date": "13/12/2026",
+      "supplier_name": "Chandan Agro LLP",
+      "supplier_gstin": "29PSQCC2208J2ZY",
+      "supplier_address": "193, Transport Nagar, Bengaluru - 560001",
+      "supplier_state": "Karnataka",
+      "buyer_name": "Suryodaya Steel Private Limited",
+      "buyer_gstin": "24DRZFS3088T1ZS",
+      "buyer_address": "96, Ring Road, Surat - 395003",
+      "buyer_state": "Gujarat",
+      "place_of_supply": "24",
+      "items": [
+        {
+          "description": "Jaggery Powder 1kg",
+          "hsn": "17011310",
+          "qty": 913,
+          "unit": "KGS",
+          "rate": 55,
+          "gst_rate": 5,
+          "amount": 50215
+        },
+        {
+          "description": "Stainless Steel Utensil Set",
+          "hsn": "73239310",
+          "qty": 29,
+          "unit": "SET",
+          "rate": 1038,
+          "gst_rate": 18,
+          "amount": 30102
+        },
+        {
+          "description": "LED Bulb 9W B22",
+          "hsn": "85395000",
+          "qty": 335,
+          "unit": "NOS",
+          "rate": 72.5,
+          "gst_rate": 18,
+          "amount": 24287.5
+        },
+        {
+          "description": "Basmati Rice 25kg Bag",
+          "hsn": "10063020",
+          "qty": 140,
+          "unit": "BAG",
+          "rate": 2492,
+          "gst_rate": 5,
+          "amount": 348880
+        }
+      ],
+      "taxable_total": 453484.5,
+      "cgst": 14872.43,
+      "sgst": 14872.43,
+      "igst": 0.0,
+      "round_off": -0.36,
+      "grand_total": 483229.0,
+      "amount_in_words": "Rupees Four Lakh Eighty Three Thousand Two Hundred Twenty Nine Only"
+    },
+    "ewaybill": {
+      "ewb_no": "236216287637",
+      "ewb_date": "13/12/2026",
+      "ewb_time": "01:34 PM",
+      "valid_until": "23/12/2026",
+      "distance_km": 1817,
+      "from_gstin": "29PSQCC2208J2ZY",
+      "to_gstin": "24DRZFS3088T1ZS",
+      "from_place": "Bengaluru, Karnataka - 560001",
+      "to_place": "Surat, Gujarat - 395003",
+      "doc_no": "CAL/26-27/2428",
+      "doc_date": "13/12/2026",
+      "hsn": "10063020",
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "taxable_value": 453484.5,
+      "total_value": 483229.0,
+      "vehicle_no": "KA23SP9709",
+      "transporter_name": "Sangam Logistics"
+    },
+    "lr": {
+      "lr_no": "41677",
+      "lr_date": "13/12/2026",
+      "transporter_name": "Sangam Logistics",
+      "consignor_name": "Chandan Agro LLP",
+      "consignor_gstin": "29PSQCC2208J2ZY",
+      "consignee_name": "Suryodaya Steel Private Limited",
+      "consignee_gstin": "24DRZFS3088T1ZS",
+      "from_city": "Bengaluru",
+      "to_city": "Surat",
+      "vehicle_no": "KA23SP9709",
+      "packages": 73,
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "weight_kg": 3815,
+      "invoice_no": "CAL/26-27/2428",
+      "invoice_date": "13/12/2026",
+      "ewb_no": "236216287637",
+      "freight": "To Pay"
+    }
+  }
+}

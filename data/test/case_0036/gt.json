@@ -1,0 +1,98 @@
+{
+  "case_id": "case_0036",
+  "fault": "expired_ewb",
+  "difficulty": "moderate",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_IN_TRANSIT_VALIDITY"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "549",
+      "invoice_date": "01/11/2026",
+      "supplier_name": "Ganga Traders Private Limited",
+      "supplier_gstin": "19OSOFG3665H1ZJ",
+      "supplier_address": "184, MIDC Area, Kolkata - 700001",
+      "supplier_state": "West Bengal",
+      "buyer_name": "Vaigai Ceramics LLP",
+      "buyer_gstin": "19NSGPV5097C2ZV",
+      "buyer_address": "131, Transport Nagar, Kolkata - 700001",
+      "buyer_state": "West Bengal",
+      "place_of_supply": "19",
+      "items": [
+        {
+          "description": "PVC Pipe 110mm 6kgf",
+          "hsn": "39172390",
+          "qty": 146,
+          "unit": "NOS",
+          "rate": 399,
+          "gst_rate": 18,
+          "amount": 58254
+        },
+        {
+          "description": "Cotton Yarn 40s Combed",
+          "hsn": "52051210",
+          "qty": 1973,
+          "unit": "KGS",
+          "rate": 309,
+          "gst_rate": 5,
+          "amount": 609657
+        },
+        {
+          "description": "Engine Oil 15W-40 5L",
+          "hsn": "27101980",
+          "qty": 83,
+          "unit": "NOS",
+          "rate": 1545,
+          "gst_rate": 18,
+          "amount": 128235
+        }
+      ],
+      "taxable_total": 796146,
+      "cgst": 32025.44,
+      "sgst": 32025.44,
+      "igst": 0.0,
+      "round_off": 0.12,
+      "grand_total": 860197.0,
+      "amount_in_words": "Rupees Eight Lakh Sixty Thousand One Hundred Ninety Seven Only"
+    },
+    "ewaybill": {
+      "ewb_no": "359613746632",
+      "ewb_date": "02/11/2026",
+      "ewb_time": "03:19 PM",
+      "valid_until": "04/11/2026",
+      "distance_km": 286,
+      "from_gstin": "19OSOFG3665H1ZJ",
+      "to_gstin": "19NSGPV5097C2ZV",
+      "from_place": "Kolkata, West Bengal - 700001",
+      "to_place": "Kolkata, West Bengal - 700001",
+      "doc_no": "549",
+      "doc_date": "01/11/2026",
+      "hsn": "52051210",
+      "goods_desc": "Cotton Yarn 40s Combed",
+      "taxable_value": 796146,
+      "total_value": 860197.0,
+      "vehicle_no": "WB48DY8898",
+      "transporter_name": "Ashirwad Logistics"
+    },
+    "lr": {
+      "lr_no": "KOL/3468",
+      "lr_date": "06/11/2026",
+      "transporter_name": "Ashirwad Logistics",
+      "consignor_name": "Ganga Traders Private Limited",
+      "consignor_gstin": "19OSOFG3665H1ZJ",
+      "consignee_name": "Vaigai Ceramics LLP",
+      "consignee_gstin": "19NSGPV5097C2ZV",
+      "from_city": "Kolkata",
+      "to_city": "Kolkata",
+      "vehicle_no": "WB48DY8898",
+      "packages": 63,
+      "goods_desc": "Cotton Yarn 40s Combed",
+      "weight_kg": 6766,
+      "invoice_no": "549",
+      "invoice_date": "01/11/2026",
+      "ewb_no": "359613746632",
+      "freight": "Paid"
+    }
+  }
+}

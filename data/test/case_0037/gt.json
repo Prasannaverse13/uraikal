@@ -1,0 +1,80 @@
+{
+  "case_id": "case_0037",
+  "fault": "date_mismatch",
+  "difficulty": "moderate",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_INVOICE_DATE"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "TFT/26-27/2681",
+      "invoice_date": "02/10/2026",
+      "supplier_name": "Trimurti Foods Trading Company",
+      "supplier_gstin": "08WDZCT9838R2ZU",
+      "supplier_address": "20, Industrial Estate, Jaipur - 302001",
+      "supplier_state": "Rajasthan",
+      "buyer_name": "Annapurna Textiles LLP",
+      "buyer_gstin": "07RGECA4304Q3ZP",
+      "buyer_address": "203, Old Mandi, New Delhi - 110001",
+      "buyer_state": "Delhi",
+      "place_of_supply": "07",
+      "items": [
+        {
+          "description": "Vitrified Floor Tiles 600x600",
+          "hsn": "69072100",
+          "qty": 159,
+          "unit": "BOX",
+          "rate": 761,
+          "gst_rate": 18,
+          "amount": 120999
+        }
+      ],
+      "taxable_total": 120999,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 21779.82,
+      "round_off": 0.18,
+      "grand_total": 142779.0,
+      "amount_in_words": "Rupees One Lakh Forty Two Thousand Seven Hundred Seventy Nine Only"
+    },
+    "ewaybill": {
+      "ewb_no": "201762982502",
+      "ewb_date": "03/10/2026",
+      "ewb_time": "05:11 PM",
+      "valid_until": "11/10/2026",
+      "distance_km": 1563,
+      "from_gstin": "08WDZCT9838R2ZU",
+      "to_gstin": "07RGECA4304Q3ZP",
+      "from_place": "Jaipur, Rajasthan - 302001",
+      "to_place": "New Delhi, Delhi - 110001",
+      "doc_no": "TFT/26-27/2681",
+      "doc_date": "24/09/2026",
+      "hsn": "69072100",
+      "goods_desc": "Vitrified Floor Tiles 600x600",
+      "taxable_value": 120999,
+      "total_value": 142779.0,
+      "vehicle_no": "RJ23EO2752",
+      "transporter_name": "Royal Star Roadlines"
+    },
+    "lr": {
+      "lr_no": "JAI/7533",
+      "lr_date": "03/10/2026",
+      "transporter_name": "Royal Star Roadlines",
+      "consignor_name": "Trimurti Foods Trading Company",
+      "consignor_gstin": "08WDZCT9838R2ZU",
+      "consignee_name": "Annapurna Textiles LLP",
+      "consignee_gstin": "07RGECA4304Q3ZP",
+      "from_city": "Jaipur",
+      "to_city": "New Delhi",
+      "vehicle_no": "RJ23EO2752",
+      "packages": 22,
+      "goods_desc": "Vitrified Floor Tiles 600x600",
+      "weight_kg": 4200,
+      "invoice_no": "TFT/26-27/2681",
+      "invoice_date": "02/10/2026",
+      "ewb_no": "201762982502",
+      "freight": "Paid"
+    }
+  }
+}

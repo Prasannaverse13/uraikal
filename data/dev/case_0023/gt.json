@@ -1,0 +1,78 @@
+{
+  "case_id": "case_0023",
+  "fault": "none",
+  "difficulty": "clean",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-00099",
+      "invoice_date": "29/10/2026",
+      "supplier_name": "Narmada Lubricants LLP",
+      "supplier_gstin": "19HKJFN8052N2ZR",
+      "supplier_address": "205, MIDC Area, Kolkata - 700001",
+      "supplier_state": "West Bengal",
+      "buyer_name": "Vaigai Textiles Trading Company",
+      "buyer_gstin": "03UQACV5292B3Z6",
+      "buyer_address": "154, MG Road, Amritsar - 143001",
+      "buyer_state": "Punjab",
+      "place_of_supply": "03",
+      "items": [
+        {
+          "description": "TMT Steel Bar Fe-500 12mm",
+          "hsn": "72142090",
+          "qty": 327,
+          "unit": "KGS",
+          "rate": 65,
+          "gst_rate": 18,
+          "amount": 21255
+        }
+      ],
+      "taxable_total": 21255,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 3825.9,
+      "round_off": 0.1,
+      "grand_total": 25081.0,
+      "amount_in_words": "Rupees Twenty Five Thousand Eighty One Only"
+    },
+    "ewaybill": {
+      "ewb_no": "319695064691",
+      "ewb_date": "30/10/2026",
+      "ewb_time": "02:46 PM",
+      "valid_until": "06/11/2026",
+      "distance_km": 1259,
+      "from_gstin": "19HKJFN8052N2ZR",
+      "to_gstin": "03UQACV5292B3Z6",
+      "from_place": "Kolkata, West Bengal - 700001",
+      "to_place": "Amritsar, Punjab - 143001",
+      "doc_no": "INV-2627-00099",
+      "doc_date": "29/10/2026",
+      "hsn": "72142090",
+      "goods_desc": "TMT Steel Bar Fe-500 12mm",
+      "taxable_value": 21255,
+      "total_value": 25081.0,
+      "vehicle_no": "WB34MD9060",
+      "transporter_name": "Mahalaxmi Transport Co."
+    },
+    "lr": {
+      "lr_no": "KOL/1774",
+      "lr_date": "30/10/2026",
+      "transporter_name": "Mahalaxmi Transport Co.",
+      "consignor_name": "Narmada Lubricants LLP",
+      "consignor_gstin": "19HKJFN8052N2ZR",
+      "consignee_name": "Vaigai Textiles Trading Company",
+      "consignee_gstin": "03UQACV5292B3Z6",
+      "from_city": "Kolkata",
+      "to_city": "Amritsar",
+      "vehicle_no": "WB34MD9060",
+      "packages": 60,
+      "goods_desc": "TMT Steel Bar Fe-500 12mm",
+      "weight_kg": 5383,
+      "invoice_no": "INV-2627-00099",
+      "invoice_date": "29/10/2026",
+      "ewb_no": "319695064691",
+      "freight": "To Pay"
+    }
+  }
+}

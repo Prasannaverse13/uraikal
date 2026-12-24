@@ -1,0 +1,80 @@
+{
+  "case_id": "case_0005",
+  "fault": "gstin_mismatch",
+  "difficulty": "moderate",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_BUYER_GSTIN"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-03217",
+      "invoice_date": "04/11/2026",
+      "supplier_name": "Vaigai Agro & Co.",
+      "supplier_gstin": "03TJZCV8754B3ZR",
+      "supplier_address": "25, GIDC Phase II, Ludhiana - 141001",
+      "supplier_state": "Punjab",
+      "buyer_name": "Navkar Steel",
+      "buyer_gstin": "09HXIFN7761U1ZK",
+      "buyer_address": "128, MIDC Area, Lucknow - 226001",
+      "buyer_state": "Uttar Pradesh",
+      "place_of_supply": "09",
+      "items": [
+        {
+          "description": "Basmati Rice 25kg Bag",
+          "hsn": "10063020",
+          "qty": 177,
+          "unit": "BAG",
+          "rate": 1926,
+          "gst_rate": 5,
+          "amount": 340902
+        }
+      ],
+      "taxable_total": 340902,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 17045.1,
+      "round_off": -0.1,
+      "grand_total": 357947.0,
+      "amount_in_words": "Rupees Three Lakh Fifty Seven Thousand Nine Hundred Forty Seven Only"
+    },
+    "ewaybill": {
+      "ewb_no": "417544201461",
+      "ewb_date": "05/11/2026",
+      "ewb_time": "07:43 PM",
+      "valid_until": "15/11/2026",
+      "distance_km": 1933,
+      "from_gstin": "03TJZCV8754B3ZR",
+      "to_gstin": "09SWPCG8005W2ZP",
+      "from_place": "Ludhiana, Punjab - 141001",
+      "to_place": "Lucknow, Uttar Pradesh - 226001",
+      "doc_no": "INV-2627-03217",
+      "doc_date": "04/11/2026",
+      "hsn": "10063020",
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "taxable_value": 340902,
+      "total_value": 357947.0,
+      "vehicle_no": "PB42GR1185",
+      "transporter_name": "Shivam Transport Co."
+    },
+    "lr": {
+      "lr_no": "42309",
+      "lr_date": "05/11/2026",
+      "transporter_name": "Shivam Transport Co.",
+      "consignor_name": "Vaigai Agro & Co.",
+      "consignor_gstin": "03TJZCV8754B3ZR",
+      "consignee_name": "Navkar Steel",
+      "consignee_gstin": "09HXIFN7761U1ZK",
+      "from_city": "Ludhiana",
+      "to_city": "Lucknow",
+      "vehicle_no": "PB42GR1185",
+      "packages": 45,
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "weight_kg": 3986,
+      "invoice_no": "INV-2627-03217",
+      "invoice_date": "04/11/2026",
+      "ewb_no": "417544201461",
+      "freight": "To Pay"
+    }
+  }
+}

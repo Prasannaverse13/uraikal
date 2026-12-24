@@ -1,0 +1,89 @@
+{
+  "case_id": "case_0034",
+  "fault": "tax_type_error",
+  "difficulty": "hard",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "INV_TAX_TYPE"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-00343",
+      "invoice_date": "05/12/2026",
+      "supplier_name": "Gomti Traders LLP",
+      "supplier_gstin": "33GJHFG7889T3ZH",
+      "supplier_address": "124, GIDC Phase II, Chennai - 600001",
+      "supplier_state": "Tamil Nadu",
+      "buyer_name": "Chandan Industries Pvt Ltd",
+      "buyer_gstin": "32SWRFC1992Y3ZH",
+      "buyer_address": "38, Old Mandi, Kochi - 682001",
+      "buyer_state": "Kerala",
+      "place_of_supply": "32",
+      "items": [
+        {
+          "description": "Jaggery Powder 1kg",
+          "hsn": "17011310",
+          "qty": 1360,
+          "unit": "KGS",
+          "rate": 80,
+          "gst_rate": 5,
+          "amount": 108800
+        },
+        {
+          "description": "Copper Winding Wire 1.2mm",
+          "hsn": "74081110",
+          "qty": 1042,
+          "unit": "KGS",
+          "rate": 852.5,
+          "gst_rate": 18,
+          "amount": 888305.0
+        }
+      ],
+      "taxable_total": 997105.0,
+      "cgst": 82667.45,
+      "sgst": 82667.45,
+      "igst": 0.0,
+      "round_off": 0.1,
+      "grand_total": 1162440.0,
+      "amount_in_words": "Rupees Eleven Lakh Sixty Two Thousand Four Hundred Forty Only"
+    },
+    "ewaybill": {
+      "ewb_no": "108907221973",
+      "ewb_date": "05/12/2026",
+      "ewb_time": "09:15 PM",
+      "valid_until": "09/12/2026",
+      "distance_km": 777,
+      "from_gstin": "33GJHFG7889T3ZH",
+      "to_gstin": "32SWRFC1992Y3ZH",
+      "from_place": "Chennai, Tamil Nadu - 600001",
+      "to_place": "Kochi, Kerala - 682001",
+      "doc_no": "INV-2627-00343",
+      "doc_date": "05/12/2026",
+      "hsn": "74081110",
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "taxable_value": 997105.0,
+      "total_value": 1162440.0,
+      "vehicle_no": "TN16RW1136",
+      "transporter_name": "Jai Hind Roadlines"
+    },
+    "lr": {
+      "lr_no": "28023",
+      "lr_date": "05/12/2026",
+      "transporter_name": "Jai Hind Roadlines",
+      "consignor_name": "Gomti Traders LLP",
+      "consignor_gstin": "33GJHFG7889T3ZH",
+      "consignee_name": "Chandan Industries Pvt Ltd",
+      "consignee_gstin": "32SWRFC1992Y3ZH",
+      "from_city": "Chennai",
+      "to_city": "Kochi",
+      "vehicle_no": "TN16RW1136",
+      "packages": 26,
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "weight_kg": 6554,
+      "invoice_no": "INV-2627-00343",
+      "invoice_date": "05/12/2026",
+      "ewb_no": "108907221973",
+      "freight": "Paid"
+    }
+  }
+}

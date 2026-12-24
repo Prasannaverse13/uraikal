@@ -1,0 +1,96 @@
+{
+  "case_id": "case_0054",
+  "fault": "none",
+  "difficulty": "moderate",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-04042",
+      "invoice_date": "08/11/2026",
+      "supplier_name": "Chandan Textiles Trading Company",
+      "supplier_gstin": "09EPQCC0791Y2ZB",
+      "supplier_address": "236, Ring Road, Kanpur - 208001",
+      "supplier_state": "Uttar Pradesh",
+      "buyer_name": "Sahyadri Cement Agencies Private Limited",
+      "buyer_gstin": "09QCNPS4949P1ZX",
+      "buyer_address": "90, Station Road, Kanpur - 208001",
+      "buyer_state": "Uttar Pradesh",
+      "place_of_supply": "09",
+      "items": [
+        {
+          "description": "CTC Tea Packaged",
+          "hsn": "09024020",
+          "qty": 1278,
+          "unit": "KGS",
+          "rate": 289,
+          "gst_rate": 5,
+          "amount": 369342
+        },
+        {
+          "description": "TMT Steel Bar Fe-500 12mm",
+          "hsn": "72142090",
+          "qty": 2240,
+          "unit": "KGS",
+          "rate": 56.5,
+          "gst_rate": 18,
+          "amount": 126560.0
+        },
+        {
+          "description": "Vitrified Floor Tiles 600x600",
+          "hsn": "69072100",
+          "qty": 47,
+          "unit": "BOX",
+          "rate": 586,
+          "gst_rate": 18,
+          "amount": 27542
+        }
+      ],
+      "taxable_total": 523444.0,
+      "cgst": 23102.73,
+      "sgst": 23102.73,
+      "igst": 0.0,
+      "round_off": -0.46,
+      "grand_total": 569649.0,
+      "amount_in_words": "Rupees Five Lakh Sixty Nine Thousand Six Hundred Forty Nine Only"
+    },
+    "ewaybill": {
+      "ewb_no": "272041853402",
+      "ewb_date": "08/11/2026",
+      "ewb_time": "03:33 PM",
+      "valid_until": "11/11/2026",
+      "distance_km": 413,
+      "from_gstin": "09EPQCC0791Y2ZB",
+      "to_gstin": "09QCNPS4949P1ZX",
+      "from_place": "Kanpur, Uttar Pradesh - 208001",
+      "to_place": "Kanpur, Uttar Pradesh - 208001",
+      "doc_no": "INV-2627-04042",
+      "doc_date": "08/11/2026",
+      "hsn": "09024020",
+      "goods_desc": "CTC Tea Packaged",
+      "taxable_value": 523444.0,
+      "total_value": 569649.0,
+      "vehicle_no": "UP22GH2799",
+      "transporter_name": "Shivam Freight Carriers"
+    },
+    "lr": {
+      "lr_no": "73113",
+      "lr_date": "09/11/2026",
+      "transporter_name": "Shivam Freight Carriers",
+      "consignor_name": "Chandan Textiles Trading Company",
+      "consignor_gstin": "09EPQCC0791Y2ZB",
+      "consignee_name": "Sahyadri Cement Agencies Private Limited",
+      "consignee_gstin": "09QCNPS4949P1ZX",
+      "from_city": "Kanpur",
+      "to_city": "Kanpur",
+      "vehicle_no": "UP22GH2799",
+      "packages": 41,
+      "goods_desc": "CTC Tea Packaged",
+      "weight_kg": 3314,
+      "invoice_no": "INV-2627-04042",
+      "invoice_date": "08/11/2026",
+      "ewb_no": "272041853402",
+      "freight": "To Pay"
+    }
+  }
+}

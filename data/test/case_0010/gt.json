@@ -1,0 +1,105 @@
+{
+  "case_id": "case_0010",
+  "fault": "none",
+  "difficulty": "hard",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-04151",
+      "invoice_date": "27/11/2026",
+      "supplier_name": "Suryodaya Steel Pvt Ltd",
+      "supplier_gstin": "36PQOFS6001G1ZW",
+      "supplier_address": "200, GIDC Phase II, Hyderabad - 500001",
+      "supplier_state": "Telangana",
+      "buyer_name": "Narmada Industries LLP",
+      "buyer_gstin": "29LBFCN8044U3Z0",
+      "buyer_address": "224, Market Yard, Mysuru - 570001",
+      "buyer_state": "Karnataka",
+      "place_of_supply": "29",
+      "items": [
+        {
+          "description": "LED Bulb 9W B22",
+          "hsn": "85395000",
+          "qty": 16,
+          "unit": "NOS",
+          "rate": 80,
+          "gst_rate": 18,
+          "amount": 1280
+        },
+        {
+          "description": "TMT Steel Bar Fe-500 12mm",
+          "hsn": "72142090",
+          "qty": 280,
+          "unit": "KGS",
+          "rate": 56,
+          "gst_rate": 18,
+          "amount": 15680
+        },
+        {
+          "description": "Cotton Yarn 40s Combed",
+          "hsn": "52051210",
+          "qty": 646,
+          "unit": "KGS",
+          "rate": 244.5,
+          "gst_rate": 5,
+          "amount": 157947.0
+        },
+        {
+          "description": "Jaggery Powder 1kg",
+          "hsn": "17011310",
+          "qty": 940,
+          "unit": "KGS",
+          "rate": 56,
+          "gst_rate": 5,
+          "amount": 52640
+        }
+      ],
+      "taxable_total": 227547.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 13582.15,
+      "round_off": -0.15,
+      "grand_total": 241129.0,
+      "amount_in_words": "Rupees Two Lakh Forty One Thousand One Hundred Twenty Nine Only"
+    },
+    "ewaybill": {
+      "ewb_no": "377123762872",
+      "ewb_date": "27/11/2026",
+      "ewb_time": "04:28 PM",
+      "valid_until": "07/12/2026",
+      "distance_km": 1872,
+      "from_gstin": "36PQOFS6001G1ZW",
+      "to_gstin": "29LBFCN8044U3Z0",
+      "from_place": "Hyderabad, Telangana - 500001",
+      "to_place": "Mysuru, Karnataka - 570001",
+      "doc_no": "INV-2627-04151",
+      "doc_date": "27/11/2026",
+      "hsn": "52051210",
+      "goods_desc": "Cotton Yarn 40s Combed",
+      "taxable_value": 227547.0,
+      "total_value": 241129.0,
+      "vehicle_no": "23BH6758HG",
+      "transporter_name": "Royal Star Logistics"
+    },
+    "lr": {
+      "lr_no": "53569",
+      "lr_date": "27/11/2026",
+      "transporter_name": "Royal Star Logistics",
+      "consignor_name": "Suryodaya Steel Pvt Ltd",
+      "consignor_gstin": "36PQOFS6001G1ZW",
+      "consignee_name": "Narmada Industries LLP",
+      "consignee_gstin": "29LBFCN8044U3Z0",
+      "from_city": "Hyderabad",
+      "to_city": "Mysuru",
+      "vehicle_no": "23BH6758HG",
+      "packages": 38,
+      "goods_desc": "Cotton Yarn 40s Combed",
+      "weight_kg": 660,
+      "invoice_no": "INV-2627-04151",
+      "invoice_date": "27/11/2026",
+      "ewb_no": "377123762872",
+      "freight": "To Pay"
+    }
+  }
+}

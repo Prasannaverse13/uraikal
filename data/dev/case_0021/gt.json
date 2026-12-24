@@ -1,0 +1,98 @@
+{
+  "case_id": "case_0021",
+  "fault": "expired_ewb",
+  "difficulty": "moderate",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_IN_TRANSIT_VALIDITY"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-00186",
+      "invoice_date": "21/10/2026",
+      "supplier_name": "Narmada Polymers & Co.",
+      "supplier_gstin": "09JYCFN6051D2ZV",
+      "supplier_address": "35, Old Mandi, Noida - 201301",
+      "supplier_state": "Uttar Pradesh",
+      "buyer_name": "Deccan Electricals Trading Company",
+      "buyer_gstin": "09RUKPD2253K3Z0",
+      "buyer_address": "198, Industrial Estate, Lucknow - 226001",
+      "buyer_state": "Uttar Pradesh",
+      "place_of_supply": "09",
+      "items": [
+        {
+          "description": "Basmati Rice 25kg Bag",
+          "hsn": "10063020",
+          "qty": 102,
+          "unit": "BAG",
+          "rate": 2478,
+          "gst_rate": 5,
+          "amount": 252756
+        },
+        {
+          "description": "Portland Cement OPC 53",
+          "hsn": "25232930",
+          "qty": 360,
+          "unit": "BAG",
+          "rate": 398,
+          "gst_rate": 18,
+          "amount": 143280
+        },
+        {
+          "description": "Cotton Yarn 40s Combed",
+          "hsn": "52051210",
+          "qty": 1577,
+          "unit": "KGS",
+          "rate": 291,
+          "gst_rate": 5,
+          "amount": 458907
+        }
+      ],
+      "taxable_total": 854943,
+      "cgst": 30686.78,
+      "sgst": 30686.78,
+      "igst": 0.0,
+      "round_off": 0.44,
+      "grand_total": 916317.0,
+      "amount_in_words": "Rupees Nine Lakh Sixteen Thousand Three Hundred Seventeen Only"
+    },
+    "ewaybill": {
+      "ewb_no": "425006356078",
+      "ewb_date": "21/10/2026",
+      "ewb_time": "11:32 PM",
+      "valid_until": "22/10/2026",
+      "distance_km": 118,
+      "from_gstin": "09JYCFN6051D2ZV",
+      "to_gstin": "09RUKPD2253K3Z0",
+      "from_place": "Noida, Uttar Pradesh - 201301",
+      "to_place": "Lucknow, Uttar Pradesh - 226001",
+      "doc_no": "INV-2627-00186",
+      "doc_date": "21/10/2026",
+      "hsn": "52051210",
+      "goods_desc": "Cotton Yarn 40s Combed",
+      "taxable_value": 854943,
+      "total_value": 916317.0,
+      "vehicle_no": "UP13RF2105",
+      "transporter_name": "Navbharat Logistics"
+    },
+    "lr": {
+      "lr_no": "NOI/3151",
+      "lr_date": "25/10/2026",
+      "transporter_name": "Navbharat Logistics",
+      "consignor_name": "Narmada Polymers & Co.",
+      "consignor_gstin": "09JYCFN6051D2ZV",
+      "consignee_name": "Deccan Electricals Trading Company",
+      "consignee_gstin": "09RUKPD2253K3Z0",
+      "from_city": "Noida",
+      "to_city": "Lucknow",
+      "vehicle_no": "UP13RF2105",
+      "packages": 69,
+      "goods_desc": "Cotton Yarn 40s Combed",
+      "weight_kg": 5158,
+      "invoice_no": "INV-2627-00186",
+      "invoice_date": "21/10/2026",
+      "ewb_no": "425006356078",
+      "freight": "To Be Billed"
+    }
+  }
+}

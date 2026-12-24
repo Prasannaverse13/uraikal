@@ -1,0 +1,96 @@
+{
+  "case_id": "case_0026",
+  "fault": "none",
+  "difficulty": "moderate",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-01273",
+      "invoice_date": "21/10/2026",
+      "supplier_name": "Trimurti Cement Agencies Private Limited",
+      "supplier_gstin": "27LCACT5209E1Z7",
+      "supplier_address": "138, Station Road, Nashik - 422001",
+      "supplier_state": "Maharashtra",
+      "buyer_name": "Amrit Ceramics LLP",
+      "buyer_gstin": "27BZFPA2110J2ZV",
+      "buyer_address": "26, Industrial Estate, Pune - 411001",
+      "buyer_state": "Maharashtra",
+      "place_of_supply": "27",
+      "items": [
+        {
+          "description": "Copper Winding Wire 1.2mm",
+          "hsn": "74081110",
+          "qty": 1939,
+          "unit": "KGS",
+          "rate": 822,
+          "gst_rate": 18,
+          "amount": 1593858
+        },
+        {
+          "description": "Vitrified Floor Tiles 600x600",
+          "hsn": "69072100",
+          "qty": 226,
+          "unit": "BOX",
+          "rate": 612,
+          "gst_rate": 18,
+          "amount": 138312
+        },
+        {
+          "description": "Jaggery Powder 1kg",
+          "hsn": "17011310",
+          "qty": 1341,
+          "unit": "KGS",
+          "rate": 67,
+          "gst_rate": 5,
+          "amount": 89847
+        }
+      ],
+      "taxable_total": 1822017,
+      "cgst": 158141.48,
+      "sgst": 158141.48,
+      "igst": 0.0,
+      "round_off": 0.04,
+      "grand_total": 2138300.0,
+      "amount_in_words": "Rupees Twenty One Lakh Thirty Eight Thousand Three Hundred Only"
+    },
+    "ewaybill": {
+      "ewb_no": "265185971889",
+      "ewb_date": "22/10/2026",
+      "ewb_time": "12:59 PM",
+      "valid_until": "23/10/2026",
+      "distance_km": 195,
+      "from_gstin": "27LCACT5209E1Z7",
+      "to_gstin": "27BZFPA2110J2ZV",
+      "from_place": "Nashik, Maharashtra - 422001",
+      "to_place": "Pune, Maharashtra - 411001",
+      "doc_no": "INV-2627-01273",
+      "doc_date": "21/10/2026",
+      "hsn": "74081110",
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "taxable_value": 1822017,
+      "total_value": 2138300.0,
+      "vehicle_no": "MH37IT2596",
+      "transporter_name": "Navbharat Roadways"
+    },
+    "lr": {
+      "lr_no": "NAS/5376",
+      "lr_date": "22/10/2026",
+      "transporter_name": "Navbharat Roadways",
+      "consignor_name": "Trimurti Cement Agencies Private Limited",
+      "consignor_gstin": "27LCACT5209E1Z7",
+      "consignee_name": "Amrit Ceramics LLP",
+      "consignee_gstin": "27BZFPA2110J2ZV",
+      "from_city": "Nashik",
+      "to_city": "Pune",
+      "vehicle_no": "MH37IT2596",
+      "packages": 7,
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "weight_kg": 4659,
+      "invoice_no": "INV-2627-01273",
+      "invoice_date": "21/10/2026",
+      "ewb_no": "265185971889",
+      "freight": "Paid"
+    }
+  }
+}

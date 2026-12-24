@@ -1,0 +1,99 @@
+{
+  "case_id": "case_0015",
+  "fault": "invalid_gstin",
+  "difficulty": "hard",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "EWB_FROM_GSTIN_VALID",
+    "INV_SUPPLIER_GSTIN_VALID"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "1612",
+      "invoice_date": "26/10/2026",
+      "supplier_name": "Amrit Agro Private Limited",
+      "supplier_gstin": "09GKTFA3111D2Z6",
+      "supplier_address": "200, Bazaar Peth, Lucknow - 226001",
+      "supplier_state": "Uttar Pradesh",
+      "buyer_name": "Meenakshi Tyre House",
+      "buyer_gstin": "07JYGCM1252X3Z3",
+      "buyer_address": "125, Station Road, New Delhi - 110001",
+      "buyer_state": "Delhi",
+      "place_of_supply": "07",
+      "items": [
+        {
+          "description": "Basmati Rice 25kg Bag",
+          "hsn": "10063020",
+          "qty": 171,
+          "unit": "BAG",
+          "rate": 2565,
+          "gst_rate": 5,
+          "amount": 438615
+        },
+        {
+          "description": "LED Bulb 9W B22",
+          "hsn": "85395000",
+          "qty": 481,
+          "unit": "NOS",
+          "rate": 49,
+          "gst_rate": 18,
+          "amount": 23569
+        },
+        {
+          "description": "Two Wheeler Tyre 90/90-17",
+          "hsn": "40114010",
+          "qty": 191,
+          "unit": "NOS",
+          "rate": 1505,
+          "gst_rate": 18,
+          "amount": 287455
+        }
+      ],
+      "taxable_total": 749639,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 77915.07,
+      "round_off": -0.07,
+      "grand_total": 827554.0,
+      "amount_in_words": "Rupees Eight Lakh Twenty Seven Thousand Five Hundred Fifty Four Only"
+    },
+    "ewaybill": {
+      "ewb_no": "385295541025",
+      "ewb_date": "26/10/2026",
+      "ewb_time": "06:50 PM",
+      "valid_until": "05/11/2026",
+      "distance_km": 1961,
+      "from_gstin": "09GKTFA3111D2Z6",
+      "to_gstin": "07JYGCM1252X3Z3",
+      "from_place": "Lucknow, Uttar Pradesh - 226001",
+      "to_place": "New Delhi, Delhi - 110001",
+      "doc_no": "1612",
+      "doc_date": "26/10/2026",
+      "hsn": "10063020",
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "taxable_value": 749639,
+      "total_value": 827554.0,
+      "vehicle_no": "UP02ZW8455",
+      "transporter_name": "Sri Balaji Freight Carriers"
+    },
+    "lr": {
+      "lr_no": "45949",
+      "lr_date": "26/10/2026",
+      "transporter_name": "Sri Balaji Freight Carriers",
+      "consignor_name": "Amrit Agro Private Limited",
+      "consignor_gstin": "09GKTFA3111D2Z6",
+      "consignee_name": "Meenakshi Tyre House",
+      "consignee_gstin": "07JYGCM1252X3Z3",
+      "from_city": "Lucknow",
+      "to_city": "New Delhi",
+      "vehicle_no": "UP02ZW8455",
+      "packages": 51,
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "weight_kg": 8202,
+      "invoice_no": "1612",
+      "invoice_date": "26/10/2026",
+      "ewb_no": "385295541025",
+      "freight": "To Pay"
+    }
+  }
+}

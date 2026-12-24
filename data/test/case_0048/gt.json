@@ -1,0 +1,98 @@
+{
+  "case_id": "case_0048",
+  "fault": "vehicle_mismatch",
+  "difficulty": "hard",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_VEHICLE"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "OTL/26-27/0065",
+      "invoice_date": "21/10/2026",
+      "supplier_name": "Om Textiles LLP",
+      "supplier_gstin": "19HRTFO9893L2ZN",
+      "supplier_address": "98, Industrial Estate, Howrah - 711101",
+      "supplier_state": "West Bengal",
+      "buyer_name": "Lakshmi Electricals & Co.",
+      "buyer_gstin": "27GVLCL0810R2ZP",
+      "buyer_address": "2, GIDC Phase II, Nagpur - 440001",
+      "buyer_state": "Maharashtra",
+      "place_of_supply": "27",
+      "items": [
+        {
+          "description": "Two Wheeler Tyre 90/90-17",
+          "hsn": "40114010",
+          "qty": 488,
+          "unit": "NOS",
+          "rate": 1586.5,
+          "gst_rate": 18,
+          "amount": 774212.0
+        },
+        {
+          "description": "Portland Cement OPC 53",
+          "hsn": "25232930",
+          "qty": 252,
+          "unit": "BAG",
+          "rate": 358,
+          "gst_rate": 18,
+          "amount": 90216
+        },
+        {
+          "description": "Stainless Steel Utensil Set",
+          "hsn": "73239310",
+          "qty": 90,
+          "unit": "SET",
+          "rate": 668,
+          "gst_rate": 18,
+          "amount": 60120
+        }
+      ],
+      "taxable_total": 924548.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 166418.64,
+      "round_off": 0.36,
+      "grand_total": 1090967.0,
+      "amount_in_words": "Rupees Ten Lakh Ninety Thousand Nine Hundred Sixty Seven Only"
+    },
+    "ewaybill": {
+      "ewb_no": "126145823464",
+      "ewb_date": "22/10/2026",
+      "ewb_time": "06:17 AM",
+      "valid_until": "27/10/2026",
+      "distance_km": 998,
+      "from_gstin": "19HRTFO9893L2ZN",
+      "to_gstin": "27GVLCL0810R2ZP",
+      "from_place": "Howrah, West Bengal - 711101",
+      "to_place": "Nagpur, Maharashtra - 440001",
+      "doc_no": "OTL/26-27/0065",
+      "doc_date": "21/10/2026",
+      "hsn": "40114010",
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "taxable_value": 924548.0,
+      "total_value": 1090967.0,
+      "vehicle_no": "WB42VI3135",
+      "transporter_name": "Royal Star Roadlines"
+    },
+    "lr": {
+      "lr_no": "HOW/4524",
+      "lr_date": "22/10/2026",
+      "transporter_name": "Royal Star Roadlines",
+      "consignor_name": "Om Textiles LLP",
+      "consignor_gstin": "19HRTFO9893L2ZN",
+      "consignee_name": "Lakshmi Electricals & Co.",
+      "consignee_gstin": "27GVLCL0810R2ZP",
+      "from_city": "Howrah",
+      "to_city": "Nagpur",
+      "vehicle_no": "WB42VI7135",
+      "packages": 12,
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "weight_kg": 4943,
+      "invoice_no": "OTL/26-27/0065",
+      "invoice_date": "21/10/2026",
+      "ewb_no": "126145823464",
+      "freight": "To Be Billed"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "case_id": "case_0003",
+  "fault": "none",
+  "difficulty": "moderate",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "NF/26-27/4123",
+      "invoice_date": "04/10/2026",
+      "supplier_name": "Narmada Foods & Co.",
+      "supplier_gstin": "36EKEFN8326B2ZR",
+      "supplier_address": "45, Market Yard, Hyderabad - 500001",
+      "supplier_state": "Telangana",
+      "buyer_name": "Trimurti Steel Private Limited",
+      "buyer_gstin": "08BDLCT9601W3ZX",
+      "buyer_address": "165, Ring Road, Jodhpur - 342001",
+      "buyer_state": "Rajasthan",
+      "place_of_supply": "08",
+      "items": [
+        {
+          "description": "Stainless Steel Utensil Set",
+          "hsn": "73239310",
+          "qty": 64,
+          "unit": "SET",
+          "rate": 1093,
+          "gst_rate": 18,
+          "amount": 69952
+        },
+        {
+          "description": "TMT Steel Bar Fe-500 12mm",
+          "hsn": "72142090",
+          "qty": 799,
+          "unit": "KGS",
+          "rate": 59,
+          "gst_rate": 18,
+          "amount": 47141
+        }
+      ],
+      "taxable_total": 117093,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 21076.74,
+      "round_off": 0.26,
+      "grand_total": 138170.0,
+      "amount_in_words": "Rupees One Lakh Thirty Eight Thousand One Hundred Seventy Only"
+    },
+    "ewaybill": {
+      "ewb_no": "252866753478",
+      "ewb_date": "05/10/2026",
+      "ewb_time": "04:57 PM",
+      "valid_until": "12/10/2026",
+      "distance_km": 1262,
+      "from_gstin": "36EKEFN8326B2ZR",
+      "to_gstin": "08BDLCT9601W3ZX",
+      "from_place": "Hyderabad, Telangana - 500001",
+      "to_place": "Jodhpur, Rajasthan - 342001",
+      "doc_no": "NF/26-27/4123",
+      "doc_date": "04/10/2026",
+      "hsn": "73239310",
+      "goods_desc": "Stainless Steel Utensil Set",
+      "taxable_value": 117093,
+      "total_value": 138170.0,
+      "vehicle_no": "TG06GX4202",
+      "transporter_name": "Shivam Logistics"
+    },
+    "lr": {
+      "lr_no": "11330",
+      "lr_date": "05/10/2026",
+      "transporter_name": "Shivam Logistics",
+      "consignor_name": "Narmada Foods & Co.",
+      "consignor_gstin": "36EKEFN8326B2ZR",
+      "consignee_name": "Trimurti Steel Private Limited",
+      "consignee_gstin": "08BDLCT9601W3ZX",
+      "from_city": "Hyderabad",
+      "to_city": "Jodhpur",
+      "vehicle_no": "TG06GX4202",
+      "packages": 19,
+      "goods_desc": "Stainless Steel Utensil Set",
+      "weight_kg": 899,
+      "invoice_no": "NF/26-27/4123",
+      "invoice_date": "04/10/2026",
+      "ewb_no": "252866753478",
+      "freight": "To Be Billed"
+    }
+  }
+}

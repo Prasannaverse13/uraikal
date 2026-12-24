@@ -1,0 +1,89 @@
+{
+  "case_id": "case_0028",
+  "fault": "words_mismatch",
+  "difficulty": "clean",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "INV_WORDS"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "IEP/26-27/2368",
+      "invoice_date": "30/10/2026",
+      "supplier_name": "Indrayani Enterprises Private Limited",
+      "supplier_gstin": "03NKEFI6887V1ZE",
+      "supplier_address": "69, Market Yard, Ludhiana - 141001",
+      "supplier_state": "Punjab",
+      "buyer_name": "Indrayani Ceramics Pvt Ltd",
+      "buyer_gstin": "23XCVCI1162T2Z1",
+      "buyer_address": "119, Station Road, Indore - 452001",
+      "buyer_state": "Madhya Pradesh",
+      "place_of_supply": "23",
+      "items": [
+        {
+          "description": "LED Bulb 9W B22",
+          "hsn": "85395000",
+          "qty": 463,
+          "unit": "NOS",
+          "rate": 51,
+          "gst_rate": 18,
+          "amount": 23613
+        },
+        {
+          "description": "CTC Tea Packaged",
+          "hsn": "09024020",
+          "qty": 1508,
+          "unit": "KGS",
+          "rate": 291,
+          "gst_rate": 5,
+          "amount": 438828
+        }
+      ],
+      "taxable_total": 462441,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 26191.74,
+      "round_off": 0.26,
+      "grand_total": 488633.0,
+      "amount_in_words": "Rupees Five Lakh Eighty Eight Thousand Six Hundred Thirty Three Only"
+    },
+    "ewaybill": {
+      "ewb_no": "147700152237",
+      "ewb_date": "30/10/2026",
+      "ewb_time": "06:55 PM",
+      "valid_until": "07/11/2026",
+      "distance_km": 1509,
+      "from_gstin": "03NKEFI6887V1ZE",
+      "to_gstin": "23XCVCI1162T2Z1",
+      "from_place": "Ludhiana, Punjab - 141001",
+      "to_place": "Indore, Madhya Pradesh - 452001",
+      "doc_no": "IEP/26-27/2368",
+      "doc_date": "30/10/2026",
+      "hsn": "09024020",
+      "goods_desc": "CTC Tea Packaged",
+      "taxable_value": 462441,
+      "total_value": 488633.0,
+      "vehicle_no": "PB16DN7147",
+      "transporter_name": "Navbharat Roadways"
+    },
+    "lr": {
+      "lr_no": "LUD/5303",
+      "lr_date": "30/10/2026",
+      "transporter_name": "Navbharat Roadways",
+      "consignor_name": "Indrayani Enterprises Private Limited",
+      "consignor_gstin": "03NKEFI6887V1ZE",
+      "consignee_name": "Indrayani Ceramics Pvt Ltd",
+      "consignee_gstin": "23XCVCI1162T2Z1",
+      "from_city": "Ludhiana",
+      "to_city": "Indore",
+      "vehicle_no": "PB16DN7147",
+      "packages": 54,
+      "goods_desc": "CTC Tea Packaged",
+      "weight_kg": 5439,
+      "invoice_no": "IEP/26-27/2368",
+      "invoice_date": "30/10/2026",
+      "ewb_no": "147700152237",
+      "freight": "Paid"
+    }
+  }
+}

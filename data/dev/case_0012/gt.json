@@ -1,0 +1,98 @@
+{
+  "case_id": "case_0012",
+  "fault": "words_mismatch",
+  "difficulty": "moderate",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "INV_WORDS"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "2312",
+      "invoice_date": "28/11/2026",
+      "supplier_name": "Narmada Cement Agencies Pvt Ltd",
+      "supplier_gstin": "19IICCN0707G3ZZ",
+      "supplier_address": "141, Transport Nagar, Howrah - 711101",
+      "supplier_state": "West Bengal",
+      "buyer_name": "Sahyadri Cement Agencies LLP",
+      "buyer_gstin": "29NZRCS5941I1ZU",
+      "buyer_address": "117, Old Mandi, Bengaluru - 560001",
+      "buyer_state": "Karnataka",
+      "place_of_supply": "29",
+      "items": [
+        {
+          "description": "Two Wheeler Tyre 90/90-17",
+          "hsn": "40114010",
+          "qty": 377,
+          "unit": "NOS",
+          "rate": 1537,
+          "gst_rate": 18,
+          "amount": 579449
+        },
+        {
+          "description": "Portland Cement OPC 53",
+          "hsn": "25232930",
+          "qty": 236,
+          "unit": "BAG",
+          "rate": 370.5,
+          "gst_rate": 18,
+          "amount": 87438.0
+        },
+        {
+          "description": "Stainless Steel Utensil Set",
+          "hsn": "73239310",
+          "qty": 63,
+          "unit": "SET",
+          "rate": 1042,
+          "gst_rate": 18,
+          "amount": 65646
+        }
+      ],
+      "taxable_total": 732533.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 131855.94,
+      "round_off": 0.06,
+      "grand_total": 864389.0,
+      "amount_in_words": "Rupees Eight Lakh Sixty Three Thousand Three Hundred Eighty Nine Only"
+    },
+    "ewaybill": {
+      "ewb_no": "462039849633",
+      "ewb_date": "28/11/2026",
+      "ewb_time": "01:30 PM",
+      "valid_until": "08/12/2026",
+      "distance_km": 1808,
+      "from_gstin": "19IICCN0707G3ZZ",
+      "to_gstin": "29NZRCS5941I1ZU",
+      "from_place": "Howrah, West Bengal - 711101",
+      "to_place": "Bengaluru, Karnataka - 560001",
+      "doc_no": "2312",
+      "doc_date": "28/11/2026",
+      "hsn": "40114010",
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "taxable_value": 732533.0,
+      "total_value": 864389.0,
+      "vehicle_no": "WB06TZ1551",
+      "transporter_name": "Kesari Roadlines"
+    },
+    "lr": {
+      "lr_no": "HOW/6748",
+      "lr_date": "29/11/2026",
+      "transporter_name": "Kesari Roadlines",
+      "consignor_name": "Narmada Cement Agencies Pvt Ltd",
+      "consignor_gstin": "19IICCN0707G3ZZ",
+      "consignee_name": "Sahyadri Cement Agencies LLP",
+      "consignee_gstin": "29NZRCS5941I1ZU",
+      "from_city": "Howrah",
+      "to_city": "Bengaluru",
+      "vehicle_no": "WB06TZ1551",
+      "packages": 61,
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "weight_kg": 8757,
+      "invoice_no": "2312",
+      "invoice_date": "28/11/2026",
+      "ewb_no": "462039849633",
+      "freight": "Paid"
+    }
+  }
+}

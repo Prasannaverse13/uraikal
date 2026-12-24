@@ -1,0 +1,78 @@
+{
+  "case_id": "case_0040",
+  "fault": "none",
+  "difficulty": "hard",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "1537",
+      "invoice_date": "10/11/2026",
+      "supplier_name": "Sai Traders LLP",
+      "supplier_gstin": "33JJOFS5145K3Z0",
+      "supplier_address": "103, GIDC Phase II, Chennai - 600001",
+      "supplier_state": "Tamil Nadu",
+      "buyer_name": "Navkar Electricals Trading Company",
+      "buyer_gstin": "33GUKFN6933Q3Z8",
+      "buyer_address": "44, Industrial Estate, Coimbatore - 641001",
+      "buyer_state": "Tamil Nadu",
+      "place_of_supply": "33",
+      "items": [
+        {
+          "description": "LED Bulb 9W B22",
+          "hsn": "85395000",
+          "qty": 468,
+          "unit": "NOS",
+          "rate": 56.5,
+          "gst_rate": 18,
+          "amount": 26442.0
+        }
+      ],
+      "taxable_total": 26442.0,
+      "cgst": 2379.78,
+      "sgst": 2379.78,
+      "igst": 0.0,
+      "round_off": 0.44,
+      "grand_total": 31202.0,
+      "amount_in_words": "Rupees Thirty One Thousand Two Hundred Two Only"
+    },
+    "ewaybill": {
+      "ewb_no": "108726365960",
+      "ewb_date": "10/11/2026",
+      "ewb_time": "04:02 PM",
+      "valid_until": "11/11/2026",
+      "distance_km": 200,
+      "from_gstin": "33JJOFS5145K3Z0",
+      "to_gstin": "33GUKFN6933Q3Z8",
+      "from_place": "Chennai, Tamil Nadu - 600001",
+      "to_place": "Coimbatore, Tamil Nadu - 641001",
+      "doc_no": "1537",
+      "doc_date": "10/11/2026",
+      "hsn": "85395000",
+      "goods_desc": "LED Bulb 9W B22",
+      "taxable_value": 26442.0,
+      "total_value": 31202.0,
+      "vehicle_no": "TN38TK1104",
+      "transporter_name": "Kesari Logistics"
+    },
+    "lr": {
+      "lr_no": "CHE/1587",
+      "lr_date": "10/11/2026",
+      "transporter_name": "Kesari Logistics",
+      "consignor_name": "Sai Traders LLP",
+      "consignor_gstin": "33JJOFS5145K3Z0",
+      "consignee_name": "Navkar Electricals Trading Company",
+      "consignee_gstin": "33GUKFN6933Q3Z8",
+      "from_city": "Chennai",
+      "to_city": "Coimbatore",
+      "vehicle_no": "TN38TK1104",
+      "packages": 21,
+      "goods_desc": "LED Bulb 9W B22",
+      "weight_kg": 7867,
+      "invoice_no": "1537",
+      "invoice_date": "10/11/2026",
+      "ewb_no": "108726365960",
+      "freight": "To Pay"
+    }
+  }
+}

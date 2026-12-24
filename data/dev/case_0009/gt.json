@@ -1,0 +1,80 @@
+{
+  "case_id": "case_0009",
+  "fault": "value_mismatch",
+  "difficulty": "clean",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_VALUE"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "LSL/26-27/4770",
+      "invoice_date": "20/12/2026",
+      "supplier_name": "Lakshmi Steel LLP",
+      "supplier_gstin": "33ZZBFL0204V3Z4",
+      "supplier_address": "244, Station Road, Chennai - 600001",
+      "supplier_state": "Tamil Nadu",
+      "buyer_name": "Suryodaya Ceramics Private Limited",
+      "buyer_gstin": "03EWHFS5797I1ZD",
+      "buyer_address": "63, Ring Road, Ludhiana - 141001",
+      "buyer_state": "Punjab",
+      "place_of_supply": "03",
+      "items": [
+        {
+          "description": "Copper Winding Wire 1.2mm",
+          "hsn": "74081110",
+          "qty": 885,
+          "unit": "KGS",
+          "rate": 895.5,
+          "gst_rate": 18,
+          "amount": 792517.5
+        }
+      ],
+      "taxable_total": 792517.5,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 142653.15,
+      "round_off": 0.35,
+      "grand_total": 935171.0,
+      "amount_in_words": "Rupees Nine Lakh Thirty Five Thousand One Hundred Seventy One Only"
+    },
+    "ewaybill": {
+      "ewb_no": "136907093330",
+      "ewb_date": "20/12/2026",
+      "ewb_time": "11:45 AM",
+      "valid_until": "22/12/2026",
+      "distance_km": 290,
+      "from_gstin": "33ZZBFL0204V3Z4",
+      "to_gstin": "03EWHFS5797I1ZD",
+      "from_place": "Chennai, Tamil Nadu - 600001",
+      "to_place": "Ludhiana, Punjab - 141001",
+      "doc_no": "LSL/26-27/4770",
+      "doc_date": "20/12/2026",
+      "hsn": "74081110",
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "taxable_value": 792517.5,
+      "total_value": 652264.0,
+      "vehicle_no": "TN38FK1100",
+      "transporter_name": "Sri Balaji Logistics"
+    },
+    "lr": {
+      "lr_no": "CHE/6954",
+      "lr_date": "20/12/2026",
+      "transporter_name": "Sri Balaji Logistics",
+      "consignor_name": "Lakshmi Steel LLP",
+      "consignor_gstin": "33ZZBFL0204V3Z4",
+      "consignee_name": "Suryodaya Ceramics Private Limited",
+      "consignee_gstin": "03EWHFS5797I1ZD",
+      "from_city": "Chennai",
+      "to_city": "Ludhiana",
+      "vehicle_no": "TN38FK1100",
+      "packages": 68,
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "weight_kg": 7174,
+      "invoice_no": "LSL/26-27/4770",
+      "invoice_date": "20/12/2026",
+      "ewb_no": "136907093330",
+      "freight": "Paid"
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "case_id": "case_0023",
+  "fault": "expired_ewb",
+  "difficulty": "clean",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_IN_TRANSIT_VALIDITY"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "4852",
+      "invoice_date": "17/10/2026",
+      "supplier_name": "Shree Agro Private Limited",
+      "supplier_gstin": "23WHDCS6889M3ZL",
+      "supplier_address": "85, Transport Nagar, Indore - 452001",
+      "supplier_state": "Madhya Pradesh",
+      "buyer_name": "Deccan Agro",
+      "buyer_gstin": "27QUUFD3694W1ZD",
+      "buyer_address": "233, GIDC Phase II, Nashik - 422001",
+      "buyer_state": "Maharashtra",
+      "place_of_supply": "27",
+      "items": [
+        {
+          "description": "Portland Cement OPC 53",
+          "hsn": "25232930",
+          "qty": 26,
+          "unit": "BAG",
+          "rate": 391,
+          "gst_rate": 18,
+          "amount": 10166
+        },
+        {
+          "description": "LED Bulb 9W B22",
+          "hsn": "85395000",
+          "qty": 206,
+          "unit": "NOS",
+          "rate": 85,
+          "gst_rate": 18,
+          "amount": 17510
+        },
+        {
+          "description": "Copper Winding Wire 1.2mm",
+          "hsn": "74081110",
+          "qty": 666,
+          "unit": "KGS",
+          "rate": 818,
+          "gst_rate": 18,
+          "amount": 544788
+        }
+      ],
+      "taxable_total": 572464,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 103043.52,
+      "round_off": 0.48,
+      "grand_total": 675508.0,
+      "amount_in_words": "Rupees Six Lakh Seventy Five Thousand Five Hundred Eight Only"
+    },
+    "ewaybill": {
+      "ewb_no": "210720849515",
+      "ewb_date": "17/10/2026",
+      "ewb_time": "10:45 AM",
+      "valid_until": "24/10/2026",
+      "distance_km": 1307,
+      "from_gstin": "23WHDCS6889M3ZL",
+      "to_gstin": "27QUUFD3694W1ZD",
+      "from_place": "Indore, Madhya Pradesh - 452001",
+      "to_place": "Nashik, Maharashtra - 422001",
+      "doc_no": "4852",
+      "doc_date": "17/10/2026",
+      "hsn": "74081110",
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "taxable_value": 572464,
+      "total_value": 675508.0,
+      "vehicle_no": "MP48HE7413",
+      "transporter_name": "Ashirwad Transport Co."
+    },
+    "lr": {
+      "lr_no": "IND/9143",
+      "lr_date": "26/10/2026",
+      "transporter_name": "Ashirwad Transport Co.",
+      "consignor_name": "Shree Agro Private Limited",
+      "consignor_gstin": "23WHDCS6889M3ZL",
+      "consignee_name": "Deccan Agro",
+      "consignee_gstin": "27QUUFD3694W1ZD",
+      "from_city": "Indore",
+      "to_city": "Nashik",
+      "vehicle_no": "MP48HE7413",
+      "packages": 11,
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "weight_kg": 5985,
+      "invoice_no": "4852",
+      "invoice_date": "17/10/2026",
+      "ewb_no": "210720849515",
+      "freight": "To Pay"
+    }
+  }
+}

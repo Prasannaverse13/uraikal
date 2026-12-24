@@ -1,0 +1,87 @@
+{
+  "case_id": "case_0029",
+  "fault": "none",
+  "difficulty": "clean",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-00267",
+      "invoice_date": "15/11/2026",
+      "supplier_name": "Annapurna Electricals LLP",
+      "supplier_gstin": "09DDHCA2923U1ZR",
+      "supplier_address": "8, MIDC Area, Noida - 201301",
+      "supplier_state": "Uttar Pradesh",
+      "buyer_name": "Chandan Polymers Trading Company",
+      "buyer_gstin": "03XDJCC4110X2ZH",
+      "buyer_address": "222, Market Yard, Ludhiana - 141001",
+      "buyer_state": "Punjab",
+      "place_of_supply": "03",
+      "items": [
+        {
+          "description": "TMT Steel Bar Fe-500 12mm",
+          "hsn": "72142090",
+          "qty": 1948,
+          "unit": "KGS",
+          "rate": 53,
+          "gst_rate": 18,
+          "amount": 103244
+        },
+        {
+          "description": "Handloom Cotton Saree",
+          "hsn": "52084290",
+          "qty": 357,
+          "unit": "NOS",
+          "rate": 1144,
+          "gst_rate": 5,
+          "amount": 408408
+        }
+      ],
+      "taxable_total": 511652,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 39004.32,
+      "round_off": -0.32,
+      "grand_total": 550656.0,
+      "amount_in_words": "Rupees Five Lakh Fifty Thousand Six Hundred Fifty Six Only"
+    },
+    "ewaybill": {
+      "ewb_no": "420959702084",
+      "ewb_date": "16/11/2026",
+      "ewb_time": "07:48 PM",
+      "valid_until": "22/11/2026",
+      "distance_km": 1030,
+      "from_gstin": "09DDHCA2923U1ZR",
+      "to_gstin": "03XDJCC4110X2ZH",
+      "from_place": "Noida, Uttar Pradesh - 201301",
+      "to_place": "Ludhiana, Punjab - 141001",
+      "doc_no": "INV-2627-00267",
+      "doc_date": "15/11/2026",
+      "hsn": "52084290",
+      "goods_desc": "Handloom Cotton Saree",
+      "taxable_value": 511652,
+      "total_value": 550656.0,
+      "vehicle_no": "UP39PO2518",
+      "transporter_name": "Sangam Freight Carriers"
+    },
+    "lr": {
+      "lr_no": "15998",
+      "lr_date": "16/11/2026",
+      "transporter_name": "Sangam Freight Carriers",
+      "consignor_name": "Annapurna Electricals LLP",
+      "consignor_gstin": "09DDHCA2923U1ZR",
+      "consignee_name": "Chandan Polymers Trading Company",
+      "consignee_gstin": "03XDJCC4110X2ZH",
+      "from_city": "Noida",
+      "to_city": "Ludhiana",
+      "vehicle_no": "UP39PO2518",
+      "packages": 70,
+      "goods_desc": "Handloom Cotton Saree",
+      "weight_kg": 4326,
+      "invoice_no": "INV-2627-00267",
+      "invoice_date": "15/11/2026",
+      "ewb_no": "420959702084",
+      "freight": "Paid"
+    }
+  }
+}

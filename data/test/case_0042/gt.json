@@ -1,0 +1,96 @@
+{
+  "case_id": "case_0042",
+  "fault": "none",
+  "difficulty": "hard",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-03333",
+      "invoice_date": "20/11/2026",
+      "supplier_name": "Lakshmi Cement Agencies Trading Company",
+      "supplier_gstin": "23YDBCL8827J2ZH",
+      "supplier_address": "146, Station Road, Bhopal - 462001",
+      "supplier_state": "Madhya Pradesh",
+      "buyer_name": "Narmada Foods Pvt Ltd",
+      "buyer_gstin": "23RQHPN9244T2ZH",
+      "buyer_address": "184, Transport Nagar, Indore - 452001",
+      "buyer_state": "Madhya Pradesh",
+      "place_of_supply": "23",
+      "items": [
+        {
+          "description": "CTC Tea Packaged",
+          "hsn": "09024020",
+          "qty": 767,
+          "unit": "KGS",
+          "rate": 283.5,
+          "gst_rate": 5,
+          "amount": 217444.5
+        },
+        {
+          "description": "Two Wheeler Tyre 90/90-17",
+          "hsn": "40114010",
+          "qty": 202,
+          "unit": "NOS",
+          "rate": 1689.5,
+          "gst_rate": 18,
+          "amount": 341279.0
+        },
+        {
+          "description": "PVC Pipe 110mm 6kgf",
+          "hsn": "39172390",
+          "qty": 185,
+          "unit": "NOS",
+          "rate": 462,
+          "gst_rate": 18,
+          "amount": 85470
+        }
+      ],
+      "taxable_total": 644193.5,
+      "cgst": 43843.52,
+      "sgst": 43843.52,
+      "igst": 0.0,
+      "round_off": 0.46,
+      "grand_total": 731881.0,
+      "amount_in_words": "Rupees Seven Lakh Thirty One Thousand Eight Hundred Eighty One Only"
+    },
+    "ewaybill": {
+      "ewb_no": "176267446462",
+      "ewb_date": "21/11/2026",
+      "ewb_time": "10:37 PM",
+      "valid_until": "23/11/2026",
+      "distance_km": 399,
+      "from_gstin": "23YDBCL8827J2ZH",
+      "to_gstin": "23RQHPN9244T2ZH",
+      "from_place": "Bhopal, Madhya Pradesh - 462001",
+      "to_place": "Indore, Madhya Pradesh - 452001",
+      "doc_no": "INV-2627-03333",
+      "doc_date": "20/11/2026",
+      "hsn": "40114010",
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "taxable_value": 644193.5,
+      "total_value": 731881.0,
+      "vehicle_no": "MP03RP1384",
+      "transporter_name": "Royal Star Transport Co."
+    },
+    "lr": {
+      "lr_no": "BHO/8008",
+      "lr_date": "21/11/2026",
+      "transporter_name": "Royal Star Transport Co.",
+      "consignor_name": "Lakshmi Cement Agencies Trading Company",
+      "consignor_gstin": "23YDBCL8827J2ZH",
+      "consignee_name": "Narmada Foods Pvt Ltd",
+      "consignee_gstin": "23RQHPN9244T2ZH",
+      "from_city": "Bhopal",
+      "to_city": "Indore",
+      "vehicle_no": "MP03RP1384",
+      "packages": 30,
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "weight_kg": 7177,
+      "invoice_no": "INV-2627-03333",
+      "invoice_date": "20/11/2026",
+      "ewb_no": "176267446462",
+      "freight": "To Be Billed"
+    }
+  }
+}

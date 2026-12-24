@@ -1,0 +1,107 @@
+{
+  "case_id": "case_0044",
+  "fault": "date_mismatch",
+  "difficulty": "hard",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_INVOICE_DATE"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "815",
+      "invoice_date": "10/12/2026",
+      "supplier_name": "Shree Tyre House LLP",
+      "supplier_gstin": "36OURFS5397W2ZZ",
+      "supplier_address": "205, MIDC Area, Hyderabad - 500001",
+      "supplier_state": "Telangana",
+      "buyer_name": "Ganesh Enterprises & Co.",
+      "buyer_gstin": "33SWHCG9236I1ZO",
+      "buyer_address": "89, MG Road, Madurai - 625001",
+      "buyer_state": "Tamil Nadu",
+      "place_of_supply": "33",
+      "items": [
+        {
+          "description": "Jaggery Powder 1kg",
+          "hsn": "17011310",
+          "qty": 2446,
+          "unit": "KGS",
+          "rate": 66.5,
+          "gst_rate": 5,
+          "amount": 162659.0
+        },
+        {
+          "description": "PVC Pipe 110mm 6kgf",
+          "hsn": "39172390",
+          "qty": 303,
+          "unit": "NOS",
+          "rate": 503,
+          "gst_rate": 18,
+          "amount": 152409
+        },
+        {
+          "description": "Basmati Rice 25kg Bag",
+          "hsn": "10063020",
+          "qty": 183,
+          "unit": "BAG",
+          "rate": 1986,
+          "gst_rate": 5,
+          "amount": 363438
+        },
+        {
+          "description": "LED Bulb 9W B22",
+          "hsn": "85395000",
+          "qty": 184,
+          "unit": "NOS",
+          "rate": 50.5,
+          "gst_rate": 18,
+          "amount": 9292.0
+        }
+      ],
+      "taxable_total": 687798.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 55411.03,
+      "round_off": -0.03,
+      "grand_total": 743209.0,
+      "amount_in_words": "Rupees Seven Lakh Forty Three Thousand Two Hundred Nine Only"
+    },
+    "ewaybill": {
+      "ewb_no": "196846364960",
+      "ewb_date": "11/12/2026",
+      "ewb_time": "03:52 PM",
+      "valid_until": "18/12/2026",
+      "distance_km": 1266,
+      "from_gstin": "36OURFS5397W2ZZ",
+      "to_gstin": "33SWHCG9236I1ZO",
+      "from_place": "Hyderabad, Telangana - 500001",
+      "to_place": "Madurai, Tamil Nadu - 625001",
+      "doc_no": "815",
+      "doc_date": "27/11/2026",
+      "hsn": "10063020",
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "taxable_value": 687798.0,
+      "total_value": 743209.0,
+      "vehicle_no": "TG10BZ8106",
+      "transporter_name": "Mahalaxmi Roadlines"
+    },
+    "lr": {
+      "lr_no": "HYD/7456",
+      "lr_date": "11/12/2026",
+      "transporter_name": "Mahalaxmi Roadlines",
+      "consignor_name": "Shree Tyre House LLP",
+      "consignor_gstin": "36OURFS5397W2ZZ",
+      "consignee_name": "Ganesh Enterprises & Co.",
+      "consignee_gstin": "33SWHCG9236I1ZO",
+      "from_city": "Hyderabad",
+      "to_city": "Madurai",
+      "vehicle_no": "TG10BZ8106",
+      "packages": 29,
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "weight_kg": 3144,
+      "invoice_no": "815",
+      "invoice_date": "10/12/2026",
+      "ewb_no": "196846364960",
+      "freight": "To Be Billed"
+    }
+  }
+}

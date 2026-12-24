@@ -1,0 +1,87 @@
+{
+  "case_id": "case_0020",
+  "fault": "none",
+  "difficulty": "moderate",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "VLP/26-27/0098",
+      "invoice_date": "28/10/2026",
+      "supplier_name": "Vindhya Lubricants Pvt Ltd",
+      "supplier_gstin": "36AOGCV5375O2ZP",
+      "supplier_address": "56, Transport Nagar, Hyderabad - 500001",
+      "supplier_state": "Telangana",
+      "buyer_name": "Om Ceramics Private Limited",
+      "buyer_gstin": "36YKMCO6477F2ZO",
+      "buyer_address": "204, Industrial Estate, Hyderabad - 500001",
+      "buyer_state": "Telangana",
+      "place_of_supply": "36",
+      "items": [
+        {
+          "description": "Vitrified Floor Tiles 600x600",
+          "hsn": "69072100",
+          "qty": 276,
+          "unit": "BOX",
+          "rate": 775.5,
+          "gst_rate": 18,
+          "amount": 214038.0
+        },
+        {
+          "description": "Cotton Yarn 40s Combed",
+          "hsn": "52051210",
+          "qty": 1164,
+          "unit": "KGS",
+          "rate": 298,
+          "gst_rate": 5,
+          "amount": 346872
+        }
+      ],
+      "taxable_total": 560910.0,
+      "cgst": 27935.22,
+      "sgst": 27935.22,
+      "igst": 0.0,
+      "round_off": -0.44,
+      "grand_total": 616780.0,
+      "amount_in_words": "Rupees Six Lakh Sixteen Thousand Seven Hundred Eighty Only"
+    },
+    "ewaybill": {
+      "ewb_no": "493199607941",
+      "ewb_date": "28/10/2026",
+      "ewb_time": "09:33 AM",
+      "valid_until": "30/10/2026",
+      "distance_km": 346,
+      "from_gstin": "36AOGCV5375O2ZP",
+      "to_gstin": "36YKMCO6477F2ZO",
+      "from_place": "Hyderabad, Telangana - 500001",
+      "to_place": "Hyderabad, Telangana - 500001",
+      "doc_no": "VLP/26-27/0098",
+      "doc_date": "28/10/2026",
+      "hsn": "52051210",
+      "goods_desc": "Cotton Yarn 40s Combed",
+      "taxable_value": 560910.0,
+      "total_value": 616780.0,
+      "vehicle_no": "TG21NE6627",
+      "transporter_name": "Sangam Freight Carriers"
+    },
+    "lr": {
+      "lr_no": "53714",
+      "lr_date": "28/10/2026",
+      "transporter_name": "Sangam Freight Carriers",
+      "consignor_name": "Vindhya Lubricants Pvt Ltd",
+      "consignor_gstin": "36AOGCV5375O2ZP",
+      "consignee_name": "Om Ceramics Private Limited",
+      "consignee_gstin": "36YKMCO6477F2ZO",
+      "from_city": "Hyderabad",
+      "to_city": "Hyderabad",
+      "vehicle_no": "TG21NE6627",
+      "packages": 18,
+      "goods_desc": "Cotton Yarn 40s Combed",
+      "weight_kg": 6744,
+      "invoice_no": "VLP/26-27/0098",
+      "invoice_date": "28/10/2026",
+      "ewb_no": "493199607941",
+      "freight": "To Pay"
+    }
+  }
+}

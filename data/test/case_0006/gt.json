@@ -1,0 +1,78 @@
+{
+  "case_id": "case_0006",
+  "fault": "none",
+  "difficulty": "moderate",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "1268",
+      "invoice_date": "20/10/2026",
+      "supplier_name": "Indrayani Tyre House",
+      "supplier_gstin": "29XNMCI2481Q1ZA",
+      "supplier_address": "60, Market Yard, Bengaluru - 560001",
+      "supplier_state": "Karnataka",
+      "buyer_name": "Annapurna Polymers & Co.",
+      "buyer_gstin": "29AVTPA2848A3ZJ",
+      "buyer_address": "192, Industrial Estate, Mysuru - 570001",
+      "buyer_state": "Karnataka",
+      "place_of_supply": "29",
+      "items": [
+        {
+          "description": "Two Wheeler Tyre 90/90-17",
+          "hsn": "40114010",
+          "qty": 160,
+          "unit": "NOS",
+          "rate": 1469,
+          "gst_rate": 18,
+          "amount": 235040
+        }
+      ],
+      "taxable_total": 235040,
+      "cgst": 21153.6,
+      "sgst": 21153.6,
+      "igst": 0.0,
+      "round_off": -0.2,
+      "grand_total": 277347.0,
+      "amount_in_words": "Rupees Two Lakh Seventy Seven Thousand Three Hundred Forty Seven Only"
+    },
+    "ewaybill": {
+      "ewb_no": "270950601889",
+      "ewb_date": "20/10/2026",
+      "ewb_time": "06:55 AM",
+      "valid_until": "22/10/2026",
+      "distance_km": 297,
+      "from_gstin": "29XNMCI2481Q1ZA",
+      "to_gstin": "29AVTPA2848A3ZJ",
+      "from_place": "Bengaluru, Karnataka - 560001",
+      "to_place": "Mysuru, Karnataka - 570001",
+      "doc_no": "1268",
+      "doc_date": "20/10/2026",
+      "hsn": "40114010",
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "taxable_value": 235040,
+      "total_value": 277347.0,
+      "vehicle_no": "KA29AJ3001",
+      "transporter_name": "Ashirwad Logistics"
+    },
+    "lr": {
+      "lr_no": "16791",
+      "lr_date": "20/10/2026",
+      "transporter_name": "Ashirwad Logistics",
+      "consignor_name": "Indrayani Tyre House",
+      "consignor_gstin": "29XNMCI2481Q1ZA",
+      "consignee_name": "Annapurna Polymers & Co.",
+      "consignee_gstin": "29AVTPA2848A3ZJ",
+      "from_city": "Bengaluru",
+      "to_city": "Mysuru",
+      "vehicle_no": "KA29AJ3001",
+      "packages": 18,
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "weight_kg": 6693,
+      "invoice_no": "1268",
+      "invoice_date": "20/10/2026",
+      "ewb_no": "270950601889",
+      "freight": "To Be Billed"
+    }
+  }
+}

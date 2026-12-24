@@ -1,0 +1,98 @@
+{
+  "case_id": "case_0019",
+  "fault": "date_mismatch",
+  "difficulty": "moderate",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_INVOICE_DATE"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "2674",
+      "invoice_date": "14/12/2026",
+      "supplier_name": "Ganga Polymers",
+      "supplier_gstin": "23XVNFG5468P3ZS",
+      "supplier_address": "21, Bazaar Peth, Indore - 452001",
+      "supplier_state": "Madhya Pradesh",
+      "buyer_name": "Indrayani Traders Trading Company",
+      "buyer_gstin": "23FKMPI3127I1Z6",
+      "buyer_address": "167, Transport Nagar, Indore - 452001",
+      "buyer_state": "Madhya Pradesh",
+      "place_of_supply": "23",
+      "items": [
+        {
+          "description": "Engine Oil 15W-40 5L",
+          "hsn": "27101980",
+          "qty": 144,
+          "unit": "NOS",
+          "rate": 1510.5,
+          "gst_rate": 18,
+          "amount": 217512.0
+        },
+        {
+          "description": "Jaggery Powder 1kg",
+          "hsn": "17011310",
+          "qty": 1479,
+          "unit": "KGS",
+          "rate": 60.5,
+          "gst_rate": 5,
+          "amount": 89479.5
+        },
+        {
+          "description": "LED Bulb 9W B22",
+          "hsn": "85395000",
+          "qty": 449,
+          "unit": "NOS",
+          "rate": 82,
+          "gst_rate": 18,
+          "amount": 36818
+        }
+      ],
+      "taxable_total": 343809.5,
+      "cgst": 25126.69,
+      "sgst": 25126.69,
+      "igst": 0.0,
+      "round_off": 0.12,
+      "grand_total": 394063.0,
+      "amount_in_words": "Rupees Three Lakh Ninety Four Thousand Sixty Three Only"
+    },
+    "ewaybill": {
+      "ewb_no": "402619649860",
+      "ewb_date": "14/12/2026",
+      "ewb_time": "02:02 PM",
+      "valid_until": "15/12/2026",
+      "distance_km": 72,
+      "from_gstin": "23XVNFG5468P3ZS",
+      "to_gstin": "23FKMPI3127I1Z6",
+      "from_place": "Indore, Madhya Pradesh - 452001",
+      "to_place": "Indore, Madhya Pradesh - 452001",
+      "doc_no": "2674",
+      "doc_date": "10/12/2026",
+      "hsn": "27101980",
+      "goods_desc": "Engine Oil 15W-40 5L",
+      "taxable_value": 343809.5,
+      "total_value": 394063.0,
+      "vehicle_no": "MP50ED7167",
+      "transporter_name": "Pavan Putra Roadlines"
+    },
+    "lr": {
+      "lr_no": "IND/7233",
+      "lr_date": "14/12/2026",
+      "transporter_name": "Pavan Putra Roadlines",
+      "consignor_name": "Ganga Polymers",
+      "consignor_gstin": "23XVNFG5468P3ZS",
+      "consignee_name": "Indrayani Traders Trading Company",
+      "consignee_gstin": "23FKMPI3127I1Z6",
+      "from_city": "Indore",
+      "to_city": "Indore",
+      "vehicle_no": "MP50ED7167",
+      "packages": 37,
+      "goods_desc": "Engine Oil 15W-40 5L",
+      "weight_kg": 5303,
+      "invoice_no": "2674",
+      "invoice_date": "14/12/2026",
+      "ewb_no": "402619649860",
+      "freight": "To Pay"
+    }
+  }
+}

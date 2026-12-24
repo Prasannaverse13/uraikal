@@ -1,0 +1,78 @@
+{
+  "case_id": "case_0038",
+  "fault": "none",
+  "difficulty": "moderate",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "1684",
+      "invoice_date": "21/11/2026",
+      "supplier_name": "Ganga Tyre House & Co.",
+      "supplier_gstin": "36GRVFG5668O2Z3",
+      "supplier_address": "151, Bazaar Peth, Warangal - 506002",
+      "supplier_state": "Telangana",
+      "buyer_name": "Narmada Agro LLP",
+      "buyer_gstin": "36VEBPN5525D1Z7",
+      "buyer_address": "92, MIDC Area, Warangal - 506002",
+      "buyer_state": "Telangana",
+      "place_of_supply": "36",
+      "items": [
+        {
+          "description": "Basmati Rice 25kg Bag",
+          "hsn": "10063020",
+          "qty": 88,
+          "unit": "BAG",
+          "rate": 2081,
+          "gst_rate": 5,
+          "amount": 183128
+        }
+      ],
+      "taxable_total": 183128,
+      "cgst": 4578.2,
+      "sgst": 4578.2,
+      "igst": 0.0,
+      "round_off": -0.4,
+      "grand_total": 192284.0,
+      "amount_in_words": "Rupees One Lakh Ninety Two Thousand Two Hundred Eighty Four Only"
+    },
+    "ewaybill": {
+      "ewb_no": "375009147043",
+      "ewb_date": "22/11/2026",
+      "ewb_time": "05:16 AM",
+      "valid_until": "25/11/2026",
+      "distance_km": 435,
+      "from_gstin": "36GRVFG5668O2Z3",
+      "to_gstin": "36VEBPN5525D1Z7",
+      "from_place": "Warangal, Telangana - 506002",
+      "to_place": "Warangal, Telangana - 506002",
+      "doc_no": "1684",
+      "doc_date": "21/11/2026",
+      "hsn": "10063020",
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "taxable_value": 183128,
+      "total_value": 192284.0,
+      "vehicle_no": "TG42KJ6147",
+      "transporter_name": "Jai Hind Roadways"
+    },
+    "lr": {
+      "lr_no": "WAR/8267",
+      "lr_date": "22/11/2026",
+      "transporter_name": "Jai Hind Roadways",
+      "consignor_name": "Ganga Tyre House & Co.",
+      "consignor_gstin": "36GRVFG5668O2Z3",
+      "consignee_name": "Narmada Agro LLP",
+      "consignee_gstin": "36VEBPN5525D1Z7",
+      "from_city": "Warangal",
+      "to_city": "Warangal",
+      "vehicle_no": "TG42KJ6147",
+      "packages": 60,
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "weight_kg": 4771,
+      "invoice_no": "1684",
+      "invoice_date": "21/11/2026",
+      "ewb_no": "375009147043",
+      "freight": "To Pay"
+    }
+  }
+}

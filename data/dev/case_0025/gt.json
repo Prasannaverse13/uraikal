@@ -1,0 +1,96 @@
+{
+  "case_id": "case_0025",
+  "fault": "none",
+  "difficulty": "hard",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "4777",
+      "invoice_date": "04/10/2026",
+      "supplier_name": "Shree Foods Private Limited",
+      "supplier_gstin": "29IANFS9266I3Z0",
+      "supplier_address": "137, MIDC Area, Hubballi - 580020",
+      "supplier_state": "Karnataka",
+      "buyer_name": "Meenakshi Electricals",
+      "buyer_gstin": "27IEOCM3395X1ZL",
+      "buyer_address": "47, MIDC Area, Pune - 411001",
+      "buyer_state": "Maharashtra",
+      "place_of_supply": "27",
+      "items": [
+        {
+          "description": "Vitrified Floor Tiles 600x600",
+          "hsn": "69072100",
+          "qty": 205,
+          "unit": "BOX",
+          "rate": 521,
+          "gst_rate": 18,
+          "amount": 106805
+        },
+        {
+          "description": "CTC Tea Packaged",
+          "hsn": "09024020",
+          "qty": 1816,
+          "unit": "KGS",
+          "rate": 349,
+          "gst_rate": 5,
+          "amount": 633784
+        },
+        {
+          "description": "Portland Cement OPC 53",
+          "hsn": "25232930",
+          "qty": 279,
+          "unit": "BAG",
+          "rate": 343,
+          "gst_rate": 18,
+          "amount": 95697
+        }
+      ],
+      "taxable_total": 836286,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 68139.56,
+      "round_off": 0.44,
+      "grand_total": 904426.0,
+      "amount_in_words": "Rupees Nine Lakh Four Thousand Four Hundred Twenty Six Only"
+    },
+    "ewaybill": {
+      "ewb_no": "162772286286",
+      "ewb_date": "05/10/2026",
+      "ewb_time": "04:08 AM",
+      "valid_until": "15/10/2026",
+      "distance_km": 1972,
+      "from_gstin": "29IANFS9266I3Z0",
+      "to_gstin": "27IEOCM3395X1ZL",
+      "from_place": "Hubballi, Karnataka - 580020",
+      "to_place": "Pune, Maharashtra - 411001",
+      "doc_no": "4777",
+      "doc_date": "04/10/2026",
+      "hsn": "09024020",
+      "goods_desc": "CTC Tea Packaged",
+      "taxable_value": 836286,
+      "total_value": 904426.0,
+      "vehicle_no": "KA06HD8532",
+      "transporter_name": "Jai Hind Transport Co."
+    },
+    "lr": {
+      "lr_no": "48703",
+      "lr_date": "06/10/2026",
+      "transporter_name": "Jai Hind Transport Co.",
+      "consignor_name": "Shree Foods Private Limited",
+      "consignor_gstin": "29IANFS9266I3Z0",
+      "consignee_name": "Meenakshi Electricals",
+      "consignee_gstin": "27IEOCM3395X1ZL",
+      "from_city": "Hubballi",
+      "to_city": "Pune",
+      "vehicle_no": "KA06HD8532",
+      "packages": 70,
+      "goods_desc": "CTC Tea Packaged",
+      "weight_kg": 1911,
+      "invoice_no": "4777",
+      "invoice_date": "04/10/2026",
+      "ewb_no": "162772286286",
+      "freight": "Paid"
+    }
+  }
+}

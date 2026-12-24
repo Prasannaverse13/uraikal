@@ -1,0 +1,96 @@
+{
+  "case_id": "case_0018",
+  "fault": "none",
+  "difficulty": "moderate",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "MPP/26-27/4290",
+      "invoice_date": "12/10/2026",
+      "supplier_name": "Meenakshi Polymers Pvt Ltd",
+      "supplier_gstin": "29LRLCM2045U3Z9",
+      "supplier_address": "93, MG Road, Bengaluru - 560001",
+      "supplier_state": "Karnataka",
+      "buyer_name": "Indrayani Traders LLP",
+      "buyer_gstin": "03OSSCI7083A3Z4",
+      "buyer_address": "237, MG Road, Amritsar - 143001",
+      "buyer_state": "Punjab",
+      "place_of_supply": "03",
+      "items": [
+        {
+          "description": "Stainless Steel Utensil Set",
+          "hsn": "73239310",
+          "qty": 55,
+          "unit": "SET",
+          "rate": 753,
+          "gst_rate": 18,
+          "amount": 41415
+        },
+        {
+          "description": "LED Bulb 9W B22",
+          "hsn": "85395000",
+          "qty": 416,
+          "unit": "NOS",
+          "rate": 51,
+          "gst_rate": 18,
+          "amount": 21216
+        },
+        {
+          "description": "Two Wheeler Tyre 90/90-17",
+          "hsn": "40114010",
+          "qty": 197,
+          "unit": "NOS",
+          "rate": 1852.5,
+          "gst_rate": 18,
+          "amount": 364942.5
+        }
+      ],
+      "taxable_total": 427573.5,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 76963.23,
+      "round_off": 0.27,
+      "grand_total": 504537.0,
+      "amount_in_words": "Rupees Five Lakh Four Thousand Five Hundred Thirty Seven Only"
+    },
+    "ewaybill": {
+      "ewb_no": "416354582788",
+      "ewb_date": "12/10/2026",
+      "ewb_time": "04:32 AM",
+      "valid_until": "15/10/2026",
+      "distance_km": 573,
+      "from_gstin": "29LRLCM2045U3Z9",
+      "to_gstin": "03OSSCI7083A3Z4",
+      "from_place": "Bengaluru, Karnataka - 560001",
+      "to_place": "Amritsar, Punjab - 143001",
+      "doc_no": "MPP/26-27/4290",
+      "doc_date": "12/10/2026",
+      "hsn": "40114010",
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "taxable_value": 427573.5,
+      "total_value": 504537.0,
+      "vehicle_no": "22BH7193RZ",
+      "transporter_name": "Ashirwad Freight Carriers"
+    },
+    "lr": {
+      "lr_no": "25031",
+      "lr_date": "12/10/2026",
+      "transporter_name": "Ashirwad Freight Carriers",
+      "consignor_name": "Meenakshi Polymers Pvt Ltd",
+      "consignor_gstin": "29LRLCM2045U3Z9",
+      "consignee_name": "Indrayani Traders LLP",
+      "consignee_gstin": "03OSSCI7083A3Z4",
+      "from_city": "Bengaluru",
+      "to_city": "Amritsar",
+      "vehicle_no": "22BH7193RZ",
+      "packages": 77,
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "weight_kg": 8631,
+      "invoice_no": "MPP/26-27/4290",
+      "invoice_date": "12/10/2026",
+      "ewb_no": "416354582788",
+      "freight": "To Be Billed"
+    }
+  }
+}

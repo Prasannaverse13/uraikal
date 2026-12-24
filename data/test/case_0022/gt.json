@@ -1,0 +1,87 @@
+{
+  "case_id": "case_0022",
+  "fault": "none",
+  "difficulty": "moderate",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "2547",
+      "invoice_date": "15/10/2026",
+      "supplier_name": "Tapti Tyre House Private Limited",
+      "supplier_gstin": "32WCDFT1363V2ZX",
+      "supplier_address": "171, Transport Nagar, Kochi - 682001",
+      "supplier_state": "Kerala",
+      "buyer_name": "Vaigai Enterprises & Co.",
+      "buyer_gstin": "32QWSFV6559F2ZY",
+      "buyer_address": "49, MG Road, Kochi - 682001",
+      "buyer_state": "Kerala",
+      "place_of_supply": "32",
+      "items": [
+        {
+          "description": "Vitrified Floor Tiles 600x600",
+          "hsn": "69072100",
+          "qty": 201,
+          "unit": "BOX",
+          "rate": 543,
+          "gst_rate": 18,
+          "amount": 109143
+        },
+        {
+          "description": "Engine Oil 15W-40 5L",
+          "hsn": "27101980",
+          "qty": 358,
+          "unit": "NOS",
+          "rate": 1218.5,
+          "gst_rate": 18,
+          "amount": 436223.0
+        }
+      ],
+      "taxable_total": 545366.0,
+      "cgst": 49082.94,
+      "sgst": 49082.94,
+      "igst": 0.0,
+      "round_off": 0.12,
+      "grand_total": 643532.0,
+      "amount_in_words": "Rupees Six Lakh Forty Three Thousand Five Hundred Thirty Two Only"
+    },
+    "ewaybill": {
+      "ewb_no": "227514039612",
+      "ewb_date": "16/10/2026",
+      "ewb_time": "09:22 AM",
+      "valid_until": "18/10/2026",
+      "distance_km": 283,
+      "from_gstin": "32WCDFT1363V2ZX",
+      "to_gstin": "32QWSFV6559F2ZY",
+      "from_place": "Kochi, Kerala - 682001",
+      "to_place": "Kochi, Kerala - 682001",
+      "doc_no": "2547",
+      "doc_date": "15/10/2026",
+      "hsn": "27101980",
+      "goods_desc": "Engine Oil 15W-40 5L",
+      "taxable_value": 545366.0,
+      "total_value": 643532.0,
+      "vehicle_no": "KL09TN6571",
+      "transporter_name": "Jai Hind Transport Co."
+    },
+    "lr": {
+      "lr_no": "KOC/9667",
+      "lr_date": "16/10/2026",
+      "transporter_name": "Jai Hind Transport Co.",
+      "consignor_name": "Tapti Tyre House Private Limited",
+      "consignor_gstin": "32WCDFT1363V2ZX",
+      "consignee_name": "Vaigai Enterprises & Co.",
+      "consignee_gstin": "32QWSFV6559F2ZY",
+      "from_city": "Kochi",
+      "to_city": "Kochi",
+      "vehicle_no": "KL09TN6571",
+      "packages": 52,
+      "goods_desc": "Engine Oil 15W-40 5L",
+      "weight_kg": 5665,
+      "invoice_no": "2547",
+      "invoice_date": "15/10/2026",
+      "ewb_no": "227514039612",
+      "freight": "Paid"
+    }
+  }
+}

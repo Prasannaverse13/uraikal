@@ -1,0 +1,107 @@
+{
+  "case_id": "case_0024",
+  "fault": "hsn_mismatch",
+  "difficulty": "hard",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_HSN"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-02876",
+      "invoice_date": "27/11/2026",
+      "supplier_name": "Gomti Traders & Co.",
+      "supplier_gstin": "23SVVFG7444U2ZK",
+      "supplier_address": "98, Industrial Estate, Indore - 452001",
+      "supplier_state": "Madhya Pradesh",
+      "buyer_name": "Himgiri Traders Private Limited",
+      "buyer_gstin": "23MDHFH1127J3Z5",
+      "buyer_address": "236, MIDC Area, Indore - 452001",
+      "buyer_state": "Madhya Pradesh",
+      "place_of_supply": "23",
+      "items": [
+        {
+          "description": "Engine Oil 15W-40 5L",
+          "hsn": "27101980",
+          "qty": 312,
+          "unit": "NOS",
+          "rate": 1359.5,
+          "gst_rate": 18,
+          "amount": 424164.0
+        },
+        {
+          "description": "Vitrified Floor Tiles 600x600",
+          "hsn": "69072100",
+          "qty": 238,
+          "unit": "BOX",
+          "rate": 688,
+          "gst_rate": 18,
+          "amount": 163744
+        },
+        {
+          "description": "Basmati Rice 25kg Bag",
+          "hsn": "10063020",
+          "qty": 217,
+          "unit": "BAG",
+          "rate": 2122,
+          "gst_rate": 5,
+          "amount": 460474
+        },
+        {
+          "description": "Stainless Steel Utensil Set",
+          "hsn": "73239310",
+          "qty": 67,
+          "unit": "SET",
+          "rate": 688,
+          "gst_rate": 18,
+          "amount": 46096
+        }
+      ],
+      "taxable_total": 1094478.0,
+      "cgst": 68572.21,
+      "sgst": 68572.21,
+      "igst": 0.0,
+      "round_off": -0.42,
+      "grand_total": 1231622.0,
+      "amount_in_words": "Rupees Twelve Lakh Thirty One Thousand Six Hundred Twenty Two Only"
+    },
+    "ewaybill": {
+      "ewb_no": "202054133747",
+      "ewb_date": "28/11/2026",
+      "ewb_time": "12:19 PM",
+      "valid_until": "30/11/2026",
+      "distance_km": 291,
+      "from_gstin": "23SVVFG7444U2ZK",
+      "to_gstin": "23MDHFH1127J3Z5",
+      "from_place": "Indore, Madhya Pradesh - 452001",
+      "to_place": "Indore, Madhya Pradesh - 452001",
+      "doc_no": "INV-2627-02876",
+      "doc_date": "27/11/2026",
+      "hsn": "40114010",
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "taxable_value": 1094478.0,
+      "total_value": 1231622.0,
+      "vehicle_no": "MP27RC1697",
+      "transporter_name": "Navbharat Roadways"
+    },
+    "lr": {
+      "lr_no": "9676",
+      "lr_date": "29/11/2026",
+      "transporter_name": "Navbharat Roadways",
+      "consignor_name": "Gomti Traders & Co.",
+      "consignor_gstin": "23SVVFG7444U2ZK",
+      "consignee_name": "Himgiri Traders Private Limited",
+      "consignee_gstin": "23MDHFH1127J3Z5",
+      "from_city": "Indore",
+      "to_city": "Indore",
+      "vehicle_no": "MP27RC1697",
+      "packages": 16,
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "weight_kg": 1496,
+      "invoice_no": "INV-2627-02876",
+      "invoice_date": "27/11/2026",
+      "ewb_no": "202054133747",
+      "freight": "To Pay"
+    }
+  }
+}

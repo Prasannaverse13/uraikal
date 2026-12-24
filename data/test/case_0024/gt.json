@@ -1,0 +1,96 @@
+{
+  "case_id": "case_0024",
+  "fault": "none",
+  "difficulty": "clean",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "AE/26-27/1196",
+      "invoice_date": "01/10/2026",
+      "supplier_name": "Amrit Enterprises & Co.",
+      "supplier_gstin": "29GAUFA5215I3ZW",
+      "supplier_address": "37, MG Road, Bengaluru - 560001",
+      "supplier_state": "Karnataka",
+      "buyer_name": "Chandan Ceramics Private Limited",
+      "buyer_gstin": "29DAECC3499Z3Z3",
+      "buyer_address": "110, Market Yard, Mysuru - 570001",
+      "buyer_state": "Karnataka",
+      "place_of_supply": "29",
+      "items": [
+        {
+          "description": "Copper Winding Wire 1.2mm",
+          "hsn": "74081110",
+          "qty": 1518,
+          "unit": "KGS",
+          "rate": 894,
+          "gst_rate": 18,
+          "amount": 1357092
+        },
+        {
+          "description": "Two Wheeler Tyre 90/90-17",
+          "hsn": "40114010",
+          "qty": 33,
+          "unit": "NOS",
+          "rate": 1696.5,
+          "gst_rate": 18,
+          "amount": 55984.5
+        },
+        {
+          "description": "Engine Oil 15W-40 5L",
+          "hsn": "27101980",
+          "qty": 262,
+          "unit": "NOS",
+          "rate": 1297,
+          "gst_rate": 18,
+          "amount": 339814
+        }
+      ],
+      "taxable_total": 1752890.5,
+      "cgst": 157760.14,
+      "sgst": 157760.14,
+      "igst": 0.0,
+      "round_off": 0.22,
+      "grand_total": 2068411.0,
+      "amount_in_words": "Rupees Twenty Lakh Sixty Eight Thousand Four Hundred Eleven Only"
+    },
+    "ewaybill": {
+      "ewb_no": "460141033352",
+      "ewb_date": "01/10/2026",
+      "ewb_time": "01:27 AM",
+      "valid_until": "02/10/2026",
+      "distance_km": 166,
+      "from_gstin": "29GAUFA5215I3ZW",
+      "to_gstin": "29DAECC3499Z3Z3",
+      "from_place": "Bengaluru, Karnataka - 560001",
+      "to_place": "Mysuru, Karnataka - 570001",
+      "doc_no": "AE/26-27/1196",
+      "doc_date": "01/10/2026",
+      "hsn": "74081110",
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "taxable_value": 1752890.5,
+      "total_value": 2068411.0,
+      "vehicle_no": "KA17IP2179",
+      "transporter_name": "Navbharat Logistics"
+    },
+    "lr": {
+      "lr_no": "BEN/1340",
+      "lr_date": "02/10/2026",
+      "transporter_name": "Navbharat Logistics",
+      "consignor_name": "Amrit Enterprises & Co.",
+      "consignor_gstin": "29GAUFA5215I3ZW",
+      "consignee_name": "Chandan Ceramics Private Limited",
+      "consignee_gstin": "29DAECC3499Z3Z3",
+      "from_city": "Bengaluru",
+      "to_city": "Mysuru",
+      "vehicle_no": "KA17IP2179",
+      "packages": 61,
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "weight_kg": 3260,
+      "invoice_no": "AE/26-27/1196",
+      "invoice_date": "01/10/2026",
+      "ewb_no": "460141033352",
+      "freight": "To Be Billed"
+    }
+  }
+}

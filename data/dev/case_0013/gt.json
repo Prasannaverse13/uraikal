@@ -1,0 +1,107 @@
+{
+  "case_id": "case_0013",
+  "fault": "value_mismatch",
+  "difficulty": "clean",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_VALUE"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "GLT/26-27/0413",
+      "invoice_date": "26/10/2026",
+      "supplier_name": "Ganesh Lubricants Trading Company",
+      "supplier_gstin": "36PHVCG4831Z1ZD",
+      "supplier_address": "39, Industrial Estate, Hyderabad - 500001",
+      "supplier_state": "Telangana",
+      "buyer_name": "Navkar Agro Pvt Ltd",
+      "buyer_gstin": "29FEYPN3389Q1ZU",
+      "buyer_address": "111, Transport Nagar, Bengaluru - 560001",
+      "buyer_state": "Karnataka",
+      "place_of_supply": "29",
+      "items": [
+        {
+          "description": "Basmati Rice 25kg Bag",
+          "hsn": "10063020",
+          "qty": 371,
+          "unit": "BAG",
+          "rate": 2234,
+          "gst_rate": 5,
+          "amount": 828814
+        },
+        {
+          "description": "Engine Oil 15W-40 5L",
+          "hsn": "27101980",
+          "qty": 454,
+          "unit": "NOS",
+          "rate": 1129.5,
+          "gst_rate": 18,
+          "amount": 512793.0
+        },
+        {
+          "description": "PVC Pipe 110mm 6kgf",
+          "hsn": "39172390",
+          "qty": 78,
+          "unit": "NOS",
+          "rate": 390,
+          "gst_rate": 18,
+          "amount": 30420
+        },
+        {
+          "description": "CTC Tea Packaged",
+          "hsn": "09024020",
+          "qty": 1928,
+          "unit": "KGS",
+          "rate": 297,
+          "gst_rate": 5,
+          "amount": 572616
+        }
+      ],
+      "taxable_total": 1944643.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 167849.84,
+      "round_off": 0.16,
+      "grand_total": 2112493.0,
+      "amount_in_words": "Rupees Twenty One Lakh Twelve Thousand Four Hundred Ninety Three Only"
+    },
+    "ewaybill": {
+      "ewb_no": "382445832360",
+      "ewb_date": "27/10/2026",
+      "ewb_time": "11:25 AM",
+      "valid_until": "06/11/2026",
+      "distance_km": 1882,
+      "from_gstin": "36PHVCG4831Z1ZD",
+      "to_gstin": "29FEYPN3389Q1ZU",
+      "from_place": "Hyderabad, Telangana - 500001",
+      "to_place": "Bengaluru, Karnataka - 560001",
+      "doc_no": "GLT/26-27/0413",
+      "doc_date": "26/10/2026",
+      "hsn": "10063020",
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "taxable_value": 1944643.0,
+      "total_value": 1257328.0,
+      "vehicle_no": "TG10UJ4659",
+      "transporter_name": "Royal Star Roadlines"
+    },
+    "lr": {
+      "lr_no": "72528",
+      "lr_date": "28/10/2026",
+      "transporter_name": "Royal Star Roadlines",
+      "consignor_name": "Ganesh Lubricants Trading Company",
+      "consignor_gstin": "36PHVCG4831Z1ZD",
+      "consignee_name": "Navkar Agro Pvt Ltd",
+      "consignee_gstin": "29FEYPN3389Q1ZU",
+      "from_city": "Hyderabad",
+      "to_city": "Bengaluru",
+      "vehicle_no": "TG10UJ4659",
+      "packages": 64,
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "weight_kg": 1035,
+      "invoice_no": "GLT/26-27/0413",
+      "invoice_date": "26/10/2026",
+      "ewb_no": "382445832360",
+      "freight": "Paid"
+    }
+  }
+}

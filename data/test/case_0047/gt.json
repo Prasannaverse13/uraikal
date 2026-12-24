@@ -1,0 +1,80 @@
+{
+  "case_id": "case_0047",
+  "fault": "arithmetic_error",
+  "difficulty": "clean",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "INV_ARITHMETIC"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "1515",
+      "invoice_date": "06/11/2026",
+      "supplier_name": "Indrayani Steel Private Limited",
+      "supplier_gstin": "24BHOFI6331J2ZR",
+      "supplier_address": "127, GIDC Phase II, Surat - 395003",
+      "supplier_state": "Gujarat",
+      "buyer_name": "Suryodaya Foods LLP",
+      "buyer_gstin": "24HKEPS8927Y2ZL",
+      "buyer_address": "125, GIDC Phase II, Rajkot - 360001",
+      "buyer_state": "Gujarat",
+      "place_of_supply": "24",
+      "items": [
+        {
+          "description": "Two Wheeler Tyre 90/90-17",
+          "hsn": "40114010",
+          "qty": 389,
+          "unit": "NOS",
+          "rate": 1636,
+          "gst_rate": 18,
+          "amount": 637404
+        }
+      ],
+      "taxable_total": 636404,
+      "cgst": 57276.36,
+      "sgst": 57276.36,
+      "igst": 0.0,
+      "round_off": 0.28,
+      "grand_total": 750957.0,
+      "amount_in_words": "Rupees Seven Lakh Fifty Thousand Nine Hundred Fifty Seven Only"
+    },
+    "ewaybill": {
+      "ewb_no": "387722531654",
+      "ewb_date": "07/11/2026",
+      "ewb_time": "03:08 AM",
+      "valid_until": "09/11/2026",
+      "distance_km": 319,
+      "from_gstin": "24BHOFI6331J2ZR",
+      "to_gstin": "24HKEPS8927Y2ZL",
+      "from_place": "Surat, Gujarat - 395003",
+      "to_place": "Rajkot, Gujarat - 360001",
+      "doc_no": "1515",
+      "doc_date": "06/11/2026",
+      "hsn": "40114010",
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "taxable_value": 636404,
+      "total_value": 750957.0,
+      "vehicle_no": "GJ26OV3194",
+      "transporter_name": "Jai Hind Freight Carriers"
+    },
+    "lr": {
+      "lr_no": "SUR/3500",
+      "lr_date": "07/11/2026",
+      "transporter_name": "Jai Hind Freight Carriers",
+      "consignor_name": "Indrayani Steel Private Limited",
+      "consignor_gstin": "24BHOFI6331J2ZR",
+      "consignee_name": "Suryodaya Foods LLP",
+      "consignee_gstin": "24HKEPS8927Y2ZL",
+      "from_city": "Surat",
+      "to_city": "Rajkot",
+      "vehicle_no": "GJ26OV3194",
+      "packages": 33,
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "weight_kg": 8213,
+      "invoice_no": "1515",
+      "invoice_date": "06/11/2026",
+      "ewb_no": "387722531654",
+      "freight": "Paid"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "case_id": "case_0041",
+  "fault": "value_mismatch",
+  "difficulty": "hard",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_VALUE"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "KAL/26-27/4840",
+      "invoice_date": "15/11/2026",
+      "supplier_name": "Konark Agro LLP",
+      "supplier_gstin": "27YKXCK0372N3ZG",
+      "supplier_address": "94, MIDC Area, Pune - 411001",
+      "supplier_state": "Maharashtra",
+      "buyer_name": "Annapurna Agro Trading Company",
+      "buyer_gstin": "19UWNCA4830F3ZR",
+      "buyer_address": "13, GIDC Phase II, Howrah - 711101",
+      "buyer_state": "West Bengal",
+      "place_of_supply": "19",
+      "items": [
+        {
+          "description": "Two Wheeler Tyre 90/90-17",
+          "hsn": "40114010",
+          "qty": 371,
+          "unit": "NOS",
+          "rate": 1669.5,
+          "gst_rate": 18,
+          "amount": 619384.5
+        }
+      ],
+      "taxable_total": 619384.5,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 111489.21,
+      "round_off": 0.29,
+      "grand_total": 730874.0,
+      "amount_in_words": "Rupees Seven Lakh Thirty Thousand Eight Hundred Seventy Four Only"
+    },
+    "ewaybill": {
+      "ewb_no": "187262481615",
+      "ewb_date": "16/11/2026",
+      "ewb_time": "08:14 AM",
+      "valid_until": "23/11/2026",
+      "distance_km": 1232,
+      "from_gstin": "27YKXCK0372N3ZG",
+      "to_gstin": "19UWNCA4830F3ZR",
+      "from_place": "Pune, Maharashtra - 411001",
+      "to_place": "Howrah, West Bengal - 711101",
+      "doc_no": "KAL/26-27/4840",
+      "doc_date": "15/11/2026",
+      "hsn": "40114010",
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "taxable_value": 619384.5,
+      "total_value": 421130.0,
+      "vehicle_no": "MH11MA9930",
+      "transporter_name": "Kesari Transport Co."
+    },
+    "lr": {
+      "lr_no": "90081",
+      "lr_date": "17/11/2026",
+      "transporter_name": "Kesari Transport Co.",
+      "consignor_name": "Konark Agro LLP",
+      "consignor_gstin": "27YKXCK0372N3ZG",
+      "consignee_name": "Annapurna Agro Trading Company",
+      "consignee_gstin": "19UWNCA4830F3ZR",
+      "from_city": "Pune",
+      "to_city": "Howrah",
+      "vehicle_no": "MH11MA9930",
+      "packages": 30,
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "weight_kg": 5631,
+      "invoice_no": "KAL/26-27/4840",
+      "invoice_date": "15/11/2026",
+      "ewb_no": "187262481615",
+      "freight": "To Pay"
+    }
+  }
+}

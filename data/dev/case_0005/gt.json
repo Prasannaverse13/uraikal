@@ -1,0 +1,78 @@
+{
+  "case_id": "case_0005",
+  "fault": "none",
+  "difficulty": "clean",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "3812",
+      "invoice_date": "25/11/2026",
+      "supplier_name": "Kaveri Foods Trading Company",
+      "supplier_gstin": "08TFQFK5068C2ZA",
+      "supplier_address": "192, Transport Nagar, Jaipur - 302001",
+      "supplier_state": "Rajasthan",
+      "buyer_name": "Gomti Foods",
+      "buyer_gstin": "24BXZPG7830W3Z3",
+      "buyer_address": "50, Ring Road, Surat - 395003",
+      "buyer_state": "Gujarat",
+      "place_of_supply": "24",
+      "items": [
+        {
+          "description": "Two Wheeler Tyre 90/90-17",
+          "hsn": "40114010",
+          "qty": 345,
+          "unit": "NOS",
+          "rate": 1631,
+          "gst_rate": 18,
+          "amount": 562695
+        }
+      ],
+      "taxable_total": 562695,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 101285.1,
+      "round_off": -0.1,
+      "grand_total": 663980.0,
+      "amount_in_words": "Rupees Six Lakh Sixty Three Thousand Nine Hundred Eighty Only"
+    },
+    "ewaybill": {
+      "ewb_no": "330154048684",
+      "ewb_date": "25/11/2026",
+      "ewb_time": "06:38 AM",
+      "valid_until": "28/11/2026",
+      "distance_km": 465,
+      "from_gstin": "08TFQFK5068C2ZA",
+      "to_gstin": "24BXZPG7830W3Z3",
+      "from_place": "Jaipur, Rajasthan - 302001",
+      "to_place": "Surat, Gujarat - 395003",
+      "doc_no": "3812",
+      "doc_date": "25/11/2026",
+      "hsn": "40114010",
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "taxable_value": 562695,
+      "total_value": 663980.0,
+      "vehicle_no": "RJ14CQ1249",
+      "transporter_name": "Sri Balaji Freight Carriers"
+    },
+    "lr": {
+      "lr_no": "35127",
+      "lr_date": "25/11/2026",
+      "transporter_name": "Sri Balaji Freight Carriers",
+      "consignor_name": "Kaveri Foods Trading Company",
+      "consignor_gstin": "08TFQFK5068C2ZA",
+      "consignee_name": "Gomti Foods",
+      "consignee_gstin": "24BXZPG7830W3Z3",
+      "from_city": "Jaipur",
+      "to_city": "Surat",
+      "vehicle_no": "RJ14CQ1249",
+      "packages": 25,
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "weight_kg": 6616,
+      "invoice_no": "3812",
+      "invoice_date": "25/11/2026",
+      "ewb_no": "330154048684",
+      "freight": "To Be Billed"
+    }
+  }
+}

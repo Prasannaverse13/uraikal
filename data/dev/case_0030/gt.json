@@ -1,0 +1,87 @@
+{
+  "case_id": "case_0030",
+  "fault": "none",
+  "difficulty": "moderate",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "CIT/26-27/1598",
+      "invoice_date": "30/11/2026",
+      "supplier_name": "Chandan Industries Trading Company",
+      "supplier_gstin": "23AZYCC9122U3Z5",
+      "supplier_address": "100, Transport Nagar, Bhopal - 462001",
+      "supplier_state": "Madhya Pradesh",
+      "buyer_name": "Ganga Foods & Co.",
+      "buyer_gstin": "36SCPPG1242G3Z9",
+      "buyer_address": "219, Station Road, Warangal - 506002",
+      "buyer_state": "Telangana",
+      "place_of_supply": "36",
+      "items": [
+        {
+          "description": "Cotton Yarn 40s Combed",
+          "hsn": "52051210",
+          "qty": 2398,
+          "unit": "KGS",
+          "rate": 305.5,
+          "gst_rate": 5,
+          "amount": 732589.0
+        },
+        {
+          "description": "Copper Winding Wire 1.2mm",
+          "hsn": "74081110",
+          "qty": 2223,
+          "unit": "KGS",
+          "rate": 820,
+          "gst_rate": 18,
+          "amount": 1822860
+        }
+      ],
+      "taxable_total": 2555449.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 364744.25,
+      "round_off": -0.25,
+      "grand_total": 2920193.0,
+      "amount_in_words": "Rupees Twenty Nine Lakh Twenty Thousand One Hundred Ninety Three Only"
+    },
+    "ewaybill": {
+      "ewb_no": "253878251573",
+      "ewb_date": "30/11/2026",
+      "ewb_time": "09:13 PM",
+      "valid_until": "10/12/2026",
+      "distance_km": 1941,
+      "from_gstin": "23AZYCC9122U3Z5",
+      "to_gstin": "36SCPPG1242G3Z9",
+      "from_place": "Bhopal, Madhya Pradesh - 462001",
+      "to_place": "Warangal, Telangana - 506002",
+      "doc_no": "CIT/26-27/1598",
+      "doc_date": "30/11/2026",
+      "hsn": "74081110",
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "taxable_value": 2555449.0,
+      "total_value": 2920193.0,
+      "vehicle_no": "MP35BB2010",
+      "transporter_name": "Kesari Roadways"
+    },
+    "lr": {
+      "lr_no": "43955",
+      "lr_date": "30/11/2026",
+      "transporter_name": "Kesari Roadways",
+      "consignor_name": "Chandan Industries Trading Company",
+      "consignor_gstin": "23AZYCC9122U3Z5",
+      "consignee_name": "Ganga Foods & Co.",
+      "consignee_gstin": "36SCPPG1242G3Z9",
+      "from_city": "Bhopal",
+      "to_city": "Warangal",
+      "vehicle_no": "MP35BB2010",
+      "packages": 50,
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "weight_kg": 7939,
+      "invoice_no": "CIT/26-27/1598",
+      "invoice_date": "30/11/2026",
+      "ewb_no": "253878251573",
+      "freight": "To Be Billed"
+    }
+  }
+}

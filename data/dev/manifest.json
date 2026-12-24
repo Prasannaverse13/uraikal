@@ -1,0 +1,186 @@
+{
+  "seed": 7,
+  "n": 30,
+  "cases": [
+    {
+      "case_id": "case_0001",
+      "fault": "arithmetic_error",
+      "difficulty": "moderate",
+      "expected_verdict": "DISCREPANCY"
+    },
+    {
+      "case_id": "case_0002",
+      "fault": "none",
+      "difficulty": "hard",
+      "expected_verdict": "CLEAR"
+    },
+    {
+      "case_id": "case_0003",
+      "fault": "gstin_mismatch",
+      "difficulty": "hard",
+      "expected_verdict": "DISCREPANCY"
+    },
+    {
+      "case_id": "case_0004",
+      "fault": "date_mismatch",
+      "difficulty": "moderate",
+      "expected_verdict": "DISCREPANCY"
+    },
+    {
+      "case_id": "case_0005",
+      "fault": "none",
+      "difficulty": "clean",
+      "expected_verdict": "CLEAR"
+    },
+    {
+      "case_id": "case_0006",
+      "fault": "gstin_mismatch",
+      "difficulty": "clean",
+      "expected_verdict": "DISCREPANCY"
+    },
+    {
+      "case_id": "case_0007",
+      "fault": "none",
+      "difficulty": "hard",
+      "expected_verdict": "CLEAR"
+    },
+    {
+      "case_id": "case_0008",
+      "fault": "none",
+      "difficulty": "moderate",
+      "expected_verdict": "CLEAR"
+    },
+    {
+      "case_id": "case_0009",
+      "fault": "value_mismatch",
+      "difficulty": "clean",
+      "expected_verdict": "DISCREPANCY"
+    },
+    {
+      "case_id": "case_0010",
+      "fault": "none",
+      "difficulty": "clean",
+      "expected_verdict": "CLEAR"
+    },
+    {
+      "case_id": "case_0011",
+      "fault": "invoice_no_mismatch",
+      "difficulty": "hard",
+      "expected_verdict": "DISCREPANCY"
+    },
+    {
+      "case_id": "case_0012",
+      "fault": "words_mismatch",
+      "difficulty": "moderate",
+      "expected_verdict": "DISCREPANCY"
+    },
+    {
+      "case_id": "case_0013",
+      "fault": "value_mismatch",
+      "difficulty": "clean",
+      "expected_verdict": "DISCREPANCY"
+    },
+    {
+      "case_id": "case_0014",
+      "fault": "invoice_no_mismatch",
+      "difficulty": "clean",
+      "expected_verdict": "DISCREPANCY"
+    },
+    {
+      "case_id": "case_0015",
+      "fault": "invalid_gstin",
+      "difficulty": "hard",
+      "expected_verdict": "DISCREPANCY"
+    },
+    {
+      "case_id": "case_0016",
+      "fault": "ewb_ref_mismatch",
+      "difficulty": "hard",
+      "expected_verdict": "DISCREPANCY"
+    },
+    {
+      "case_id": "case_0017",
+      "fault": "validity_tamper",
+      "difficulty": "hard",
+      "expected_verdict": "DISCREPANCY"
+    },
+    {
+      "case_id": "case_0018",
+      "fault": "none",
+      "difficulty": "moderate",
+      "expected_verdict": "CLEAR"
+    },
+    {
+      "case_id": "case_0019",
+      "fault": "date_mismatch",
+      "difficulty": "moderate",
+      "expected_verdict": "DISCREPANCY"
+    },
+    {
+      "case_id": "case_0020",
+      "fault": "vehicle_mismatch",
+      "difficulty": "moderate",
+      "expected_verdict": "DISCREPANCY"
+    },
+    {
+      "case_id": "case_0021",
+      "fault": "expired_ewb",
+      "difficulty": "moderate",
+      "expected_verdict": "DISCREPANCY"
+    },
+    {
+      "case_id": "case_0022",
+      "fault": "none",
+      "difficulty": "hard",
+      "expected_verdict": "CLEAR"
+    },
+    {
+      "case_id": "case_0023",
+      "fault": "none",
+      "difficulty": "clean",
+      "expected_verdict": "CLEAR"
+    },
+    {
+      "case_id": "case_0024",
+      "fault": "hsn_mismatch",
+      "difficulty": "hard",
+      "expected_verdict": "DISCREPANCY"
+    },
+    {
+      "case_id": "case_0025",
+      "fault": "none",
+      "difficulty": "hard",
+      "expected_verdict": "CLEAR"
+    },
+    {
+      "case_id": "case_0026",
+      "fault": "none",
+      "difficulty": "moderate",
+      "expected_verdict": "CLEAR"
+    },
+    {
+      "case_id": "case_0027",
+      "fault": "tax_type_error",
+      "difficulty": "clean",
+      "expected_verdict": "DISCREPANCY"
+    },
+    {
+      "case_id": "case_0028",
+      "fault": "vehicle_mismatch",
+      "difficulty": "moderate",
+      "expected_verdict": "DISCREPANCY"
+    },
+    {
+      "case_id": "case_0029",
+      "fault": "none",
+      "difficulty": "clean",
+      "expected_verdict": "CLEAR"
+    },
+    {
+      "case_id": "case_0030",
+      "fault": "none",
+      "difficulty": "moderate",
+      "expected_verdict": "CLEAR"
+    }
+  ]
+}

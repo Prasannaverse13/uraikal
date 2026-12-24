@@ -1,0 +1,80 @@
+{
+  "case_id": "case_0007",
+  "fault": "arithmetic_error",
+  "difficulty": "hard",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "INV_ARITHMETIC"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "CF/26-27/1702",
+      "invoice_date": "27/10/2026",
+      "supplier_name": "Chandan Foods & Co.",
+      "supplier_gstin": "27BWMCC2511I2ZG",
+      "supplier_address": "44, Station Road, Nashik - 422001",
+      "supplier_state": "Maharashtra",
+      "buyer_name": "Vindhya Agro Private Limited",
+      "buyer_gstin": "23COYCV7193I2ZK",
+      "buyer_address": "33, Ring Road, Indore - 452001",
+      "buyer_state": "Madhya Pradesh",
+      "place_of_supply": "23",
+      "items": [
+        {
+          "description": "Portland Cement OPC 53",
+          "hsn": "25232930",
+          "qty": 377,
+          "unit": "BAG",
+          "rate": 390,
+          "gst_rate": 18,
+          "amount": 148030
+        }
+      ],
+      "taxable_total": 147030,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 26465.4,
+      "round_off": -0.4,
+      "grand_total": 173495.0,
+      "amount_in_words": "Rupees One Lakh Seventy Three Thousand Four Hundred Ninety Five Only"
+    },
+    "ewaybill": {
+      "ewb_no": "214153447967",
+      "ewb_date": "27/10/2026",
+      "ewb_time": "12:25 PM",
+      "valid_until": "04/11/2026",
+      "distance_km": 1470,
+      "from_gstin": "27BWMCC2511I2ZG",
+      "to_gstin": "23COYCV7193I2ZK",
+      "from_place": "Nashik, Maharashtra - 422001",
+      "to_place": "Indore, Madhya Pradesh - 452001",
+      "doc_no": "CF/26-27/1702",
+      "doc_date": "27/10/2026",
+      "hsn": "25232930",
+      "goods_desc": "Portland Cement OPC 53",
+      "taxable_value": 147030,
+      "total_value": 173495.0,
+      "vehicle_no": "MH23FC9712",
+      "transporter_name": "Mahalaxmi Logistics"
+    },
+    "lr": {
+      "lr_no": "76428",
+      "lr_date": "28/10/2026",
+      "transporter_name": "Mahalaxmi Logistics",
+      "consignor_name": "Chandan Foods & Co.",
+      "consignor_gstin": "27BWMCC2511I2ZG",
+      "consignee_name": "Vindhya Agro Private Limited",
+      "consignee_gstin": "23COYCV7193I2ZK",
+      "from_city": "Nashik",
+      "to_city": "Indore",
+      "vehicle_no": "MH23FC9712",
+      "packages": 32,
+      "goods_desc": "Portland Cement OPC 53",
+      "weight_kg": 2974,
+      "invoice_no": "CF/26-27/1702",
+      "invoice_date": "27/10/2026",
+      "ewb_no": "214153447967",
+      "freight": "To Pay"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "case_id": "case_0027",
+  "fault": "tax_type_error",
+  "difficulty": "clean",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "INV_TAX_TYPE"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "1881",
+      "invoice_date": "10/10/2026",
+      "supplier_name": "Sahyadri Ceramics Trading Company",
+      "supplier_gstin": "29YATCS5972K1ZL",
+      "supplier_address": "172, Transport Nagar, Bengaluru - 560001",
+      "supplier_state": "Karnataka",
+      "buyer_name": "Indrayani Cement Agencies LLP",
+      "buyer_gstin": "03NIHCI3959S1Z0",
+      "buyer_address": "219, Industrial Estate, Ludhiana - 141001",
+      "buyer_state": "Punjab",
+      "place_of_supply": "03",
+      "items": [
+        {
+          "description": "Basmati Rice 25kg Bag",
+          "hsn": "10063020",
+          "qty": 134,
+          "unit": "BAG",
+          "rate": 1901,
+          "gst_rate": 5,
+          "amount": 254734
+        }
+      ],
+      "taxable_total": 254734,
+      "cgst": 6368.35,
+      "sgst": 6368.35,
+      "igst": 0.0,
+      "round_off": 0.3,
+      "grand_total": 267471.0,
+      "amount_in_words": "Rupees Two Lakh Sixty Seven Thousand Four Hundred Seventy One Only"
+    },
+    "ewaybill": {
+      "ewb_no": "365726725672",
+      "ewb_date": "11/10/2026",
+      "ewb_time": "02:39 PM",
+      "valid_until": "14/10/2026",
+      "distance_km": 481,
+      "from_gstin": "29YATCS5972K1ZL",
+      "to_gstin": "03NIHCI3959S1Z0",
+      "from_place": "Bengaluru, Karnataka - 560001",
+      "to_place": "Ludhiana, Punjab - 141001",
+      "doc_no": "1881",
+      "doc_date": "10/10/2026",
+      "hsn": "10063020",
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "taxable_value": 254734,
+      "total_value": 267471.0,
+      "vehicle_no": "KA44UD8420",
+      "transporter_name": "Royal Star Transport Co."
+    },
+    "lr": {
+      "lr_no": "65754",
+      "lr_date": "12/10/2026",
+      "transporter_name": "Royal Star Transport Co.",
+      "consignor_name": "Sahyadri Ceramics Trading Company",
+      "consignor_gstin": "29YATCS5972K1ZL",
+      "consignee_name": "Indrayani Cement Agencies LLP",
+      "consignee_gstin": "03NIHCI3959S1Z0",
+      "from_city": "Bengaluru",
+      "to_city": "Ludhiana",
+      "vehicle_no": "KA44UD8420",
+      "packages": 35,
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "weight_kg": 8143,
+      "invoice_no": "1881",
+      "invoice_date": "10/10/2026",
+      "ewb_no": "365726725672",
+      "freight": "Paid"
+    }
+  }
+}

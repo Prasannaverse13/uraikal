@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+runs/sim_*/
+runs/tmp*
+runs/verify_cache.jsonl
+runs/app_cache.jsonl

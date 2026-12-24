@@ -1,0 +1,89 @@
+{
+  "case_id": "case_0016",
+  "fault": "vehicle_mismatch",
+  "difficulty": "moderate",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_VEHICLE"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "3094",
+      "invoice_date": "19/10/2026",
+      "supplier_name": "Konark Steel Private Limited",
+      "supplier_gstin": "32CYKCK7778P2Z5",
+      "supplier_address": "87, GIDC Phase II, Kochi - 682001",
+      "supplier_state": "Kerala",
+      "buyer_name": "Indrayani Polymers & Co.",
+      "buyer_gstin": "32WXDCI1844Z2ZX",
+      "buyer_address": "117, Station Road, Kochi - 682001",
+      "buyer_state": "Kerala",
+      "place_of_supply": "32",
+      "items": [
+        {
+          "description": "Two Wheeler Tyre 90/90-17",
+          "hsn": "40114010",
+          "qty": 143,
+          "unit": "NOS",
+          "rate": 1608,
+          "gst_rate": 18,
+          "amount": 229944
+        },
+        {
+          "description": "Handloom Cotton Saree",
+          "hsn": "52084290",
+          "qty": 399,
+          "unit": "NOS",
+          "rate": 939,
+          "gst_rate": 5,
+          "amount": 374661
+        }
+      ],
+      "taxable_total": 604605,
+      "cgst": 30061.49,
+      "sgst": 30061.49,
+      "igst": 0.0,
+      "round_off": 0.02,
+      "grand_total": 664728.0,
+      "amount_in_words": "Rupees Six Lakh Sixty Four Thousand Seven Hundred Twenty Eight Only"
+    },
+    "ewaybill": {
+      "ewb_no": "495229077772",
+      "ewb_date": "20/10/2026",
+      "ewb_time": "11:04 AM",
+      "valid_until": "22/10/2026",
+      "distance_km": 357,
+      "from_gstin": "32CYKCK7778P2Z5",
+      "to_gstin": "32WXDCI1844Z2ZX",
+      "from_place": "Kochi, Kerala - 682001",
+      "to_place": "Kochi, Kerala - 682001",
+      "doc_no": "3094",
+      "doc_date": "19/10/2026",
+      "hsn": "52084290",
+      "goods_desc": "Handloom Cotton Saree",
+      "taxable_value": 604605,
+      "total_value": 664728.0,
+      "vehicle_no": "KL17EB7478",
+      "transporter_name": "Kesari Roadlines"
+    },
+    "lr": {
+      "lr_no": "6052",
+      "lr_date": "20/10/2026",
+      "transporter_name": "Kesari Roadlines",
+      "consignor_name": "Konark Steel Private Limited",
+      "consignor_gstin": "32CYKCK7778P2Z5",
+      "consignee_name": "Indrayani Polymers & Co.",
+      "consignee_gstin": "32WXDCI1844Z2ZX",
+      "from_city": "Kochi",
+      "to_city": "Kochi",
+      "vehicle_no": "KL17EB7488",
+      "packages": 37,
+      "goods_desc": "Handloom Cotton Saree",
+      "weight_kg": 1603,
+      "invoice_no": "3094",
+      "invoice_date": "19/10/2026",
+      "ewb_no": "495229077772",
+      "freight": "To Pay"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "case_id": "case_0060",
+  "fault": "none",
+  "difficulty": "clean",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-02544",
+      "invoice_date": "17/11/2026",
+      "supplier_name": "Ganga Agro Pvt Ltd",
+      "supplier_gstin": "24JAAFG5324X3ZL",
+      "supplier_address": "94, GIDC Phase II, Ahmedabad - 380001",
+      "supplier_state": "Gujarat",
+      "buyer_name": "Kaveri Tyre House Private Limited",
+      "buyer_gstin": "03TQZCK7476J1Z8",
+      "buyer_address": "205, MIDC Area, Ludhiana - 141001",
+      "buyer_state": "Punjab",
+      "place_of_supply": "03",
+      "items": [
+        {
+          "description": "Cotton Yarn 40s Combed",
+          "hsn": "52051210",
+          "qty": 1408,
+          "unit": "KGS",
+          "rate": 242,
+          "gst_rate": 5,
+          "amount": 340736
+        },
+        {
+          "description": "LED Bulb 9W B22",
+          "hsn": "85395000",
+          "qty": 395,
+          "unit": "NOS",
+          "rate": 54,
+          "gst_rate": 18,
+          "amount": 21330
+        },
+        {
+          "description": "Vitrified Floor Tiles 600x600",
+          "hsn": "69072100",
+          "qty": 99,
+          "unit": "BOX",
+          "rate": 739,
+          "gst_rate": 18,
+          "amount": 73161
+        }
+      ],
+      "taxable_total": 435227,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 34045.18,
+      "round_off": -0.18,
+      "grand_total": 469272.0,
+      "amount_in_words": "Rupees Four Lakh Sixty Nine Thousand Two Hundred Seventy Two Only"
+    },
+    "ewaybill": {
+      "ewb_no": "249549493768",
+      "ewb_date": "17/11/2026",
+      "ewb_time": "02:07 AM",
+      "valid_until": "21/11/2026",
+      "distance_km": 714,
+      "from_gstin": "24JAAFG5324X3ZL",
+      "to_gstin": "03TQZCK7476J1Z8",
+      "from_place": "Ahmedabad, Gujarat - 380001",
+      "to_place": "Ludhiana, Punjab - 141001",
+      "doc_no": "INV-2627-02544",
+      "doc_date": "17/11/2026",
+      "hsn": "52051210",
+      "goods_desc": "Cotton Yarn 40s Combed",
+      "taxable_value": 435227,
+      "total_value": 469272.0,
+      "vehicle_no": "GJ16BX7114",
+      "transporter_name": "Shivam Roadlines"
+    },
+    "lr": {
+      "lr_no": "AHM/9201",
+      "lr_date": "18/11/2026",
+      "transporter_name": "Shivam Roadlines",
+      "consignor_name": "Ganga Agro Pvt Ltd",
+      "consignor_gstin": "24JAAFG5324X3ZL",
+      "consignee_name": "Kaveri Tyre House Private Limited",
+      "consignee_gstin": "03TQZCK7476J1Z8",
+      "from_city": "Ahmedabad",
+      "to_city": "Ludhiana",
+      "vehicle_no": "GJ16BX7114",
+      "packages": 63,
+      "goods_desc": "Cotton Yarn 40s Combed",
+      "weight_kg": 7621,
+      "invoice_no": "INV-2627-02544",
+      "invoice_date": "17/11/2026",
+      "ewb_no": "249549493768",
+      "freight": "To Be Billed"
+    }
+  }
+}

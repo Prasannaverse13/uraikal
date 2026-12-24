@@ -1,0 +1,80 @@
+{
+  "case_id": "case_0039",
+  "fault": "arithmetic_error",
+  "difficulty": "hard",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "INV_ARITHMETIC"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "IT/26-27/3342",
+      "invoice_date": "03/10/2026",
+      "supplier_name": "Indrayani Textiles",
+      "supplier_gstin": "36ZAMFI3589Q1ZN",
+      "supplier_address": "62, Transport Nagar, Hyderabad - 500001",
+      "supplier_state": "Telangana",
+      "buyer_name": "Lakshmi Ceramics Trading Company",
+      "buyer_gstin": "36OAPFL6413X1ZT",
+      "buyer_address": "89, Industrial Estate, Hyderabad - 500001",
+      "buyer_state": "Telangana",
+      "place_of_supply": "36",
+      "items": [
+        {
+          "description": "Basmati Rice 25kg Bag",
+          "hsn": "10063020",
+          "qty": 312,
+          "unit": "BAG",
+          "rate": 2538.5,
+          "gst_rate": 5,
+          "amount": 793012.0
+        }
+      ],
+      "taxable_total": 792012.0,
+      "cgst": 19800.3,
+      "sgst": 19800.3,
+      "igst": 0.0,
+      "round_off": 0.4,
+      "grand_total": 831613.0,
+      "amount_in_words": "Rupees Eight Lakh Thirty One Thousand Six Hundred Thirteen Only"
+    },
+    "ewaybill": {
+      "ewb_no": "127921664297",
+      "ewb_date": "03/10/2026",
+      "ewb_time": "01:39 PM",
+      "valid_until": "05/10/2026",
+      "distance_km": 216,
+      "from_gstin": "36ZAMFI3589Q1ZN",
+      "to_gstin": "36OAPFL6413X1ZT",
+      "from_place": "Hyderabad, Telangana - 500001",
+      "to_place": "Hyderabad, Telangana - 500001",
+      "doc_no": "IT/26-27/3342",
+      "doc_date": "03/10/2026",
+      "hsn": "10063020",
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "taxable_value": 792012.0,
+      "total_value": 831613.0,
+      "vehicle_no": "TG17RJ3247",
+      "transporter_name": "Royal Star Freight Carriers"
+    },
+    "lr": {
+      "lr_no": "HYD/6297",
+      "lr_date": "04/10/2026",
+      "transporter_name": "Royal Star Freight Carriers",
+      "consignor_name": "Indrayani Textiles",
+      "consignor_gstin": "36ZAMFI3589Q1ZN",
+      "consignee_name": "Lakshmi Ceramics Trading Company",
+      "consignee_gstin": "36OAPFL6413X1ZT",
+      "from_city": "Hyderabad",
+      "to_city": "Hyderabad",
+      "vehicle_no": "TG17RJ3247",
+      "packages": 5,
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "weight_kg": 2774,
+      "invoice_no": "IT/26-27/3342",
+      "invoice_date": "03/10/2026",
+      "ewb_no": "127921664297",
+      "freight": "To Be Billed"
+    }
+  }
+}

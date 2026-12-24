@@ -1,0 +1,87 @@
+{
+  "case_id": "case_0032",
+  "fault": "none",
+  "difficulty": "hard",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-00188",
+      "invoice_date": "13/11/2026",
+      "supplier_name": "Suryodaya Polymers & Co.",
+      "supplier_gstin": "27BYJCS8407M1ZD",
+      "supplier_address": "100, Ring Road, Nagpur - 440001",
+      "supplier_state": "Maharashtra",
+      "buyer_name": "Vaigai Foods Private Limited",
+      "buyer_gstin": "27YAEFV0886Z2Z5",
+      "buyer_address": "212, Transport Nagar, Nashik - 422001",
+      "buyer_state": "Maharashtra",
+      "place_of_supply": "27",
+      "items": [
+        {
+          "description": "Basmati Rice 25kg Bag",
+          "hsn": "10063020",
+          "qty": 204,
+          "unit": "BAG",
+          "rate": 2531,
+          "gst_rate": 5,
+          "amount": 516324
+        },
+        {
+          "description": "Stainless Steel Utensil Set",
+          "hsn": "73239310",
+          "qty": 67,
+          "unit": "SET",
+          "rate": 877.5,
+          "gst_rate": 18,
+          "amount": 58792.5
+        }
+      ],
+      "taxable_total": 575116.5,
+      "cgst": 18199.42,
+      "sgst": 18199.42,
+      "igst": 0.0,
+      "round_off": -0.34,
+      "grand_total": 611515.0,
+      "amount_in_words": "Rupees Six Lakh Eleven Thousand Five Hundred Fifteen Only"
+    },
+    "ewaybill": {
+      "ewb_no": "478898153135",
+      "ewb_date": "14/11/2026",
+      "ewb_time": "03:24 PM",
+      "valid_until": "17/11/2026",
+      "distance_km": 417,
+      "from_gstin": "27BYJCS8407M1ZD",
+      "to_gstin": "27YAEFV0886Z2Z5",
+      "from_place": "Nagpur, Maharashtra - 440001",
+      "to_place": "Nashik, Maharashtra - 422001",
+      "doc_no": "INV-2627-00188",
+      "doc_date": "13/11/2026",
+      "hsn": "10063020",
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "taxable_value": 575116.5,
+      "total_value": 611515.0,
+      "vehicle_no": "MH34PH9491",
+      "transporter_name": "Kesari Roadlines"
+    },
+    "lr": {
+      "lr_no": "NAG/7463",
+      "lr_date": "15/11/2026",
+      "transporter_name": "Kesari Roadlines",
+      "consignor_name": "Suryodaya Polymers & Co.",
+      "consignor_gstin": "27BYJCS8407M1ZD",
+      "consignee_name": "Vaigai Foods Private Limited",
+      "consignee_gstin": "27YAEFV0886Z2Z5",
+      "from_city": "Nagpur",
+      "to_city": "Nashik",
+      "vehicle_no": "MH34PH9491",
+      "packages": 23,
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "weight_kg": 7223,
+      "invoice_no": "INV-2627-00188",
+      "invoice_date": "13/11/2026",
+      "ewb_no": "478898153135",
+      "freight": "To Pay"
+    }
+  }
+}

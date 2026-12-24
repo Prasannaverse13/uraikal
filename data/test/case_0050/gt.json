@@ -1,0 +1,89 @@
+{
+  "case_id": "case_0050",
+  "fault": "invoice_no_mismatch",
+  "difficulty": "moderate",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_INVOICE_NO"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "IE/26-27/1414",
+      "invoice_date": "05/10/2026",
+      "supplier_name": "Indrayani Enterprises & Co.",
+      "supplier_gstin": "09NOVFI7537K1ZA",
+      "supplier_address": "198, Station Road, Lucknow - 226001",
+      "supplier_state": "Uttar Pradesh",
+      "buyer_name": "Amrit Foods Private Limited",
+      "buyer_gstin": "03YZVPA6414Y1ZU",
+      "buyer_address": "72, Market Yard, Amritsar - 143001",
+      "buyer_state": "Punjab",
+      "place_of_supply": "03",
+      "items": [
+        {
+          "description": "Stainless Steel Utensil Set",
+          "hsn": "73239310",
+          "qty": 80,
+          "unit": "SET",
+          "rate": 1165,
+          "gst_rate": 18,
+          "amount": 93200
+        },
+        {
+          "description": "Copper Winding Wire 1.2mm",
+          "hsn": "74081110",
+          "qty": 1392,
+          "unit": "KGS",
+          "rate": 886.5,
+          "gst_rate": 18,
+          "amount": 1234008.0
+        }
+      ],
+      "taxable_total": 1327208.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 238897.44,
+      "round_off": -0.44,
+      "grand_total": 1566105.0,
+      "amount_in_words": "Rupees Fifteen Lakh Sixty Six Thousand One Hundred Five Only"
+    },
+    "ewaybill": {
+      "ewb_no": "469623997045",
+      "ewb_date": "05/10/2026",
+      "ewb_time": "12:09 PM",
+      "valid_until": "12/10/2026",
+      "distance_km": 1351,
+      "from_gstin": "09NOVFI7537K1ZA",
+      "to_gstin": "03YZVPA6414Y1ZU",
+      "from_place": "Lucknow, Uttar Pradesh - 226001",
+      "to_place": "Amritsar, Punjab - 143001",
+      "doc_no": "IE/26-27/4414",
+      "doc_date": "05/10/2026",
+      "hsn": "74081110",
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "taxable_value": 1327208.0,
+      "total_value": 1566105.0,
+      "vehicle_no": "UP15KG3145",
+      "transporter_name": "Sangam Logistics"
+    },
+    "lr": {
+      "lr_no": "38400",
+      "lr_date": "05/10/2026",
+      "transporter_name": "Sangam Logistics",
+      "consignor_name": "Indrayani Enterprises & Co.",
+      "consignor_gstin": "09NOVFI7537K1ZA",
+      "consignee_name": "Amrit Foods Private Limited",
+      "consignee_gstin": "03YZVPA6414Y1ZU",
+      "from_city": "Lucknow",
+      "to_city": "Amritsar",
+      "vehicle_no": "UP15KG3145",
+      "packages": 21,
+      "goods_desc": "Copper Winding Wire 1.2mm",
+      "weight_kg": 8678,
+      "invoice_no": "IE/26-27/1414",
+      "invoice_date": "05/10/2026",
+      "ewb_no": "469623997045",
+      "freight": "To Be Billed"
+    }
+  }
+}

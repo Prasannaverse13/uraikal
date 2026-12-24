@@ -1,0 +1,98 @@
+{
+  "case_id": "case_0011",
+  "fault": "hsn_mismatch",
+  "difficulty": "hard",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_HSN"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "GTH/26-27/4851",
+      "invoice_date": "26/11/2026",
+      "supplier_name": "Ganga Tyre House Pvt Ltd",
+      "supplier_gstin": "33BGJCG6044I3Z6",
+      "supplier_address": "75, Ring Road, Coimbatore - 641001",
+      "supplier_state": "Tamil Nadu",
+      "buyer_name": "Chandan Textiles Pvt Ltd",
+      "buyer_gstin": "36KETCC7327K1ZJ",
+      "buyer_address": "212, Industrial Estate, Warangal - 506002",
+      "buyer_state": "Telangana",
+      "place_of_supply": "36",
+      "items": [
+        {
+          "description": "PVC Pipe 110mm 6kgf",
+          "hsn": "39172390",
+          "qty": 194,
+          "unit": "NOS",
+          "rate": 411,
+          "gst_rate": 18,
+          "amount": 79734
+        },
+        {
+          "description": "Jaggery Powder 1kg",
+          "hsn": "17011310",
+          "qty": 980,
+          "unit": "KGS",
+          "rate": 71,
+          "gst_rate": 5,
+          "amount": 69580
+        },
+        {
+          "description": "Cotton Yarn 40s Combed",
+          "hsn": "52051210",
+          "qty": 1492,
+          "unit": "KGS",
+          "rate": 313,
+          "gst_rate": 5,
+          "amount": 466996
+        }
+      ],
+      "taxable_total": 616310,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 41180.92,
+      "round_off": 0.08,
+      "grand_total": 657491.0,
+      "amount_in_words": "Rupees Six Lakh Fifty Seven Thousand Four Hundred Ninety One Only"
+    },
+    "ewaybill": {
+      "ewb_no": "103407512280",
+      "ewb_date": "26/11/2026",
+      "ewb_time": "11:26 PM",
+      "valid_until": "05/12/2026",
+      "distance_km": 1685,
+      "from_gstin": "33BGJCG6044I3Z6",
+      "to_gstin": "36KETCC7327K1ZJ",
+      "from_place": "Coimbatore, Tamil Nadu - 641001",
+      "to_place": "Warangal, Telangana - 506002",
+      "doc_no": "GTH/26-27/4851",
+      "doc_date": "26/11/2026",
+      "hsn": "69072100",
+      "goods_desc": "Cotton Yarn 40s Combed",
+      "taxable_value": 616310,
+      "total_value": 657491.0,
+      "vehicle_no": "TN22NU2001",
+      "transporter_name": "Royal Star Freight Carriers"
+    },
+    "lr": {
+      "lr_no": "COI/3993",
+      "lr_date": "26/11/2026",
+      "transporter_name": "Royal Star Freight Carriers",
+      "consignor_name": "Ganga Tyre House Pvt Ltd",
+      "consignor_gstin": "33BGJCG6044I3Z6",
+      "consignee_name": "Chandan Textiles Pvt Ltd",
+      "consignee_gstin": "36KETCC7327K1ZJ",
+      "from_city": "Coimbatore",
+      "to_city": "Warangal",
+      "vehicle_no": "TN22NU2001",
+      "packages": 52,
+      "goods_desc": "Cotton Yarn 40s Combed",
+      "weight_kg": 7907,
+      "invoice_no": "GTH/26-27/4851",
+      "invoice_date": "26/11/2026",
+      "ewb_no": "103407512280",
+      "freight": "To Pay"
+    }
+  }
+}

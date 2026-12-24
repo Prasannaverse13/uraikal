@@ -1,0 +1,78 @@
+{
+  "case_id": "case_0022",
+  "fault": "none",
+  "difficulty": "hard",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "KCL/26-27/0398",
+      "invoice_date": "09/10/2026",
+      "supplier_name": "Kaveri Ceramics LLP",
+      "supplier_gstin": "27EUMCK0042V2ZL",
+      "supplier_address": "237, Market Yard, Nashik - 422001",
+      "supplier_state": "Maharashtra",
+      "buyer_name": "Vindhya Polymers",
+      "buyer_gstin": "27MOXCV5324Q3Z1",
+      "buyer_address": "98, Market Yard, Pune - 411001",
+      "buyer_state": "Maharashtra",
+      "place_of_supply": "27",
+      "items": [
+        {
+          "description": "PVC Pipe 110mm 6kgf",
+          "hsn": "39172390",
+          "qty": 32,
+          "unit": "NOS",
+          "rate": 455,
+          "gst_rate": 18,
+          "amount": 14560
+        }
+      ],
+      "taxable_total": 14560,
+      "cgst": 1310.4,
+      "sgst": 1310.4,
+      "igst": 0.0,
+      "round_off": 0.2,
+      "grand_total": 17181.0,
+      "amount_in_words": "Rupees Seventeen Thousand One Hundred Eighty One Only"
+    },
+    "ewaybill": {
+      "ewb_no": "211140529686",
+      "ewb_date": "10/10/2026",
+      "ewb_time": "06:30 PM",
+      "valid_until": "12/10/2026",
+      "distance_km": 382,
+      "from_gstin": "27EUMCK0042V2ZL",
+      "to_gstin": "27MOXCV5324Q3Z1",
+      "from_place": "Nashik, Maharashtra - 422001",
+      "to_place": "Pune, Maharashtra - 411001",
+      "doc_no": "KCL/26-27/0398",
+      "doc_date": "09/10/2026",
+      "hsn": "39172390",
+      "goods_desc": "PVC Pipe 110mm 6kgf",
+      "taxable_value": 14560,
+      "total_value": 17181.0,
+      "vehicle_no": "MH08QO5916",
+      "transporter_name": "Jai Hind Logistics"
+    },
+    "lr": {
+      "lr_no": "59186",
+      "lr_date": "10/10/2026",
+      "transporter_name": "Jai Hind Logistics",
+      "consignor_name": "Kaveri Ceramics LLP",
+      "consignor_gstin": "27EUMCK0042V2ZL",
+      "consignee_name": "Vindhya Polymers",
+      "consignee_gstin": "27MOXCV5324Q3Z1",
+      "from_city": "Nashik",
+      "to_city": "Pune",
+      "vehicle_no": "MH08QO5916",
+      "packages": 60,
+      "goods_desc": "PVC Pipe 110mm 6kgf",
+      "weight_kg": 6841,
+      "invoice_no": "KCL/26-27/0398",
+      "invoice_date": "09/10/2026",
+      "ewb_no": "211140529686",
+      "freight": "To Be Billed"
+    }
+  }
+}

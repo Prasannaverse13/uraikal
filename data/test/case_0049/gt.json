@@ -1,0 +1,80 @@
+{
+  "case_id": "case_0049",
+  "fault": "ewb_ref_mismatch",
+  "difficulty": "clean",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_EWB_NO"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "DET/26-27/4541",
+      "invoice_date": "01/10/2026",
+      "supplier_name": "Deccan Electricals Trading Company",
+      "supplier_gstin": "32XSLFD9597O2ZT",
+      "supplier_address": "5, Ring Road, Kochi - 682001",
+      "supplier_state": "Kerala",
+      "buyer_name": "Chandan Enterprises & Co.",
+      "buyer_gstin": "32GKBFC6879F2ZP",
+      "buyer_address": "121, Transport Nagar, Kochi - 682001",
+      "buyer_state": "Kerala",
+      "place_of_supply": "32",
+      "items": [
+        {
+          "description": "Vitrified Floor Tiles 600x600",
+          "hsn": "69072100",
+          "qty": 72,
+          "unit": "BOX",
+          "rate": 574.5,
+          "gst_rate": 18,
+          "amount": 41364.0
+        }
+      ],
+      "taxable_total": 41364.0,
+      "cgst": 3722.76,
+      "sgst": 3722.76,
+      "igst": 0.0,
+      "round_off": 0.48,
+      "grand_total": 48810.0,
+      "amount_in_words": "Rupees Forty Eight Thousand Eight Hundred Ten Only"
+    },
+    "ewaybill": {
+      "ewb_no": "324429128235",
+      "ewb_date": "01/10/2026",
+      "ewb_time": "02:01 PM",
+      "valid_until": "04/10/2026",
+      "distance_km": 402,
+      "from_gstin": "32XSLFD9597O2ZT",
+      "to_gstin": "32GKBFC6879F2ZP",
+      "from_place": "Kochi, Kerala - 682001",
+      "to_place": "Kochi, Kerala - 682001",
+      "doc_no": "DET/26-27/4541",
+      "doc_date": "01/10/2026",
+      "hsn": "69072100",
+      "goods_desc": "Vitrified Floor Tiles 600x600",
+      "taxable_value": 41364.0,
+      "total_value": 48810.0,
+      "vehicle_no": "KL48VE1553",
+      "transporter_name": "Sri Balaji Freight Carriers"
+    },
+    "lr": {
+      "lr_no": "67739",
+      "lr_date": "01/10/2026",
+      "transporter_name": "Sri Balaji Freight Carriers",
+      "consignor_name": "Deccan Electricals Trading Company",
+      "consignor_gstin": "32XSLFD9597O2ZT",
+      "consignee_name": "Chandan Enterprises & Co.",
+      "consignee_gstin": "32GKBFC6879F2ZP",
+      "from_city": "Kochi",
+      "to_city": "Kochi",
+      "vehicle_no": "KL48VE1553",
+      "packages": 7,
+      "goods_desc": "Vitrified Floor Tiles 600x600",
+      "weight_kg": 2420,
+      "invoice_no": "DET/26-27/4541",
+      "invoice_date": "01/10/2026",
+      "ewb_no": "324429138235",
+      "freight": "Paid"
+    }
+  }
+}

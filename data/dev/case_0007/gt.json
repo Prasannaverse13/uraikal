@@ -1,0 +1,87 @@
+{
+  "case_id": "case_0007",
+  "fault": "none",
+  "difficulty": "hard",
+  "expected_verdict": "CLEAR",
+  "expected_failing": [],
+  "docs": {
+    "invoice": {
+      "invoice_no": "3082",
+      "invoice_date": "19/11/2026",
+      "supplier_name": "Vaigai Wires Private Limited",
+      "supplier_gstin": "33JIBFV9828K3ZY",
+      "supplier_address": "182, Market Yard, Coimbatore - 641001",
+      "supplier_state": "Tamil Nadu",
+      "buyer_name": "Sahyadri Wires Trading Company",
+      "buyer_gstin": "19AETPS5056S2Z3",
+      "buyer_address": "238, GIDC Phase II, Howrah - 711101",
+      "buyer_state": "West Bengal",
+      "place_of_supply": "19",
+      "items": [
+        {
+          "description": "Jaggery Powder 1kg",
+          "hsn": "17011310",
+          "qty": 1260,
+          "unit": "KGS",
+          "rate": 77,
+          "gst_rate": 5,
+          "amount": 97020
+        },
+        {
+          "description": "CTC Tea Packaged",
+          "hsn": "09024020",
+          "qty": 1416,
+          "unit": "KGS",
+          "rate": 293,
+          "gst_rate": 5,
+          "amount": 414888
+        }
+      ],
+      "taxable_total": 511908,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 25595.4,
+      "round_off": -0.4,
+      "grand_total": 537503.0,
+      "amount_in_words": "Rupees Five Lakh Thirty Seven Thousand Five Hundred Three Only"
+    },
+    "ewaybill": {
+      "ewb_no": "142924875818",
+      "ewb_date": "19/11/2026",
+      "ewb_time": "10:48 AM",
+      "valid_until": "22/11/2026",
+      "distance_km": 572,
+      "from_gstin": "33JIBFV9828K3ZY",
+      "to_gstin": "19AETPS5056S2Z3",
+      "from_place": "Coimbatore, Tamil Nadu - 641001",
+      "to_place": "Howrah, West Bengal - 711101",
+      "doc_no": "3082",
+      "doc_date": "19/11/2026",
+      "hsn": "09024020",
+      "goods_desc": "CTC Tea Packaged",
+      "taxable_value": 511908,
+      "total_value": 537503.0,
+      "vehicle_no": "TN25GZ4834",
+      "transporter_name": "Jai Hind Freight Carriers"
+    },
+    "lr": {
+      "lr_no": "COI/1043",
+      "lr_date": "19/11/2026",
+      "transporter_name": "Jai Hind Freight Carriers",
+      "consignor_name": "Vaigai Wires Private Limited",
+      "consignor_gstin": "33JIBFV9828K3ZY",
+      "consignee_name": "Sahyadri Wires Trading Company",
+      "consignee_gstin": "19AETPS5056S2Z3",
+      "from_city": "Coimbatore",
+      "to_city": "Howrah",
+      "vehicle_no": "TN25GZ4834",
+      "packages": 64,
+      "goods_desc": "CTC Tea Packaged",
+      "weight_kg": 6707,
+      "invoice_no": "3082",
+      "invoice_date": "19/11/2026",
+      "ewb_no": "142924875818",
+      "freight": "Paid"
+    }
+  }
+}

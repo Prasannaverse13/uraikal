@@ -1,0 +1,107 @@
+{
+  "case_id": "case_0003",
+  "fault": "gstin_mismatch",
+  "difficulty": "hard",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_BUYER_GSTIN"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-03959",
+      "invoice_date": "31/10/2026",
+      "supplier_name": "Sai Cement Agencies Private Limited",
+      "supplier_gstin": "32PBRFS2085F2ZL",
+      "supplier_address": "128, GIDC Phase II, Kochi - 682001",
+      "supplier_state": "Kerala",
+      "buyer_name": "Meenakshi Electricals LLP",
+      "buyer_gstin": "32KJJFM4190X3ZJ",
+      "buyer_address": "148, Transport Nagar, Kochi - 682001",
+      "buyer_state": "Kerala",
+      "place_of_supply": "32",
+      "items": [
+        {
+          "description": "TMT Steel Bar Fe-500 12mm",
+          "hsn": "72142090",
+          "qty": 407,
+          "unit": "KGS",
+          "rate": 58.5,
+          "gst_rate": 18,
+          "amount": 23809.5
+        },
+        {
+          "description": "Vitrified Floor Tiles 600x600",
+          "hsn": "69072100",
+          "qty": 274,
+          "unit": "BOX",
+          "rate": 632,
+          "gst_rate": 18,
+          "amount": 173168
+        },
+        {
+          "description": "Engine Oil 15W-40 5L",
+          "hsn": "27101980",
+          "qty": 474,
+          "unit": "NOS",
+          "rate": 1270,
+          "gst_rate": 18,
+          "amount": 601980
+        },
+        {
+          "description": "Jaggery Powder 1kg",
+          "hsn": "17011310",
+          "qty": 1850,
+          "unit": "KGS",
+          "rate": 59.5,
+          "gst_rate": 5,
+          "amount": 110075.0
+        }
+      ],
+      "taxable_total": 909032.5,
+      "cgst": 74658.05,
+      "sgst": 74658.05,
+      "igst": 0.0,
+      "round_off": 0.4,
+      "grand_total": 1058349.0,
+      "amount_in_words": "Rupees Ten Lakh Fifty Eight Thousand Three Hundred Forty Nine Only"
+    },
+    "ewaybill": {
+      "ewb_no": "125815354930",
+      "ewb_date": "31/10/2026",
+      "ewb_time": "03:43 AM",
+      "valid_until": "01/11/2026",
+      "distance_km": 154,
+      "from_gstin": "32PBRFS2085F2ZL",
+      "to_gstin": "32UONCN5112A1ZP",
+      "from_place": "Kochi, Kerala - 682001",
+      "to_place": "Kochi, Kerala - 682001",
+      "doc_no": "INV-2627-03959",
+      "doc_date": "31/10/2026",
+      "hsn": "27101980",
+      "goods_desc": "Engine Oil 15W-40 5L",
+      "taxable_value": 909032.5,
+      "total_value": 1058349.0,
+      "vehicle_no": "KL27MN9587",
+      "transporter_name": "Shivam Freight Carriers"
+    },
+    "lr": {
+      "lr_no": "KOC/4527",
+      "lr_date": "31/10/2026",
+      "transporter_name": "Shivam Freight Carriers",
+      "consignor_name": "Sai Cement Agencies Private Limited",
+      "consignor_gstin": "32PBRFS2085F2ZL",
+      "consignee_name": "Meenakshi Electricals LLP",
+      "consignee_gstin": "32KJJFM4190X3ZJ",
+      "from_city": "Kochi",
+      "to_city": "Kochi",
+      "vehicle_no": "KL27MN9587",
+      "packages": 12,
+      "goods_desc": "Engine Oil 15W-40 5L",
+      "weight_kg": 1917,
+      "invoice_no": "INV-2627-03959",
+      "invoice_date": "31/10/2026",
+      "ewb_no": "125815354930",
+      "freight": "Paid"
+    }
+  }
+}

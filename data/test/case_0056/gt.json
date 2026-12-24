@@ -1,0 +1,89 @@
+{
+  "case_id": "case_0056",
+  "fault": "date_mismatch",
+  "difficulty": "clean",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_INVOICE_DATE"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "INV-2627-03705",
+      "invoice_date": "09/11/2026",
+      "supplier_name": "Trimurti Tyre House LLP",
+      "supplier_gstin": "08EXDCT4676L2ZB",
+      "supplier_address": "211, MIDC Area, Jodhpur - 342001",
+      "supplier_state": "Rajasthan",
+      "buyer_name": "Ganesh Foods Private Limited",
+      "buyer_gstin": "03WIEPG0967K1ZR",
+      "buyer_address": "188, MIDC Area, Ludhiana - 141001",
+      "buyer_state": "Punjab",
+      "place_of_supply": "03",
+      "items": [
+        {
+          "description": "Two Wheeler Tyre 90/90-17",
+          "hsn": "40114010",
+          "qty": 196,
+          "unit": "NOS",
+          "rate": 1611,
+          "gst_rate": 18,
+          "amount": 315756
+        },
+        {
+          "description": "LED Bulb 9W B22",
+          "hsn": "85395000",
+          "qty": 302,
+          "unit": "NOS",
+          "rate": 63,
+          "gst_rate": 18,
+          "amount": 19026
+        }
+      ],
+      "taxable_total": 334782,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 60260.76,
+      "round_off": 0.24,
+      "grand_total": 395043.0,
+      "amount_in_words": "Rupees Three Lakh Ninety Five Thousand Forty Three Only"
+    },
+    "ewaybill": {
+      "ewb_no": "194995639153",
+      "ewb_date": "09/11/2026",
+      "ewb_time": "09:56 PM",
+      "valid_until": "12/11/2026",
+      "distance_km": 413,
+      "from_gstin": "08EXDCT4676L2ZB",
+      "to_gstin": "03WIEPG0967K1ZR",
+      "from_place": "Jodhpur, Rajasthan - 342001",
+      "to_place": "Ludhiana, Punjab - 141001",
+      "doc_no": "INV-2627-03705",
+      "doc_date": "28/10/2026",
+      "hsn": "40114010",
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "taxable_value": 334782,
+      "total_value": 395043.0,
+      "vehicle_no": "RJ26NP3449",
+      "transporter_name": "Navbharat Roadlines"
+    },
+    "lr": {
+      "lr_no": "4731",
+      "lr_date": "09/11/2026",
+      "transporter_name": "Navbharat Roadlines",
+      "consignor_name": "Trimurti Tyre House LLP",
+      "consignor_gstin": "08EXDCT4676L2ZB",
+      "consignee_name": "Ganesh Foods Private Limited",
+      "consignee_gstin": "03WIEPG0967K1ZR",
+      "from_city": "Jodhpur",
+      "to_city": "Ludhiana",
+      "vehicle_no": "RJ26NP3449",
+      "packages": 31,
+      "goods_desc": "Two Wheeler Tyre 90/90-17",
+      "weight_kg": 4257,
+      "invoice_no": "INV-2627-03705",
+      "invoice_date": "09/11/2026",
+      "ewb_no": "194995639153",
+      "freight": "To Be Billed"
+    }
+  }
+}

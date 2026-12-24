@@ -1,0 +1,107 @@
+{
+  "case_id": "case_0028",
+  "fault": "vehicle_mismatch",
+  "difficulty": "moderate",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_VEHICLE"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "LT/26-27/1641",
+      "invoice_date": "14/11/2026",
+      "supplier_name": "Lakshmi Textiles & Co.",
+      "supplier_gstin": "19UTTCL6192Q1ZK",
+      "supplier_address": "152, MIDC Area, Howrah - 711101",
+      "supplier_state": "West Bengal",
+      "buyer_name": "Annapurna Electricals Trading Company",
+      "buyer_gstin": "29AGSPA4871C1ZA",
+      "buyer_address": "5, MG Road, Hubballi - 580020",
+      "buyer_state": "Karnataka",
+      "place_of_supply": "29",
+      "items": [
+        {
+          "description": "PVC Pipe 110mm 6kgf",
+          "hsn": "39172390",
+          "qty": 303,
+          "unit": "NOS",
+          "rate": 409.5,
+          "gst_rate": 18,
+          "amount": 124078.5
+        },
+        {
+          "description": "Basmati Rice 25kg Bag",
+          "hsn": "10063020",
+          "qty": 233,
+          "unit": "BAG",
+          "rate": 2039,
+          "gst_rate": 5,
+          "amount": 475087
+        },
+        {
+          "description": "Stainless Steel Utensil Set",
+          "hsn": "73239310",
+          "qty": 58,
+          "unit": "SET",
+          "rate": 1070,
+          "gst_rate": 18,
+          "amount": 62060
+        },
+        {
+          "description": "Portland Cement OPC 53",
+          "hsn": "25232930",
+          "qty": 237,
+          "unit": "BAG",
+          "rate": 397,
+          "gst_rate": 18,
+          "amount": 94089
+        }
+      ],
+      "taxable_total": 755314.5,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 74195.3,
+      "round_off": 0.2,
+      "grand_total": 829510.0,
+      "amount_in_words": "Rupees Eight Lakh Twenty Nine Thousand Five Hundred Ten Only"
+    },
+    "ewaybill": {
+      "ewb_no": "322837823322",
+      "ewb_date": "14/11/2026",
+      "ewb_time": "11:06 AM",
+      "valid_until": "17/11/2026",
+      "distance_km": 528,
+      "from_gstin": "19UTTCL6192Q1ZK",
+      "to_gstin": "29AGSPA4871C1ZA",
+      "from_place": "Howrah, West Bengal - 711101",
+      "to_place": "Hubballi, Karnataka - 580020",
+      "doc_no": "LT/26-27/1641",
+      "doc_date": "14/11/2026",
+      "hsn": "10063020",
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "taxable_value": 755314.5,
+      "total_value": 829510.0,
+      "vehicle_no": "WB31LW6231",
+      "transporter_name": "Ashirwad Freight Carriers"
+    },
+    "lr": {
+      "lr_no": "87706",
+      "lr_date": "15/11/2026",
+      "transporter_name": "Ashirwad Freight Carriers",
+      "consignor_name": "Lakshmi Textiles & Co.",
+      "consignor_gstin": "19UTTCL6192Q1ZK",
+      "consignee_name": "Annapurna Electricals Trading Company",
+      "consignee_gstin": "29AGSPA4871C1ZA",
+      "from_city": "Howrah",
+      "to_city": "Hubballi",
+      "vehicle_no": "WB31LW6731",
+      "packages": 13,
+      "goods_desc": "Basmati Rice 25kg Bag",
+      "weight_kg": 2120,
+      "invoice_no": "LT/26-27/1641",
+      "invoice_date": "14/11/2026",
+      "ewb_no": "322837823322",
+      "freight": "Paid"
+    }
+  }
+}

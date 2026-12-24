@@ -1,0 +1,98 @@
+{
+  "case_id": "case_0045",
+  "fault": "vehicle_mismatch",
+  "difficulty": "moderate",
+  "expected_verdict": "DISCREPANCY",
+  "expected_failing": [
+    "X_VEHICLE"
+  ],
+  "docs": {
+    "invoice": {
+      "invoice_no": "4064",
+      "invoice_date": "11/11/2026",
+      "supplier_name": "Narmada Ceramics & Co.",
+      "supplier_gstin": "19QDDFN2022R2ZD",
+      "supplier_address": "216, MG Road, Kolkata - 700001",
+      "supplier_state": "West Bengal",
+      "buyer_name": "Malabar Cement Agencies LLP",
+      "buyer_gstin": "19CGPCM0688E1ZO",
+      "buyer_address": "152, Bazaar Peth, Howrah - 711101",
+      "buyer_state": "West Bengal",
+      "place_of_supply": "19",
+      "items": [
+        {
+          "description": "Cotton Yarn 40s Combed",
+          "hsn": "52051210",
+          "qty": 1977,
+          "unit": "KGS",
+          "rate": 279,
+          "gst_rate": 5,
+          "amount": 551583
+        },
+        {
+          "description": "LED Bulb 9W B22",
+          "hsn": "85395000",
+          "qty": 296,
+          "unit": "NOS",
+          "rate": 75,
+          "gst_rate": 18,
+          "amount": 22200
+        },
+        {
+          "description": "PVC Pipe 110mm 6kgf",
+          "hsn": "39172390",
+          "qty": 61,
+          "unit": "NOS",
+          "rate": 424.5,
+          "gst_rate": 18,
+          "amount": 25894.5
+        }
+      ],
+      "taxable_total": 599677.5,
+      "cgst": 18118.08,
+      "sgst": 18118.08,
+      "igst": 0.0,
+      "round_off": 0.34,
+      "grand_total": 635914.0,
+      "amount_in_words": "Rupees Six Lakh Thirty Five Thousand Nine Hundred Fourteen Only"
+    },
+    "ewaybill": {
+      "ewb_no": "124176166147",
+      "ewb_date": "12/11/2026",
+      "ewb_time": "10:18 PM",
+      "valid_until": "15/11/2026",
+      "distance_km": 412,
+      "from_gstin": "19QDDFN2022R2ZD",
+      "to_gstin": "19CGPCM0688E1ZO",
+      "from_place": "Kolkata, West Bengal - 700001",
+      "to_place": "Howrah, West Bengal - 711101",
+      "doc_no": "4064",
+      "doc_date": "11/11/2026",
+      "hsn": "52051210",
+      "goods_desc": "Cotton Yarn 40s Combed",
+      "taxable_value": 599677.5,
+      "total_value": 635914.0,
+      "vehicle_no": "WB09OK6446",
+      "transporter_name": "Shivam Roadways"
+    },
+    "lr": {
+      "lr_no": "26829",
+      "lr_date": "12/11/2026",
+      "transporter_name": "Shivam Roadways",
+      "consignor_name": "Narmada Ceramics & Co.",
+      "consignor_gstin": "19QDDFN2022R2ZD",
+      "consignee_name": "Malabar Cement Agencies LLP",
+      "consignee_gstin": "19CGPCM0688E1ZO",
+      "from_city": "Kolkata",
+      "to_city": "Howrah",
+      "vehicle_no": "WB09OK6546",
+      "packages": 26,
+      "goods_desc": "Cotton Yarn 40s Combed",
+      "weight_kg": 6969,
+      "invoice_no": "4064",
+      "invoice_date": "11/11/2026",
+      "ewb_no": "124176166147",
+      "freight": "Paid"
+    }
+  }
+}
