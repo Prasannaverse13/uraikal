@@ -26,9 +26,9 @@ accusing anyone, Patram double-checks every value behind the discrepancy."
 
 **2:15–2:45 · Evidence** (results table)
 "On 60 unseen consignments with 13 kinds of fault and phone-photo damage, single-pass extraction
-makes X silent errors. Uraikal makes Y, while still deciding Z% of consignments automatically.
+makes 36 silent errors. Uraikal makes 6, passes no bad consignment as clear, and still decides 82% of consignments automatically.
 Everything is reproducible: one command replays every recorded Patram answer."
 
 **2:45–3:00 · Close**
-"What's still hard: persistent misreads on fields with no checksum, and handwritten bilties. Next:
+"What's still hard: misreads Patram repeats on every read, like swapped letters in a GSTIN, and handwritten bilties. Next:
 WhatsApp for booking clerks, regional-script LRs. Uraikal. Check before the truck leaves."

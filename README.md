@@ -105,7 +105,7 @@ python -m uraikal.verify --invoice inv.jpg --ewaybill ewb.jpg --lr lr.jpg --back
 pip install gradio && URAIKAL_BACKEND=hf python -m uraikal.app
 ```
 
-No GPU? Open `notebooks/run_patram.ipynb` in Google Colab (L4 runtime) or Kaggle (T4 ×2).
+No GPU? Open `notebooks/run_patram.ipynb` in Google Colab (a free T4 works, with 4-bit) or Kaggle.
 
 ## Evaluation
 
@@ -144,8 +144,25 @@ test set (`python -m uraikal.synth`):
 
 ### Results
 
-> **Patram 1.5 results: run `notebooks/run_patram.ipynb` and paste the `== Overall ==` table here.**
-> The recorded answers go in `runs/patram_test/cache.jsonl`, so anyone can reproduce them with `--backend replay`.
+**Patram 1.5 7B** (4-bit, free Colab T4), test set of 60 consignments. Prompts were frozen before the run.
+Reproduce it exactly with no GPU: `python -m uraikal.evaluate --data data/test --backend replay --run runs/patram_test`
+
+| mode | coverage | silent errors | missed | false alarms | wrong reason | catch rate | trusted-field precision* | calls | s / consignment |
+|---|---|---|---|---|---|---|---|---|---|
+| baseline | 100% | **36 / 60** | 0 | 14 | 22 | 38.9% | 95.2% | 3.0 | 51 |
+| dual | 78.3% | 8 / 60 | 0 | 4 | 4 | 88.9% | 99.3% | 6.0 | 93 |
+| vote | 85.0% | 11 / 60 | 0 | 6 | 5 | 86.1% | 99.1% | 7.4 | ≈99 |
+| full_noverify | 83.3% | 8 / 60 | 0 | 5 | 3 | 91.7% | 99.3% | 7.9 | 102 |
+| **full (Uraikal)** | 81.7% | **6 / 60** | **0** | 4 | 2 | **94.4%** | **99.4%** | 9.8 | 110 |
+
+\* on the fields the rules use.
+
+- **6x fewer silent errors** than the one-read baseline (36 → 6). **No bad consignment was passed as CLEAR.**
+- Clean images: **0 / 15 silent errors**. Moderate: 2 / 26. Hard (blur, rotation, stamps): 4 / 19.
+- The remaining errors come from **consistent misreads**: Patram makes the same mistake on every prompt and
+  confirms it when asked (GSTIN letter swaps such as `RGECA` → `RGCEA`, 3↔5 and 6↔0 in long numbers,
+  `TN` → `IN` in vehicle numbers). See `WRITEUP.md` §5 for the full list.
+- Dev check (10 consignments): full 0 silent errors, baseline 5. Recorded in `runs/patram_dev`.
 
 Pipeline sanity check with the **simulated reader** (`--backend sim`). This is *not* Patram. The simulator
 reads the ground truth and injects character misreads (6% per field, ×2.5 on hard images), abstentions,
@@ -160,8 +177,8 @@ and *persistent* misreads that repeat on every read:
 | full | 53.3% | 6 / 60 | 88.9% | 98.9% | 17.6 |
 
 With independent misreads only (no persistent ones), `full` makes **zero silent errors on every seed we
-tried**. Persistent misreads that fool every prompt are the remaining failure mode, and the Patram run
-will show how common they are in practice.
+tried**. Persistent misreads that fool every prompt are the remaining failure mode, and the real
+Patram run above confirms they are the only cause of its remaining silent errors.
 
 ## Data safety
 
