@@ -7,3 +7,4 @@ runs/tmp*
 runs/verify_cache.jsonl
 runs/app_cache.jsonl
 video/out/
+submission/
